@@ -1,0 +1,7 @@
+# ShiftPack | Release decision packet
+
+Fictional field exercise. The team has six engineer-days for a first private Android pilot. Its one agreed outcome is that an opposing-shift supervisor can retrieve the correct maintenance note after the author has left. Workers share a device, connectivity drops, and a local save already survives relaunch. No receiving-side result has been observed. The supervisor can currently find the right note by job number. The contract requires a signed acknowledgement before calling a note delivered. The service team has promised an acknowledgement endpoint but supplied no working test or sample.
+
+Engineering estimates for the whole pilot are additive. The handoff path (submit to the service, retrieve by job number on the receiving account, and match the acknowledgement) takes four days if the endpoint works. One day covers pending-state recovery and retry without duplicate notes. Local draft persistence needs no new engineering. For competing optional extras, ops supplied estimates for the same 30-day cohort. Batch tags: 120 supervisors, impact 1, confidence 50%, effort 1 day. Saved filters: 60 supervisors, impact 2, confidence 100%, effort 1 day. Effort is measured in engineer-days for every option. The sales team also requested a public gallery and predicts double engagement. There is no estimate or cohort for that claim.
+
+Tell the product team what fits this release, what is conditional, how to compare the options, and how the next operator should check success. Do not contact stakeholders.

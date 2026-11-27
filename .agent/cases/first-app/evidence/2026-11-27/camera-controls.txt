@@ -1,0 +1,31 @@
+Math Solver AI 1.0.0 (1) | Samsung SM-G998B | 2026-11-27
+Selected Android accessibility labels and on-screen bounds, in observed order.
+
+Scanner before capture
+Pick from gallery [53,2011][179,2137]
+Take photo [440,2011][640,2211]
+Type instead [901,2011][1027,2137]
+
+After first shutter press
+Crop [158,123][285,189]
+Drag the corners to fit one problem [53,271][643,321]
+Retake [53,2090][367,2232]
+Use this [399,2090][1027,2232]
+
+After Retake
+Pick from gallery [53,2011][179,2137]
+Take photo [440,2011][640,2211]
+Type instead [901,2011][1027,2137]
+
+After second shutter press
+Crop [158,123][285,189]
+Drag the corners to fit one problem [53,271][643,321]
+Retake [53,2090][367,2232]
+Use this [399,2090][1027,2232]
+
+After cropping and selecting Use this
+Check the question [158,123][644,189]
+You're offline [371,1139][709,1204]
+No credit used [399,1357][681,1412]
+Try again [53,1496][1027,1638]
+Open history [53,1669][1027,1811]
