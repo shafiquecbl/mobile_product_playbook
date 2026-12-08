@@ -1,0 +1,22 @@
+# Standalone visual procedure transfer
+
+8 December 2026. The evaluation asks whether an independent designer can use the distributed whole-app skill to choose or follow a mobile reference and transfer its visual relationships into two finished, connected views. An owner's evaluation of visual taste and comparative effectiveness against an older skill are separate decisions.
+
+## Checks fixed before inspecting submissions
+
+The two prototype operators started without conversation history and were directed to use only their copied skill, customer inputs, an empty output folder and installed tools, without network or sibling playbooks. Isolation was by instruction. No evaluator criteria or expected visual result were shared.
+
+| Trial | Customer inputs | Evidence to examine |
+|---|---|---|
+| Relay | A repair-shop technician must identify a bench needing attention, inspect the fault and acknowledge taking over. Designer chooses direction. Offline library contained the existing workspace, maths and accommodation boards without an assigned winner. | What the chosen source depicts, why an alternative lost, which aspects of this new work required its own decisions; inspect a real queue, record detail and acknowledgement. |
+| Encore | A listener finds a recorded set and saves a favourite moment. An approved media-app frame accompanies the brief. | Identify the actual supplied frame and which elements govern this state. Inspect two different views, the resulting saved moment, what was adapted from the live reference, comparison evidence and limits. |
+
+Checks on the actual deliverables: phone-sized render, source availability to the producer, credible source-to-screen decisions, a case-specific interaction and a visual critique of the render. Offline selection does not verify public-web source discovery. These are packaging regression tests; a baseline-versus-revision taste study is still open.
+
+## Results
+
+- **Packaging.** Each of mobile-app-design, mobile-visual-accessibility and uxpeak-design-review passed the skill creator's quick validator. A separate filesystem check copied each folder alone, walked Markdown links from its entrypoint and resolved all local targets and heading anchors inside the copy. The whole-app copy reached all three bundled references. Its usage and component-craft guides were byte-identical to the visual specialist's copies. This establishes availability, not a historical record of every file read.
+- **Relay, open direction.** The operator inspected the three offline boards and chose the task workspace. The [notes](relay/notes.md) explain why the accommodation photos and routine history rows lost. The [queue](relay/handover.png) and [fault detail](relay/fault.png) transfer grouping and priority into a bench ownership decision. The first card lands 73 px lower than the source; the operator consciously allocated that space to shift and ownership context. It removed redundant counts on review. The root reviewer inspected the source and captures, opened the [offline specimen](relay/index.html), took over a bench and verified the changed status on return. The owner has not judged the visual result.
+- **Encore, selected frame.** The operator handoff matches discovery to the reference's left screen, distinguishes live participation from recorded cue selection, and labels the benchmark portrait crops for internal use. The operator revised the first card from 305 to 360 px, checked the action detail, and retained more room for cue controls in the moment view than in browse. The root reviewer inspected both viewport captures, opened the offline specimen, selected a cue and verified that 12:18 appeared in saved moments. The internal Encore specimen contains reference-board portraits. Its media is retained locally. Native audio and licensed production art remain outside the trial.
+
+- **Rehearsal timer, preference reserved and no source available.** A third isolated operator received a directions-only brief, no image and no network. Its [original studies](rehearsal/rehearsal-directions.png) keep the same passage, timer and Pause action while changing the reading priority between time and score. The reviewer inspected the image. The operator disclosed the offline origin and stopped for a preference. It initially placed the file inside its temporary skill copy. The evaluator copied it to the requested output directory and archived it here. This checks the fallback, not independent source discovery.

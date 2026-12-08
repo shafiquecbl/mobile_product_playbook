@@ -1,0 +1,26 @@
+# Choose artwork for a finished screen
+
+Use this on an already usable screen when the owner asks for greater visual distinction, or when the team must source a family of assets. Start with one actual screen and its smallest production slot. Accept a visual pick as sufficient preference evidence. Ask about a particular detail only if the answer would resolve a consequential ambiguity. Offer two plausible readings if the owner is unavailable. Record whose preference is known, a second person’s preference as open, and the observation that would change the direction.
+
+## Separate the artwork from its placement
+
+Identify the original’s best visual quality and preserve it. Name the subject, crop or silhouette, visual weight, relationship with nearby type, surface behind it, and any repeated detail. Describe the actual before/after change. Record the origin of a depicted asset as unknown unless documented. Freeze content, state, frame, type, spacing and action. Swap only the asset. Then keep that asset and vary one aspect of placement if placement is also disputed. If the candidate introduces new information, make a third version with that information held constant for an honest style comparison.
+
+For a raster re-export, compare the approved master and the shipped asset at the target display density. Inspect fine detail and transparent edges over both theme surfaces. Check that the crop and silhouette survive before producing the rest of the family.
+
+## Select a source by the job
+
+| Job | First route to try | When to adapt, create or omit |
+|---|---|---|
+| Recognize an ordinary action | Test a familiar platform or licensed library symbol with its actual text label. Compare three neighbors at the production size for perceived weight, baseline, inner openings, corners and filled/selected behavior. | Adapt only if the terms allow and a documented mismatch remains. For an unfamiliar domain action sketch two metaphors, give each a label, and test meaning in context. Use the label alone if neither works. |
+| Explain a concept or mark a branded moment | Check existing product artwork for a suitable metaphor and tone. Use a spot illustration for one idea. Try it with the real heading. | Draw in house for a recurring, distinctive subject the team can maintain. Commission a specialist when craft, breadth, animation or deadlines exceed team capability. For either route, specify silhouette, perspective, palette, detail budget, size, master file and review owner; require one exemplar and a second member before expanding a family. Omit decorative art that competes with an error or urgent action. |
+| Identify a real item, place, person or result | Use an authorized photograph or a faithful diagram of that actual subject. Select the viewpoint, focal point, lighting, crop and negative space needed at the smallest and widest placements. | Use approved stock for atmosphere when specific identity or condition is immaterial. A generated concept can explore a visual direction. Where identification matters, require an authoritative source or validated rendering of the real object. If none exists, use an honest text or diagram fallback. |
+| Carry product character through a collection | Curate a few representative subjects including a difficult one. Compare them together at actual size. Check what stays consistent and what changes by subject. | License an existing family if it covers the needed subjects, variants and distribution. Make a custom extension only when the rights and drawing rules allow it. Budget future additions, localization and maintenance. Do not infer permission from a public design reference. |
+
+Prepare the handoff per selected family: role, source or maker, actual permission/attribution status, customization allowed, target slots and states, export/master, accessible name or decorative treatment, fallback, and owner for future additions. Record unknowns and a replacement that can ship. Export a glyph separately from its larger hit target. Check light/dark, high contrast where relevant, small size, two adjacent items, localization and no-asset states. Check diagram meaning against underlying data.
+
+## Decide whether the visual direction earns its place
+
+Show both asset treatments with neutral labels and swap order between reviewers. Ask each person separately which they would ship for this product. Record any details they volunteer. The operator explains the likely visual differences and labels that interpretation as a hypothesis. Record disagreements. Then ask the task question independently (identify the item, interpret the state, or complete the action). Record which result was observed and which is pending. If the favored style hides distinguishing information, adjust contrast, shape, crop or label, or keep the incumbent. A legitimate outcome is preferring the simpler treatment.
+
+Original method sources include [Apple SF Symbols](https://developer.apple.com/sf-symbols/), [Lucide construction principles](https://lucide.dev/contribute/icons/design-principles), [Atlassian illustrations](https://atlassian.design/foundations/illustrations), [Duolingo character art](https://design.duolingo.com/illustration/duo), and [IBM photography](https://www.ibm.com/design/language/photography/tips-and-techniques/). These links are optional for execution.

@@ -41,3 +41,5 @@ All four current folders passed structural validation when copied separately. Ea
 | UXPeak design review | Proposed a bilingual shift register for a 360px screen, a text alternative to color-only status, and a wrong-default correction test. Flagged wrapping and actual contrast for render verification. |
 
 The initial isolation check found a workspace research link in the design package and a sibling-skill link in the behavior package. Both were removed from the executable route. Source attribution and upstream license notices remain available within the relevant folders.
+
+The visual specialist owns `references/component-craft.md` and `references/mobile-design-usage.md`. Ship identical, ordinary-file copies of both in the whole-app skill. When either changes, compare both copies in isolation and exercise the applicable branch. See the [packaging regression](../research/design-program/skill-bundle-trials/README.md).
