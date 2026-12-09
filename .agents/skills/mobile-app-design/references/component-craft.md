@@ -2,7 +2,7 @@
 
 ## When taste is still open
 
-Start with the owner's taste examples, selected gallery entry or existing design system. Confirm which qualities matter when the frame supports materially different readings. When the owner wants options, show a small attributed comparison at phone scale. For delegated sourcing, select a provisional direction yourself and say what makes its visible finish worth following. Keep product work moving while a preference is open. Inspect a real flat frame at phone scale; retain its source and approval scope. When sourcing is delegated, compare plausible alternatives and record why the selected finish fits. Where access is limited, label the available evidence and any provisional choice.
+Start with the owner's taste examples, selected gallery entry or existing design system. For a brief without an attachment, use the [reference picks and frames](reference-picks.md). Open the frame before describing it and pass the same viewable image to the visual producer. Confirm which qualities matter when the frame supports materially different readings. When the owner wants options, show a small attributed comparison at phone scale. For delegated sourcing, select a provisional direction yourself and say what makes its visible finish worth following. Keep product work moving while a preference is open. Inspect a real flat frame at phone scale; retain its source and approval scope. When sourcing is delegated, compare plausible alternatives and record why the selected finish fits. Where access is limited, label the available evidence and any provisional choice.
 
 ## Choose a benchmark that can answer the brief
 
