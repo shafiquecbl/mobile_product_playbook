@@ -1,0 +1,16 @@
+# Math Solver AI · Monetization decision
+
+27 November 2026 · Design handoff for the first working milestone. No live billing, ad-network or backend test was performed for this phase.
+
+**Keep the first typed solve and its first explained step free of commercial interruptions in the prototype.** Include edit, decline, failure, retry and return to the same question. Defer production ads, deductions and Pro until a working solver demonstrates the outcome. This preserves the [agreed milestone](first-release-scope.md). It does not establish the original app's free allowance.
+
+| Available evidence | Decision and condition for reopening |
+|---|---|
+| The typed flow displayed one credit, failed during the outage and said “No credit used.” The credits screen showed zero. | Keep the equation. Verify with a seeded account that a failed solve leaves its actual ledger unchanged and a retry delivers one result for at most one authorized debit. A message alone cannot verify accounting. [Solve](evidence/2026-11-25/solve_ready.png) · [Retry](evidence/2026-11-25/retry_result.png) · [Balance](evidence/2026-11-25/credits.png) |
+| A returning cold launch showed a test interstitial. A Tools screenshot shows a test ad. The device owner reported roughly half-screen coverage. No dimensions or live fill were measured. | Exclude launch, equation entry, crop, submit, answer reveal, errors and retries. Compare a no-ad screen at compact width, large text and keyboard open. After an explained result has been read and saved, a learner-initiated extra practice activity is a candidate for a voluntary reward. Keep the ordinary return path. First establish intended ages, markets, partner eligibility and whether a safe placement exists. [Tool screen](evidence/2026-11-27/tool-search.png) |
+| Pro prices failed to load. Actual price, trial, benefits, renewal and entitlements are unverified. | Omit unavailable purchase actions and trial claims. Preserve access while restoring known purchases. Reconsider a pack if value is occasional. Reconsider a subscription when repeated delivery or study patterns support a specific recurring benefit. [Price state](evidence/2026-11-25/pro.png) |
+| There is no measured baseline of successful answers or cost per delivered answer. | With service restored, solve the recorded equation, inspect its first explanation, revisit it and retry an interrupted submission. Record success and time to that outcome. Ask the service owner for marginal cost including failures. Instrument the uninterrupted control before changing one commercial lever. |
+
+**Handoff.** Product owner supplies intended audiences and the promised paid benefit. Service owner supplies a working configuration, event IDs, balances, and retry accounting. Store owner supplies a sandbox catalog and entitled/unentitled accounts. QA replays first use, return, dismissal, denied consent, no fill, pending purchase and restoration under the actual supported configurations. Use test inventory. Keep unresolved segments free of the proposed placement. Decide success thresholds against an observed free baseline before any exposure. A repeatable duplicate debit, ad over the explanation or loss of paid access stops the candidate.
+
+[Discovery observations](case.md) · [Product owner questions](boss-questions.md) · [Phase research](../../research/05-monetization.md)

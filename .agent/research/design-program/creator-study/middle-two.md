@@ -1,0 +1,56 @@
+# Buildercult and Kole Jain · lessons from the supplied references
+
+Study date: 8 December 2026. Phase names follow the project's [design workflow](../design-process.md). The actions and checks below are proposed adaptations of the source material.
+
+## Buildercult · Why Your Vibe-Coded App Looks Cheap (And How to Make It Premium)
+
+The creator offers five lenses for how a product should feel and behave. Treat them as hypotheses for a particular task. A category can support several directions, and a direction can work across several categories. A “quiet” product can use the same underlying component preset as a data-led product. [Original, 9m20s](https://www.youtube.com/watch?v=w7k7Z-6Cg44)
+
+| Source passage | Decision in our workflow | Observable check |
+|---|---|---|
+| Quiet utilities and a recognizable moment, [1:18](https://www.youtube.com/watch?v=w7k7Z-6Cg44&t=78s); character and persistent consequences, [2:04](https://www.youtube.com/watch?v=w7k7Z-6Cg44&t=124s) | Phase 4, choose a direction. For quick decisions, keep typography and scan order clear, then select one task-specific moment worth emphasizing. For repeat routines, sketch how a character changes when the user acts and on the next visit. | Show a normal day and the distinctive moment. For a character, explain its role and show the before/action/after sequence. |
+| Immersive environment, [3:03](https://www.youtube.com/watch?v=w7k7Z-6Cg44&t=183s); metrics with interpretation, [3:48](https://www.youtube.com/watch?v=w7k7Z-6Cg44&t=228s); personalization over a stable layout, [4:28](https://www.youtube.com/watch?v=w7k7Z-6Cg44&t=268s) | Phase 4–5. For an experience intended to change mood, explore a recurring material and restrained motion. For a data task, give the focal number a unit, context and meaningful consequence. For user expression, let content and styling vary over stable reading order. | Review the atmospheric screen with sound and motion reduced, the data screen with an unusual value, and the expressive surface with two very different user inputs. |
+| Glanceable system surfaces, [5:55](https://www.youtube.com/watch?v=w7k7Z-6Cg44&t=355s); triggered notifications, [6:41](https://www.youtube.com/watch?v=w7k7Z-6Cg44&t=401s) | Phase 2. If a person needs a short, time-sensitive update while doing something else, sketch the event, glanceable information, next action and destination before designing Home. | Verify that an update explains what happened and where a tap goes. Consider the no-permission route and old/sensitive information on a locked device. |
+| Building a language from real products, [7:57](https://www.youtube.com/watch?v=w7k7Z-6Cg44&t=477s) | Phase 3–4. Annotate real frames with recurring choices in hierarchy, type, materials and voice. Identify what the product specifically needs to do differently. Supply those frames plus the selected choices to the designer. | Point to each claimed property in a source. Use a recording for motion claims. Demonstrate the direction on a second screen with different content. |
+
+The 1:36 frame juxtaposes actual utility screens. At 4:08 a recovery metric is paired with its interpretation; at 6:58 the creator shows an interruption tied to elapsed use; at 8:25 the reference extraction walkthrough is visible. These observations describe the shown examples. Revenue figures, causal claims about retention or first impressions, preferred chart types and the promoted tools do not establish requirements.
+
+### Additional Buildercult lessons and catalogue selection
+
+The [Videos tab](https://www.youtube.com/@buildercultai/videos) returned eight public uploads. Selected the seed and three adjacent design walkthroughs. The four remaining uploads received a caption-excerpt relevance screen. The [new-year app comparison](https://www.youtube.com/watch?v=exAkbv_c6W0&t=60s) also discusses a paired home-screen widget. The [app-economy review](https://www.youtube.com/watch?v=lYe4b_vT5xw), [drama app](https://www.youtube.com/watch?v=MSgAP-1xZ08), and [market comparison](https://www.youtube.com/watch?v=6gmxl1DNmaw) primarily belong to product positioning, monetization or distribution. Those four remain screened rather than counted as studied design lessons. Shorts, streams, private uploads and future uploads are outside that count.
+
+- **Waterllama / Steppybara** [0:40](https://www.youtube.com/watch?v=gZojlvU-sTk&t=40s), [2:35–3:44](https://www.youtube.com/watch?v=gZojlvU-sTk&t=155s). The amount logged visibly changes the animal's fill in the reference. In the creator's proposed steps adaptation, speed controls idle, walk and run. Join animation loops at a shared pose. In Phase 5–6 map meaningful input to state transitions, then replay a rapid start/stop and a return to idle. Include a text measure and a static alternative. The animal and collection belong to this brief. [Source](https://www.youtube.com/watch?v=gZojlvU-sTk)
+- **Alarmy / Coach Bo**, original captions and full-source audio recognition. The creator uses an action mission instead of a dismiss-only alarm [0:20](https://www.youtube.com/watch?v=7u3WoW0JtfA&t=20s), then maps measured elbow angle to a matching frame [3:00](https://www.youtube.com/watch?v=7u3WoW0JtfA&t=180s). For sensor-driven feedback, check recognition separately from animation. Add a safe alternative, permission-denied route and a way to finish when detection fails. Device behavior and privacy assurances in the demo require independent verification.
+- **Tolan / Ollie**, original captions and full-source audio recognition. The creator looks for a broken promise in user reviews [3:00](https://www.youtube.com/watch?v=dJjf5mP-vN4&t=180s) and describes giving people a notebook to correct a companion’s mistaken memory [5:02](https://www.youtube.com/watch?v=dJjf5mP-vN4&t=302s). Discovery-to-prototype branch: identify the concrete failure, make the relevant information inspectable and editable, then replay the next interaction to check the correction persisted. The reported reviews, audience and business outcomes were not independently sampled.
+
+## Kole Jain · Everything you need to know about Mobile App UI’s in 8 minutes
+
+The running example turns a dense desktop notes workspace into several phone contexts. A team with a desktop reference can apply the following branches to a real mobile task. [Original, 7m36s](https://www.youtube.com/watch?v=Gfsd8NNuD9g)
+
+| Source passage | Decision in our workflow | Observable check |
+|---|---|---|
+| [0:20–1:32](https://www.youtube.com/watch?v=Gfsd8NNuD9g&t=20s), navigation; [1:32–2:13](https://www.youtube.com/watch?v=Gfsd8NNuD9g&t=92s), scale | Phase 2. Test a small set of frequent peers as tabs. If many sidebar destinations remain important, sketch a full-page navigation hub with recent content and search. Prioritize information before shrinking the type. | Find a frequent and an infrequent destination on a phone. Inspect actual target sizes, text scale and platform conventions. Treat the creator's numbers as examples. |
+| [2:13–3:30](https://www.youtube.com/watch?v=Gfsd8NNuD9g&t=133s) | Phase 4. Pick a primary reading/scroll direction for each collection. Remove a nested card layer if its padding consumes the content width; try grouping with whitespace. | On a narrow phone with a long title, show where the list continues and where each group begins. |
+| [3:30–4:31](https://www.youtube.com/watch?v=Gfsd8NNuD9g&t=210s) | Phase 2/5. A distinct task needs its own destination. A short selection inside an active edit, such as choosing a template, can use a contextual sheet. | Open, cancel, reopen and confirm; retain the draft and return focus to the editor. Show the selected template in place. |
+| [5:11–6:27](https://www.youtube.com/watch?v=Gfsd8NNuD9g&t=311s) | Phase 5–6. Tie controls and transitions to the current context. Opening a note trades global destinations for editing actions; choosing a template narrows them again. | Test predictable back/dismiss, an accessible visible equivalent for gestures and continuity after interruption. Choose the actual platform transition independently. |
+| [6:27–7:14](https://www.youtube.com/watch?v=Gfsd8NNuD9g&t=387s) | Phase 5–6. First use should lead to creating the first record. An empty search should explain the active query and offer refinement or reset. | Supply both states and walk the user back into useful content from each. |
+
+Frames at 0:41 and 1:20 show bottom navigation and the full-page hub, respectively; at 1:42 two phone screens illustrate density; at 6:05 the template sheet shows a dismiss action and a confirmation action. The creator identifies the inspiration catalogue segment as sponsored. The procedures do not depend on a paid catalogue. Additional Kole Jain uploads are catalogued in the companion creator-study record.
+
+## Fit with previous UXPeak study
+
+The [existing UXPeak mapping](../uxpeak-skill-map.md) already supplies gesture ownership, target stability, immediate state acknowledgement, reversal and reduced-motion checks. Kole's presentation adds a decision *before* that work: whether global tabs, a navigation hub, an independent destination or a temporary selection sheet best fits the content. Buildercult contributes a different question at direction selection: what role could a recurring element play in the actual task? Include both procedures where applicable and reuse the existing gesture checks in the prototype. General hierarchy, period controls and empty states overlap the [current design usage guide](../../../../.agents/skills/mobile-visual-accessibility/references/mobile-design-usage.md); the examples supply practical review cases.
+
+## Evidence coverage
+
+Captured the original English caption track for every studied lesson. Independently decoded each complete source audio stream to mono 16 kHz PCM and ran MLX Whisper base.en on contiguous windows of up to 110 seconds. Compared normalized caption and ASR word sequences using edit distance divided by the longer sequence length. These agreement figures describe two machine renditions. They cannot establish the correctness of product, financial or behavioral claims.
+
+| Original video | Decoded audio | Caption/ASR word agreement | Original frames inspected (min:sec) |
+|---|---:|---:|---|
+| Buildercult design genres | 559.972 s | 97.2% | 1:36, 2:31, 3:25, 4:08, 4:49, 6:18, 6:58, 8:25 |
+| Kole Jain mobile UI | 456.133 s | 98.8% | 0:41, 1:20, 1:42, 2:21, 3:17, 4:10, 6:05, 6:58 |
+| Buildercult Waterllama | 329.979 s | 85.7% | 0:49, 1:07, 1:56, 2:48, 3:12, 3:49 |
+| Buildercult Alarmy | 305.807 s | 91.9% | Audio/caption evidence |
+| Buildercult Tolan | 494.121 s | 80.1% | Audio/caption evidence |
+
+For Tolan the memory failures and editable notebook were checked against both renditions. For Waterllama the character/collection and idle-to-movement examples also have direct frame evidence. The operator’s private evidence archive under `~/Documents/Mobile Product Playbook Research/Design Creators/2026-12-08/<video-id>/` retains original media, captions, cleaned caption cues, recognition windows and sanitized source metadata. The framework stores original teaching notes and source links. End-to-end usability and cross-app transfer of these additions remain untested.

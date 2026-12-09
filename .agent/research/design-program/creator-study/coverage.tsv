@@ -1,0 +1,14 @@
+channel	video_id	selection	catalogue_seconds	decoded_seconds	source_media_sha256	content_evidence
+appbreakdownshow	NHIq3HnokOI	user seed	916	915.755	c0e7e9e35ba04f90fe7f45d86e719b81b6bc7170728be4e15983972c88a10e24	full ASR + sampled visuals
+appbreakdownshow	5C_GbASnAZc	companion	990	989.035	ca86a43590fcff4ddaf5baadf5475d5cd50f5b6a9abe0ef50491809dc28c9185	full ASR + sampled visuals
+buildercultai	7u3WoW0JtfA	companion	306	305.807	47df49d638e5a99bc435577e22d0cb28bfb8d8a70b4f40142f47e12086061913	full ASR + published captions
+buildercultai	gZojlvU-sTk	companion	330	329.979	28fe18c90dd760e161ae65b764322c6ce5cc8772468f5f5311c32cfc169a9680	full ASR + sampled visuals
+buildercultai	w7k7Z-6Cg44	user seed	560	559.972	4faf46e96ac6cde5fc2b3aa62b6f7d9abd86fb016cde515c59f49b70c311b3a4	full ASR + sampled visuals
+buildercultai	dJjf5mP-vN4	companion	495	494.121	2147cb768c7f6ea712ca294c52055f7777ac39a340c2367f96d51850845ad501	full ASR + published captions
+griffinwdesigns	Pjl0_XVRLvU	companion	704	703.915	0d57915eb799057d401ee7f1a0ba47999cc3cb98e44b91dd3f8f11070a4b341a	full ASR + sampled visuals
+griffinwdesigns	eQ74n4huAcA	user seed	423	422.955	cf0f974feb5630f394c12c8f94bfb723acda81a50a76502bbdec47066a973fbd	full ASR + sampled visuals
+kolejain	Gfsd8NNuD9g	user seed	457	456.133	bd061efee3aeee0cd58b3c64dc115c29a6b1b6d11f5a2674514accdadd903f9c	full ASR + sampled visuals
+kolejain	EcbgbKtOELY	user seed	563	562.759	7b62121e9bc25af64645bc6ea1373d3698d3053378ab4d8f4a16e3bc7bbe3231	full ASR + sampled visuals
+kolejain	7cTdCu8HMgM	companion	396	395.204	673783d9f3480e9bdd9ce20a478754675201405e6ae6fa8d1bdc55aea9246721	full ASR + sampled visuals
+kolejain	ADaQuZS04Rc	companion	292	292.014	bd6bfd7e4d72896d191345a9fe4c6f1ad7baeb35a6bce07cbda7ee4b7d3a81cc	full ASR + sampled visuals
+kolejain	Yr2uIcFZDDQ	companion (captions)	522			complete published English automatic captions

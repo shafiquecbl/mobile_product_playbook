@@ -1,0 +1,25 @@
+{
+  "device": "Samsung SM-G998B",
+  "build": "internal AI pilot, release",
+  "date": "2026-12-02",
+  "entry": "system Gallery, unedited crops of rendered human digital-pen handwriting",
+  "minus": {
+    "detected": "Find x1 when x2 = 7 and x0 = 2.\nx1 - x2 + x0 = 0",
+    "answer": "x1 = 5",
+    "expected": "x1 = 5"
+  },
+  "fraction": {
+    "detected": "Evaluate this expression for x = 3. 1 + x + x^2 / 2",
+    "answer": "17/2",
+    "expected": "17/2"
+  },
+  "power": {
+    "detected": "Find f(-3) using this function. f(y) = 2 + 2y + y^2",
+    "answer": "f(-3) = 5",
+    "expected": "f(-3) = 5"
+  },
+  "fraction_first_run": {
+    "detected": "Evaluate this expression for x = 3. 1 + x + x^2 / 2",
+    "answer": "Evaluating 1 + x + x^2 / 2 for x = 3 yields 5.5."
+  }
+}

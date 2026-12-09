@@ -1,0 +1,578 @@
+widget	libraries	kind	disposition	demo	reason	source
+AboutDialog	material.dart	constructible	gallery	AboutDialog	Search this SDK class in the gallery to open its live scene.	src/material/about.dart
+AboutListTile	material.dart	constructible	gallery	AboutListTile	Search this SDK class in the gallery to open its live scene.	src/material/about.dart
+AbsorbPointer	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+AbstractLayoutBuilder	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/layout_builder.dart
+ActionChip	material.dart	constructible	gallery	ActionChip	Search this SDK class in the gallery to open its live scene.	src/material/action_chip.dart
+ActionIconTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/action_icons_theme.dart
+ActionListener	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/actions.dart
+Actions	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/actions.dart
+AdaptiveTextSelectionToolbar	material.dart	constructible	gallery	AdaptiveTextSelectionToolbar	Search this SDK class in the gallery to open its live scene.	src/material/adaptive_text_selection_toolbar.dart
+AlertDialog	material.dart	constructible	gallery	AlertDialog	Search this SDK class in the gallery to open its live scene.	src/material/dialog.dart
+Align	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+AlignTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+AndroidView	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/platform_view.dart
+AndroidViewSurface	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/platform_view.dart
+AnimatedAlign	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedBuilder	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+AnimatedContainer	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedCrossFade	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/animated_cross_fade.dart
+AnimatedDefaultTextStyle	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedFractionallySizedBox	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedGrid	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/animated_scroll_view.dart
+AnimatedIcon	material.dart	constructible	gallery	AnimatedIcon	Search this SDK class in the gallery to open its live scene.	src/material/animated_icons.dart
+AnimatedList	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/animated_scroll_view.dart
+AnimatedModalBarrier	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/modal_barrier.dart
+AnimatedOpacity	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedPadding	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedPhysicalModel	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedPositioned	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedPositionedDirectional	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedRotation	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedScale	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedSize	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/animated_size.dart
+AnimatedSlide	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+AnimatedSwitcher	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/animated_switcher.dart
+AnimatedTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/theme.dart
+AnimatedWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/transitions.dart
+AnnotatedRegion	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/annotated_region.dart
+AppBar	material.dart	constructible	gallery	AppBar	Search this SDK class in the gallery to open its live scene.	src/material/app_bar.dart
+AppBarTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/app_bar_theme.dart
+AppKitView	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/platform_view.dart
+AspectRatio	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+Autocomplete	material.dart	constructible	gallery	Autocomplete	Search this SDK class in the gallery to open its live scene.	src/material/autocomplete.dart
+AutocompleteHighlightedOption	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/autocomplete.dart
+AutofillGroup	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/autofill.dart
+AutomaticKeepAlive	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/automatic_keep_alive.dart
+BackButton	material.dart	constructible	gallery	BackButton	Search this SDK class in the gallery to open its live scene.	src/material/action_buttons.dart
+BackButtonIcon	material.dart	constructible	gallery	BackButtonIcon	Search this SDK class in the gallery to open its live scene.	src/material/action_buttons.dart
+BackButtonListener	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/router.dart
+BackdropFilter	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+BackdropGroup	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+Badge	material.dart	constructible	gallery	Badge	Search this SDK class in the gallery to open its live scene.	src/material/badge.dart
+BadgeTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/badge_theme.dart
+Banner	cupertino.dart,material.dart,widgets.dart	constructible	gallery	Banner	Search this SDK class in the gallery to open its live scene.	src/widgets/banner.dart
+Baseline	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+BlockSemantics	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+BottomAppBar	material.dart	constructible	gallery	BottomAppBar	Search this SDK class in the gallery to open its live scene.	src/material/bottom_app_bar.dart
+BottomAppBarTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/bottom_app_bar_theme.dart
+BottomNavigationBar	material.dart	constructible	gallery	BottomNavigationBar	Search this SDK class in the gallery to open its live scene.	src/material/bottom_navigation_bar.dart
+BottomNavigationBarTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/bottom_navigation_bar_theme.dart
+BottomSheet	material.dart	constructible	gallery	BottomSheet	Search this SDK class in the gallery to open its live scene.	src/material/bottom_sheet.dart
+BoxScrollView	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/scroll_view.dart
+Builder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+ButtonBar	material.dart	constructible	gallery	ButtonBar	Search this SDK class in the gallery to open its live scene.	src/material/button_bar.dart
+ButtonBarTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/button_bar_theme.dart
+ButtonStyleButton	material.dart	abstract	type		Framework contract or privately constructed type.	src/material/button_style_button.dart
+ButtonTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/button_theme.dart
+CalendarDatePicker	material.dart	constructible	gallery	CalendarDatePicker	Search this SDK class in the gallery to open its live scene.	src/material/calendar_date_picker.dart
+CallbackShortcuts	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/shortcuts.dart
+Card	material.dart	constructible	gallery	Card	Search this SDK class in the gallery to open its live scene.	src/material/card.dart
+CardTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/card_theme.dart
+CarouselView	material.dart	constructible	gallery	CarouselView	Search this SDK class in the gallery to open its live scene.	src/material/carousel.dart
+CarouselViewTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/carousel_theme.dart
+Center	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+Checkbox	material.dart	constructible	gallery	Checkbox	Search this SDK class in the gallery to open its live scene.	src/material/checkbox.dart
+CheckboxListTile	material.dart	constructible	gallery	CheckboxListTile	Search this SDK class in the gallery to open its live scene.	src/material/checkbox_list_tile.dart
+CheckboxMenuButton	material.dart	constructible	gallery	CheckboxMenuButton	Search this SDK class in the gallery to open its live scene.	src/material/menu_anchor.dart
+CheckboxTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/checkbox_theme.dart
+CheckedModeBanner	cupertino.dart,material.dart,widgets.dart	constructible	developer		Development, debugging, or error instrumentation.	src/widgets/banner.dart
+CheckedPopupMenuItem	material.dart	constructible	gallery	CheckedPopupMenuItem	Search this SDK class in the gallery to open its live scene.	src/material/popup_menu.dart
+Chip	material.dart	constructible	gallery	Chip	Search this SDK class in the gallery to open its live scene.	src/material/chip.dart
+ChipTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/chip_theme.dart
+ChoiceChip	material.dart	constructible	gallery	ChoiceChip	Search this SDK class in the gallery to open its live scene.	src/material/choice_chip.dart
+CircleAvatar	material.dart	constructible	gallery	CircleAvatar	Search this SDK class in the gallery to open its live scene.	src/material/circle_avatar.dart
+CircularProgressIndicator	material.dart	constructible	gallery	CircularProgressIndicator	Search this SDK class in the gallery to open its live scene.	src/material/progress_indicator.dart
+ClipOval	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+ClipPath	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+ClipRRect	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+ClipRSuperellipse	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+ClipRect	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+CloseButton	material.dart	constructible	gallery	CloseButton	Search this SDK class in the gallery to open its live scene.	src/material/action_buttons.dart
+CloseButtonIcon	material.dart	constructible	gallery	CloseButtonIcon	Search this SDK class in the gallery to open its live scene.	src/material/action_buttons.dart
+ColorFiltered	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/color_filter.dart
+ColoredBox	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+Column	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+CompositedTransformFollower	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+CompositedTransformTarget	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+ConstrainedBox	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+ConstrainedLayoutBuilder	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/layout_builder.dart
+ConstraintsTransformBox	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+Container	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/container.dart
+CupertinoActionSheet	cupertino.dart	constructible	gallery	CupertinoActionSheet	Search this SDK class in the gallery to open its live scene.	src/cupertino/dialog.dart
+CupertinoActionSheetAction	cupertino.dart	constructible	gallery	CupertinoActionSheetAction	Search this SDK class in the gallery to open its live scene.	src/cupertino/dialog.dart
+CupertinoActivityIndicator	cupertino.dart	constructible	gallery	CupertinoActivityIndicator	Search this SDK class in the gallery to open its live scene.	src/cupertino/activity_indicator.dart
+CupertinoAdaptiveTextSelectionToolbar	cupertino.dart	constructible	gallery	CupertinoAdaptiveTextSelectionToolbar	Search this SDK class in the gallery to open its live scene.	src/cupertino/adaptive_text_selection_toolbar.dart
+CupertinoAlertDialog	cupertino.dart	constructible	gallery	CupertinoAlertDialog	Search this SDK class in the gallery to open its live scene.	src/cupertino/dialog.dart
+CupertinoApp	cupertino.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/cupertino/app.dart
+CupertinoButton	cupertino.dart	constructible	gallery	CupertinoButton	Search this SDK class in the gallery to open its live scene.	src/cupertino/button.dart
+CupertinoCheckbox	cupertino.dart	constructible	gallery	CupertinoCheckbox	Search this SDK class in the gallery to open its live scene.	src/cupertino/checkbox.dart
+CupertinoContextMenu	cupertino.dart	constructible	gallery	CupertinoContextMenu	Search this SDK class in the gallery to open its live scene.	src/cupertino/context_menu.dart
+CupertinoContextMenuAction	cupertino.dart	constructible	gallery	CupertinoContextMenuAction	Search this SDK class in the gallery to open its live scene.	src/cupertino/context_menu_action.dart
+CupertinoDatePicker	cupertino.dart	constructible	gallery	CupertinoDatePicker	Search this SDK class in the gallery to open its live scene.	src/cupertino/date_picker.dart
+CupertinoDesktopTextSelectionToolbar	cupertino.dart	constructible	gallery	CupertinoDesktopTextSelectionToolbar	Search this SDK class in the gallery to open its live scene.	src/cupertino/desktop_text_selection_toolbar.dart
+CupertinoDesktopTextSelectionToolbarButton	cupertino.dart	constructible	gallery	CupertinoDesktopTextSelectionToolbarButton	Search this SDK class in the gallery to open its live scene.	src/cupertino/desktop_text_selection_toolbar_button.dart
+CupertinoDialogAction	cupertino.dart	constructible	gallery	CupertinoDialogAction	Search this SDK class in the gallery to open its live scene.	src/cupertino/dialog.dart
+CupertinoExpansionTile	cupertino.dart	constructible	gallery	CupertinoExpansionTile	Search this SDK class in the gallery to open its live scene.	src/cupertino/expansion_tile.dart
+CupertinoFocusHalo	cupertino.dart	constructible	gallery	CupertinoFocusHalo	Search this SDK class in the gallery to open its live scene.	src/cupertino/cupertino_focus_halo.dart
+CupertinoFormRow	cupertino.dart	constructible	gallery	CupertinoFormRow	Search this SDK class in the gallery to open its live scene.	src/cupertino/form_row.dart
+CupertinoFormSection	cupertino.dart	constructible	gallery	CupertinoFormSection	Search this SDK class in the gallery to open its live scene.	src/cupertino/form_section.dart
+CupertinoFullscreenDialogTransition	cupertino.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/cupertino/route.dart
+CupertinoLinearActivityIndicator	cupertino.dart	constructible	gallery	CupertinoLinearActivityIndicator	Search this SDK class in the gallery to open its live scene.	src/cupertino/activity_indicator.dart
+CupertinoListSection	cupertino.dart	constructible	gallery	CupertinoListSection	Search this SDK class in the gallery to open its live scene.	src/cupertino/list_section.dart
+CupertinoListTile	cupertino.dart	constructible	gallery	CupertinoListTile	Search this SDK class in the gallery to open its live scene.	src/cupertino/list_tile.dart
+CupertinoListTileChevron	cupertino.dart	constructible	gallery	CupertinoListTileChevron	Search this SDK class in the gallery to open its live scene.	src/cupertino/list_tile.dart
+CupertinoMagnifier	cupertino.dart	constructible	gallery	CupertinoMagnifier	Search this SDK class in the gallery to open its live scene.	src/cupertino/magnifier.dart
+CupertinoMenuAnchor	cupertino.dart	constructible	gallery	CupertinoMenuAnchor	Search this SDK class in the gallery to open its live scene.	src/cupertino/menu_anchor.dart
+CupertinoMenuDivider	cupertino.dart	constructible	gallery	CupertinoMenuDivider	Search this SDK class in the gallery to open its live scene.	src/cupertino/menu_anchor.dart
+CupertinoMenuItem	cupertino.dart	constructible	gallery	CupertinoMenuItem	Search this SDK class in the gallery to open its live scene.	src/cupertino/menu_anchor.dart
+CupertinoNavigationBar	cupertino.dart	constructible	gallery	CupertinoNavigationBar	Search this SDK class in the gallery to open its live scene.	src/cupertino/nav_bar.dart
+CupertinoNavigationBarBackButton	cupertino.dart	constructible	gallery	CupertinoNavigationBarBackButton	Search this SDK class in the gallery to open its live scene.	src/cupertino/nav_bar.dart
+CupertinoPageScaffold	cupertino.dart	constructible	gallery	CupertinoPageScaffold	Search this SDK class in the gallery to open its live scene.	src/cupertino/page_scaffold.dart
+CupertinoPageScaffoldBackgroundColor	cupertino.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/cupertino/page_scaffold.dart
+CupertinoPageTransition	cupertino.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/cupertino/route.dart
+CupertinoPicker	cupertino.dart	constructible	gallery	CupertinoPicker	Search this SDK class in the gallery to open its live scene.	src/cupertino/picker.dart
+CupertinoPickerDefaultSelectionOverlay	cupertino.dart	constructible	gallery	CupertinoPickerDefaultSelectionOverlay	Search this SDK class in the gallery to open its live scene.	src/cupertino/picker.dart
+CupertinoPopupSurface	cupertino.dart	constructible	gallery	CupertinoPopupSurface	Search this SDK class in the gallery to open its live scene.	src/cupertino/dialog.dart
+CupertinoRadio	cupertino.dart	constructible	gallery	CupertinoRadio	Search this SDK class in the gallery to open its live scene.	src/cupertino/radio.dart
+CupertinoScrollbar	cupertino.dart	constructible	gallery	CupertinoScrollbar	Search this SDK class in the gallery to open its live scene.	src/cupertino/scrollbar.dart
+CupertinoSearchTextField	cupertino.dart	constructible	gallery	CupertinoSearchTextField	Search this SDK class in the gallery to open its live scene.	src/cupertino/search_field.dart
+CupertinoSegmentedControl	cupertino.dart	constructible	gallery	CupertinoSegmentedControl	Search this SDK class in the gallery to open its live scene.	src/cupertino/segmented_control.dart
+CupertinoSheetTransition	cupertino.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/cupertino/sheet.dart
+CupertinoSlider	cupertino.dart	constructible	gallery	CupertinoSlider	Search this SDK class in the gallery to open its live scene.	src/cupertino/slider.dart
+CupertinoSlidingSegmentedControl	cupertino.dart	constructible	gallery	CupertinoSlidingSegmentedControl	Search this SDK class in the gallery to open its live scene.	src/cupertino/sliding_segmented_control.dart
+CupertinoSliverNavigationBar	cupertino.dart	constructible	gallery	CupertinoSliverNavigationBar	Search this SDK class in the gallery to open its live scene.	src/cupertino/nav_bar.dart
+CupertinoSliverRefreshControl	cupertino.dart	constructible	gallery	CupertinoSliverRefreshControl	Search this SDK class in the gallery to open its live scene.	src/cupertino/refresh.dart
+CupertinoSpellCheckSuggestionsToolbar	cupertino.dart	constructible	gallery	CupertinoSpellCheckSuggestionsToolbar	Search this SDK class in the gallery to open its live scene.	src/cupertino/spell_check_suggestions_toolbar.dart
+CupertinoSwitch	cupertino.dart	constructible	gallery	CupertinoSwitch	Search this SDK class in the gallery to open its live scene.	src/cupertino/switch.dart
+CupertinoTabBar	cupertino.dart	constructible	gallery	CupertinoTabBar	Search this SDK class in the gallery to open its live scene.	src/cupertino/bottom_tab_bar.dart
+CupertinoTabScaffold	cupertino.dart	constructible	gallery	CupertinoTabScaffold	Search this SDK class in the gallery to open its live scene.	src/cupertino/tab_scaffold.dart
+CupertinoTabView	cupertino.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/cupertino/tab_view.dart
+CupertinoTextField	cupertino.dart	constructible	gallery	CupertinoTextField	Search this SDK class in the gallery to open its live scene.	src/cupertino/text_field.dart
+CupertinoTextFormFieldRow	cupertino.dart	constructible	gallery	CupertinoTextFormFieldRow	Search this SDK class in the gallery to open its live scene.	src/cupertino/text_form_field_row.dart
+CupertinoTextMagnifier	cupertino.dart	constructible	gallery	CupertinoTextMagnifier	Search this SDK class in the gallery to open its live scene.	src/cupertino/magnifier.dart
+CupertinoTextSelectionToolbar	cupertino.dart	constructible	gallery	CupertinoTextSelectionToolbar	Search this SDK class in the gallery to open its live scene.	src/cupertino/text_selection_toolbar.dart
+CupertinoTextSelectionToolbarButton	cupertino.dart	constructible	gallery	CupertinoTextSelectionToolbarButton	Search this SDK class in the gallery to open its live scene.	src/cupertino/text_selection_toolbar_button.dart
+CupertinoTheme	cupertino.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/cupertino/theme.dart
+CupertinoTimerPicker	cupertino.dart	constructible	gallery	CupertinoTimerPicker	Search this SDK class in the gallery to open its live scene.	src/cupertino/date_picker.dart
+CupertinoUserInterfaceLevel	cupertino.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/cupertino/interface_level.dart
+CustomMultiChildLayout	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+CustomPaint	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+CustomScrollView	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/scroll_view.dart
+CustomSingleChildLayout	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+DataTable	material.dart	constructible	gallery	DataTable	Search this SDK class in the gallery to open its live scene.	src/material/data_table.dart
+DataTableTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/data_table_theme.dart
+DatePickerDialog	material.dart	constructible	gallery	DatePickerDialog	Search this SDK class in the gallery to open its live scene.	src/material/date_picker.dart
+DatePickerTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/date_picker_theme.dart
+DateRangePickerDialog	material.dart	constructible	gallery	DateRangePickerDialog	Search this SDK class in the gallery to open its live scene.	src/material/date_picker.dart
+DecoratedBox	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/container.dart
+DecoratedBoxTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+DecoratedSliver	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/decorated_sliver.dart
+DefaultAssetBundle	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+DefaultSelectionStyle	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/default_selection_style.dart
+DefaultTabController	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/tab_controller.dart
+DefaultTextEditingShortcuts	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/default_text_editing_shortcuts.dart
+DefaultTextHeightBehavior	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/text.dart
+DefaultTextStyle	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/text.dart
+DefaultTextStyleTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+DesktopTextSelectionToolbar	material.dart	constructible	gallery	DesktopTextSelectionToolbar	Search this SDK class in the gallery to open its live scene.	src/material/desktop_text_selection_toolbar.dart
+DesktopTextSelectionToolbarButton	material.dart	constructible	gallery	DesktopTextSelectionToolbarButton	Search this SDK class in the gallery to open its live scene.	src/material/desktop_text_selection_toolbar_button.dart
+DeviceOrientationBuilder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/orientation_builder.dart
+Dialog	material.dart	constructible	gallery	Dialog	Search this SDK class in the gallery to open its live scene.	src/material/dialog.dart
+DialogTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/dialog_theme.dart
+Directionality	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+DisableWidgetInspectorScope	cupertino.dart,material.dart,widgets.dart	constructible	developer		Development, debugging, or error instrumentation.	src/widgets/widget_inspector.dart
+Dismissible	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/dismissible.dart
+DisplayFeatureSubScreen	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/display_feature_sub_screen.dart
+Divider	material.dart	constructible	gallery	Divider	Search this SDK class in the gallery to open its live scene.	src/material/divider.dart
+DividerTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/divider_theme.dart
+DragBoundary	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/drag_boundary.dart
+DragTarget	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/drag_target.dart
+Draggable	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/drag_target.dart
+DraggableScrollableActuator	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/draggable_scrollable_sheet.dart
+DraggableScrollableSheet	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/draggable_scrollable_sheet.dart
+Drawer	material.dart	constructible	gallery	Drawer	Search this SDK class in the gallery to open its live scene.	src/material/drawer.dart
+DrawerButton	material.dart	constructible	gallery	DrawerButton	Search this SDK class in the gallery to open its live scene.	src/material/action_buttons.dart
+DrawerButtonIcon	material.dart	constructible	gallery	DrawerButtonIcon	Search this SDK class in the gallery to open its live scene.	src/material/action_buttons.dart
+DrawerController	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/drawer.dart
+DrawerHeader	material.dart	constructible	gallery	DrawerHeader	Search this SDK class in the gallery to open its live scene.	src/material/drawer_header.dart
+DrawerTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/drawer_theme.dart
+DropdownButton	material.dart	constructible	gallery	DropdownButton	Search this SDK class in the gallery to open its live scene.	src/material/dropdown.dart
+DropdownButtonFormField	material.dart	constructible	gallery	DropdownButtonFormField	Search this SDK class in the gallery to open its live scene.	src/material/dropdown.dart
+DropdownButtonHideUnderline	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/dropdown.dart
+DropdownMenu	material.dart	constructible	gallery	DropdownMenu	Search this SDK class in the gallery to open its live scene.	src/material/dropdown_menu.dart
+DropdownMenuFormField	material.dart	constructible	gallery	DropdownMenuFormField	Search this SDK class in the gallery to open its live scene.	src/material/dropdown_menu_form_field.dart
+DropdownMenuItem	material.dart	constructible	gallery	DropdownMenuItem	Search this SDK class in the gallery to open its live scene.	src/material/dropdown.dart
+DropdownMenuTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/dropdown_menu_theme.dart
+DualTransitionBuilder	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/dual_transition_builder.dart
+EditableText	cupertino.dart,material.dart,widgets.dart	constructible	gallery	EditableText	Search this SDK class in the gallery to open its live scene.	src/widgets/editable_text.dart
+ElevatedButton	material.dart	constructible	gallery	ElevatedButton	Search this SDK class in the gallery to open its live scene.	src/material/elevated_button.dart
+ElevatedButtonTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/elevated_button_theme.dart
+EnableWidgetInspectorScope	cupertino.dart,material.dart,widgets.dart	constructible	developer		Development, debugging, or error instrumentation.	src/widgets/widget_inspector.dart
+EndDrawerButton	material.dart	constructible	gallery	EndDrawerButton	Search this SDK class in the gallery to open its live scene.	src/material/action_buttons.dart
+EndDrawerButtonIcon	material.dart	constructible	gallery	EndDrawerButtonIcon	Search this SDK class in the gallery to open its live scene.	src/material/action_buttons.dart
+ErrorWidget	cupertino.dart,material.dart,widgets.dart	constructible	developer		Development, debugging, or error instrumentation.	src/widgets/framework.dart
+ExcludeFocus	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/focus_scope.dart
+ExcludeFocusTraversal	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/focus_traversal.dart
+ExcludeSemantics	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+ExpandIcon	material.dart	constructible	gallery	ExpandIcon	Search this SDK class in the gallery to open its live scene.	src/material/expand_icon.dart
+Expanded	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+Expansible	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/expansible.dart
+ExpansionPanelList	material.dart	constructible	gallery	ExpansionPanelList	Search this SDK class in the gallery to open its live scene.	src/material/expansion_panel.dart
+ExpansionTile	material.dart	constructible	gallery	ExpansionTile	Search this SDK class in the gallery to open its live scene.	src/material/expansion_tile.dart
+ExpansionTileTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/expansion_tile_theme.dart
+FadeInImage	cupertino.dart,material.dart,widgets.dart	constructible	gallery	FadeInImage	Search this SDK class in the gallery to open its live scene.	src/widgets/fade_in_image.dart
+FadeTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+FilledButton	material.dart	constructible	gallery	FilledButton	Search this SDK class in the gallery to open its live scene.	src/material/filled_button.dart
+FilledButtonTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/filled_button_theme.dart
+FilterChip	material.dart	constructible	gallery	FilterChip	Search this SDK class in the gallery to open its live scene.	src/material/filter_chip.dart
+FittedBox	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+Flex	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+Flexible	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+FlexibleSpaceBar	material.dart	constructible	gallery	FlexibleSpaceBar	Search this SDK class in the gallery to open its live scene.	src/material/flexible_space_bar.dart
+FlexibleSpaceBarSettings	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/flexible_space_bar.dart
+FloatingActionButton	material.dart	constructible	gallery	FloatingActionButton	Search this SDK class in the gallery to open its live scene.	src/material/floating_action_button.dart
+FloatingActionButtonTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/floating_action_button_theme.dart
+Flow	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+FlutterLogo	cupertino.dart,material.dart,widgets.dart	constructible	gallery	FlutterLogo	Search this SDK class in the gallery to open its live scene.	src/widgets/flutter_logo.dart
+Focus	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/focus_scope.dart
+FocusScope	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/focus_scope.dart
+FocusTraversalGroup	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/focus_traversal.dart
+FocusTraversalOrder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/focus_traversal.dart
+FocusableActionDetector	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/actions.dart
+Form	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/form.dart
+FormField	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/form.dart
+FractionalTranslation	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+FractionallySizedBox	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+FutureBuilder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/async.dart
+GestureDetector	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/gesture_detector.dart
+GlowingOverscrollIndicator	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/overscroll_indicator.dart
+GridPaper	cupertino.dart,material.dart,widgets.dart	constructible	developer		Development, debugging, or error instrumentation.	src/widgets/grid_paper.dart
+GridTile	material.dart	constructible	gallery	GridTile	Search this SDK class in the gallery to open its live scene.	src/material/grid_tile.dart
+GridTileBar	material.dart	constructible	gallery	GridTileBar	Search this SDK class in the gallery to open its live scene.	src/material/grid_tile_bar.dart
+GridView	cupertino.dart,material.dart,widgets.dart	constructible	gallery	GridView	Search this SDK class in the gallery to open its live scene.	src/widgets/scroll_view.dart
+Hero	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/heroes.dart
+HeroControllerScope	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/navigator.dart
+HeroMode	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/heroes.dart
+HtmlElementView	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/platform_view.dart
+Icon	cupertino.dart,material.dart,widgets.dart	constructible	gallery	Icon	Search this SDK class in the gallery to open its live scene.	src/widgets/icon.dart
+IconButton	material.dart	constructible	gallery	IconButton	Search this SDK class in the gallery to open its live scene.	src/material/icon_button.dart
+IconButtonTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/icon_button_theme.dart
+IconTheme	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/widgets/icon_theme.dart
+IgnoreBaseline	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+IgnorePointer	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+Image	cupertino.dart,material.dart,widgets.dart	constructible	gallery	Image	Search this SDK class in the gallery to open its live scene.	src/widgets/image.dart
+ImageFiltered	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/image_filter.dart
+ImageIcon	cupertino.dart,material.dart,widgets.dart	constructible	gallery	ImageIcon	Search this SDK class in the gallery to open its live scene.	src/widgets/image_icon.dart
+ImplicitlyAnimatedWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/implicit_animations.dart
+IndexedSemantics	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+IndexedStack	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/indexed_stack.dart
+InheritedCupertinoTheme	cupertino.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/cupertino/theme.dart
+InheritedModel	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/inherited_model.dart
+InheritedNotifier	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/inherited_notifier.dart
+InheritedTheme	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/inherited_theme.dart
+InheritedWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/framework.dart
+Ink	material.dart	constructible	gallery	Ink	Search this SDK class in the gallery to open its live scene.	src/material/ink_decoration.dart
+InkResponse	material.dart	constructible	gallery	InkResponse	Search this SDK class in the gallery to open its live scene.	src/material/ink_well.dart
+InkWell	material.dart	constructible	gallery	InkWell	Search this SDK class in the gallery to open its live scene.	src/material/ink_well.dart
+InputChip	material.dart	constructible	gallery	InputChip	Search this SDK class in the gallery to open its live scene.	src/material/input_chip.dart
+InputDatePickerFormField	material.dart	constructible	gallery	InputDatePickerFormField	Search this SDK class in the gallery to open its live scene.	src/material/input_date_picker_form_field.dart
+InputDecorationTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/input_decorator.dart
+InputDecorator	material.dart	constructible	gallery	InputDecorator	Search this SDK class in the gallery to open its live scene.	src/material/input_decorator.dart
+InspectorButton	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/widget_inspector.dart
+InteractiveViewer	cupertino.dart,material.dart,widgets.dart	constructible	gallery	InteractiveViewer	Search this SDK class in the gallery to open its live scene.	src/widgets/interactive_viewer.dart
+IntrinsicHeight	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+IntrinsicWidth	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+KeepAlive	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/sliver.dart
+KeyboardListener	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/keyboard_listener.dart
+KeyedSubtree	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+LayoutBuilder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/layout_builder.dart
+LayoutId	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+LeafRenderObjectWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/framework.dart
+LicensePage	material.dart	constructible	gallery	LicensePage	Search this SDK class in the gallery to open its live scene.	src/material/about.dart
+LimitedBox	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+LinearProgressIndicator	material.dart	constructible	gallery	LinearProgressIndicator	Search this SDK class in the gallery to open its live scene.	src/material/progress_indicator.dart
+ListBody	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+ListTile	material.dart	constructible	gallery	ListTile	Search this SDK class in the gallery to open its live scene.	src/material/list_tile.dart
+ListTileTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/list_tile_theme.dart
+ListView	cupertino.dart,material.dart,widgets.dart	constructible	gallery	ListView	Search this SDK class in the gallery to open its live scene.	src/widgets/scroll_view.dart
+ListWheelScrollView	cupertino.dart,material.dart,widgets.dart	constructible	gallery	ListWheelScrollView	Search this SDK class in the gallery to open its live scene.	src/widgets/list_wheel_scroll_view.dart
+ListWheelViewport	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/list_wheel_scroll_view.dart
+ListenableBuilder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/transitions.dart
+Listener	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+Localizations	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/localizations.dart
+LongPressDraggable	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/drag_target.dart
+LookupBoundary	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/lookup_boundary.dart
+Magnifier	material.dart	constructible	gallery	Magnifier	Search this SDK class in the gallery to open its live scene.	src/material/magnifier.dart
+Material	material.dart	constructible	gallery	Material	Search this SDK class in the gallery to open its live scene.	src/material/material.dart
+MaterialApp	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/app.dart
+MaterialBanner	material.dart	constructible	gallery	MaterialBanner	Search this SDK class in the gallery to open its live scene.	src/material/banner.dart
+MaterialBannerTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/banner_theme.dart
+MaterialButton	material.dart	constructible	gallery	MaterialButton	Search this SDK class in the gallery to open its live scene.	src/material/material_button.dart
+MatrixTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+MediaQuery	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/media_query.dart
+MenuAcceleratorCallbackBinding	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/menu_anchor.dart
+MenuAcceleratorLabel	material.dart	constructible	gallery	MenuAcceleratorLabel	Search this SDK class in the gallery to open its live scene.	src/material/menu_anchor.dart
+MenuAnchor	material.dart	constructible	gallery	MenuAnchor	Search this SDK class in the gallery to open its live scene.	src/material/menu_anchor.dart
+MenuBar	material.dart	constructible	gallery	MenuBar	Search this SDK class in the gallery to open its live scene.	src/material/menu_anchor.dart
+MenuBarTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/menu_bar_theme.dart
+MenuButtonTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/menu_button_theme.dart
+MenuItemButton	material.dart	constructible	gallery	MenuItemButton	Search this SDK class in the gallery to open its live scene.	src/material/menu_anchor.dart
+MenuTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/menu_theme.dart
+MergeSemantics	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+MergeableMaterial	material.dart	constructible	gallery	MergeableMaterial	Search this SDK class in the gallery to open its live scene.	src/material/mergeable_material.dart
+MetaData	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+ModalBarrier	cupertino.dart,material.dart,widgets.dart	constructible	gallery	ModalBarrier	Search this SDK class in the gallery to open its live scene.	src/widgets/modal_barrier.dart
+MouseRegion	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+MultiChildRenderObjectWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/framework.dart
+NavigationBar	material.dart	constructible	gallery	NavigationBar	Search this SDK class in the gallery to open its live scene.	src/material/navigation_bar.dart
+NavigationBarTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/navigation_bar_theme.dart
+NavigationDestination	material.dart	constructible	gallery	NavigationDestination	Search this SDK class in the gallery to open its live scene.	src/material/navigation_bar.dart
+NavigationDrawer	material.dart	constructible	gallery	NavigationDrawer	Search this SDK class in the gallery to open its live scene.	src/material/navigation_drawer.dart
+NavigationDrawerDestination	material.dart	constructible	gallery	NavigationDrawerDestination	Search this SDK class in the gallery to open its live scene.	src/material/navigation_drawer.dart
+NavigationDrawerTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/navigation_drawer_theme.dart
+NavigationIndicator	material.dart	constructible	gallery	NavigationIndicator	Search this SDK class in the gallery to open its live scene.	src/material/navigation_bar.dart
+NavigationRail	material.dart	constructible	gallery	NavigationRail	Search this SDK class in the gallery to open its live scene.	src/material/navigation_rail.dart
+NavigationRailTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/navigation_rail_theme.dart
+NavigationToolbar	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/navigation_toolbar.dart
+Navigator	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/navigator.dart
+NavigatorPopHandler	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/navigator_pop_handler.dart
+NestedScrollView	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/nested_scroll_view.dart
+NestedScrollViewViewport	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/nested_scroll_view.dart
+NotificationListener	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/notification_listener.dart
+ObstructingPreferredSizeWidget	cupertino.dart	abstract	type		Framework contract or privately constructed type.	src/cupertino/page_scaffold.dart
+Offstage	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+Opacity	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+OrientationBuilder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/orientation_builder.dart
+OutlinedButton	material.dart	constructible	gallery	OutlinedButton	Search this SDK class in the gallery to open its live scene.	src/material/outlined_button.dart
+OutlinedButtonTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/outlined_button_theme.dart
+OverflowBar	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/overflow_bar.dart
+OverflowBox	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+Overlay	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/overlay.dart
+OverlayPortal	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/overlay.dart
+Padding	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+PageStorage	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/page_storage.dart
+PageView	cupertino.dart,material.dart,widgets.dart	constructible	gallery	PageView	Search this SDK class in the gallery to open its live scene.	src/widgets/page_view.dart
+PaginatedDataTable	material.dart	constructible	gallery	PaginatedDataTable	Search this SDK class in the gallery to open its live scene.	src/material/paginated_data_table.dart
+ParentDataWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/framework.dart
+PerformanceOverlay	cupertino.dart,material.dart,widgets.dart	constructible	developer		Development, debugging, or error instrumentation.	src/widgets/performance_overlay.dart
+PhysicalModel	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+PhysicalShape	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+PinnedHeaderSliver	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/pinned_header_sliver.dart
+Placeholder	cupertino.dart,material.dart,widgets.dart	constructible	developer		Development, debugging, or error instrumentation.	src/widgets/placeholder.dart
+PlatformMenuBar	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/platform_menu_bar.dart
+PlatformSelectableRegionContextMenu	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/_platform_selectable_region_context_menu_io.dart
+PlatformViewLink	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/platform_view.dart
+PlatformViewSurface	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/platform_view.dart
+PopScope	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/pop_scope.dart
+PopupMenuButton	material.dart	constructible	gallery	PopupMenuButton	Search this SDK class in the gallery to open its live scene.	src/material/popup_menu.dart
+PopupMenuDivider	material.dart	constructible	gallery	PopupMenuDivider	Search this SDK class in the gallery to open its live scene.	src/material/popup_menu.dart
+PopupMenuEntry	material.dart	abstract	type		Framework contract or privately constructed type.	src/material/popup_menu.dart
+PopupMenuItem	material.dart	constructible	gallery	PopupMenuItem	Search this SDK class in the gallery to open its live scene.	src/material/popup_menu.dart
+PopupMenuTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/popup_menu_theme.dart
+Positioned	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+PositionedDirectional	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+PositionedTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+PreferredSize	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/preferred_size.dart
+PreferredSizeWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/preferred_size.dart
+PrimaryScrollController	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/primary_scroll_controller.dart
+ProgressIndicator	material.dart	abstract	type		Framework contract or privately constructed type.	src/material/progress_indicator.dart
+ProgressIndicatorTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/progress_indicator_theme.dart
+ProxyWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/framework.dart
+Radio	material.dart	constructible	gallery	Radio	Search this SDK class in the gallery to open its live scene.	src/material/radio.dart
+RadioGroup	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/radio_group.dart
+RadioListTile	material.dart	constructible	gallery	RadioListTile	Search this SDK class in the gallery to open its live scene.	src/material/radio_list_tile.dart
+RadioMenuButton	material.dart	constructible	gallery	RadioMenuButton	Search this SDK class in the gallery to open its live scene.	src/material/menu_anchor.dart
+RadioTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/radio_theme.dart
+RangeSlider	material.dart	constructible	gallery	RangeSlider	Search this SDK class in the gallery to open its live scene.	src/material/range_slider.dart
+RawAutocomplete	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Supplies a low-level host, builder, or input behavior for a composed control.	src/widgets/autocomplete.dart
+RawChip	material.dart	constructible	gallery	RawChip	Search this SDK class in the gallery to open its live scene.	src/material/chip.dart
+RawGestureDetector	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Supplies a low-level host, builder, or input behavior for a composed control.	src/widgets/gesture_detector.dart
+RawImage	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+RawKeyboardListener	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/raw_keyboard_listener.dart
+RawMagnifier	cupertino.dart,material.dart,widgets.dart	constructible	gallery	RawMagnifier	Search this SDK class in the gallery to open its live scene.	src/widgets/magnifier.dart
+RawMaterialButton	material.dart	constructible	gallery	RawMaterialButton	Search this SDK class in the gallery to open its live scene.	src/material/button.dart
+RawMenuAnchor	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Supplies a low-level host, builder, or input behavior for a composed control.	src/widgets/raw_menu_anchor.dart
+RawMenuAnchorGroup	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Supplies a low-level host, builder, or input behavior for a composed control.	src/widgets/raw_menu_anchor.dart
+RawRadio	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Supplies a low-level host, builder, or input behavior for a composed control.	src/widgets/raw_radio.dart
+RawScrollbar	cupertino.dart,material.dart,widgets.dart	constructible	gallery	RawScrollbar	Search this SDK class in the gallery to open its live scene.	src/widgets/scrollbar.dart
+RawTooltip	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Supplies a low-level host, builder, or input behavior for a composed control.	src/widgets/raw_tooltip.dart
+RawView	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/view.dart
+RefreshIndicator	material.dart	constructible	gallery	RefreshIndicator	Search this SDK class in the gallery to open its live scene.	src/material/refresh_indicator.dart
+RefreshProgressIndicator	material.dart	constructible	gallery	RefreshProgressIndicator	Search this SDK class in the gallery to open its live scene.	src/material/progress_indicator.dart
+RelativePositionedTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+RenderObjectToWidgetAdapter	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/adapter.dart
+RenderObjectWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/framework.dart
+ReorderableDelayedDragStartListener	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/reorderable_list.dart
+ReorderableDragStartListener	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/reorderable_list.dart
+ReorderableList	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/reorderable_list.dart
+ReorderableListView	material.dart	constructible	gallery	ReorderableListView	Search this SDK class in the gallery to open its live scene.	src/material/reorderable_list.dart
+RepaintBoundary	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+RepeatingAnimationBuilder	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/repeating_animation_builder.dart
+RestorationScope	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/restoration.dart
+RichText	cupertino.dart,material.dart,widgets.dart	constructible	gallery	RichText	Search this SDK class in the gallery to open its live scene.	src/widgets/basic.dart
+RootRestorationScope	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/restoration.dart
+RootWidget	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/binding.dart
+RotatedBox	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+RotationTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+Router	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/router.dart
+Row	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+SafeArea	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/safe_area.dart
+Scaffold	material.dart	constructible	gallery	Scaffold	Search this SDK class in the gallery to open its live scene.	src/material/scaffold.dart
+ScaffoldMessenger	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/scaffold.dart
+ScaleTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+ScrollConfiguration	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/scroll_configuration.dart
+ScrollNotificationObserver	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/scroll_notification_observer.dart
+ScrollView	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/scroll_view.dart
+Scrollable	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/scrollable.dart
+Scrollbar	material.dart	constructible	gallery	Scrollbar	Search this SDK class in the gallery to open its live scene.	src/material/scrollbar.dart
+ScrollbarTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/scrollbar_theme.dart
+SearchAnchor	material.dart	constructible	gallery	SearchAnchor	Search this SDK class in the gallery to open its live scene.	src/material/search_anchor.dart
+SearchBar	material.dart	constructible	gallery	SearchBar	Search this SDK class in the gallery to open its live scene.	src/material/search_anchor.dart
+SearchBarTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/search_bar_theme.dart
+SearchViewTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/search_view_theme.dart
+SegmentedButton	material.dart	constructible	gallery	SegmentedButton	Search this SDK class in the gallery to open its live scene.	src/material/segmented_button.dart
+SegmentedButtonTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/segmented_button_theme.dart
+SelectableRegion	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Supplies a low-level host, builder, or input behavior for a composed control.	src/widgets/selectable_region.dart
+SelectableRegionSelectionStatusScope	cupertino.dart,material.dart,widgets.dart	private construction	type		Framework contract or privately constructed type.	src/widgets/selectable_region.dart
+SelectableText	material.dart	constructible	gallery	SelectableText	Search this SDK class in the gallery to open its live scene.	src/material/selectable_text.dart
+SelectionArea	material.dart	constructible	gallery	SelectionArea	Search this SDK class in the gallery to open its live scene.	src/material/selection_area.dart
+SelectionContainer	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/selection_container.dart
+SelectionListener	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/selectable_region.dart
+SelectionRegistrarScope	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/selection_container.dart
+Semantics	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+SemanticsDebugger	cupertino.dart,material.dart,widgets.dart	constructible	developer		Development, debugging, or error instrumentation.	src/widgets/semantics_debugger.dart
+SensitiveContent	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/sensitive_content.dart
+ShaderMask	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+SharedAppData	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/shared_app_data.dart
+ShortcutRegistrar	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/shortcuts.dart
+Shortcuts	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/shortcuts.dart
+ShrinkWrappingViewport	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/viewport.dart
+SimpleDialog	material.dart	constructible	gallery	SimpleDialog	Search this SDK class in the gallery to open its live scene.	src/material/dialog.dart
+SimpleDialogOption	material.dart	constructible	gallery	SimpleDialogOption	Search this SDK class in the gallery to open its live scene.	src/material/dialog.dart
+SingleChildRenderObjectWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/framework.dart
+SingleChildScrollView	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/single_child_scroll_view.dart
+SizeChangedLayoutNotifier	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/size_changed_layout_notifier.dart
+SizeTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+SizedBox	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+SizedOverflowBox	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+SlideTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+Slider	material.dart	constructible	gallery	Slider	Search this SDK class in the gallery to open its live scene.	src/material/slider.dart
+SliderTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/slider_theme.dart
+SliverAnimatedGrid	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/animated_scroll_view.dart
+SliverAnimatedList	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/animated_scroll_view.dart
+SliverAnimatedOpacity	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/implicit_animations.dart
+SliverAppBar	material.dart	constructible	gallery	SliverAppBar	Search this SDK class in the gallery to open its live scene.	src/material/app_bar.dart
+SliverClipRRect	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/sliver_clip.dart
+SliverClipRect	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/sliver_clip.dart
+SliverConstrainedCrossAxis	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver.dart
+SliverCrossAxisExpanded	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver.dart
+SliverCrossAxisGroup	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver.dart
+SliverEnsureSemantics	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/sliver.dart
+SliverFadeTransition	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/transitions.dart
+SliverFillRemaining	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver_fill.dart
+SliverFillViewport	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver_fill.dart
+SliverFixedExtentList	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver.dart
+SliverFloatingHeader	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/sliver_floating_header.dart
+SliverGrid	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver.dart
+SliverIgnorePointer	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/sliver.dart
+SliverLayoutBuilder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/sliver_layout_builder.dart
+SliverList	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver.dart
+SliverMainAxisGroup	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver.dart
+SliverMultiBoxAdaptorWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/sliver.dart
+SliverOffstage	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver.dart
+SliverOpacity	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/sliver.dart
+SliverOverlapAbsorber	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/nested_scroll_view.dart
+SliverOverlapInjector	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/nested_scroll_view.dart
+SliverPadding	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+SliverPersistentHeader	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver_persistent_header.dart
+SliverPrototypeExtentList	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver_prototype_extent_list.dart
+SliverReorderableList	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/reorderable_list.dart
+SliverResizingHeader	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/sliver_resizing_header.dart
+SliverSafeArea	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/safe_area.dart
+SliverSemantics	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+SliverToBoxAdapter	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+SliverVariedExtentList	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/sliver.dart
+SliverVisibility	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/indexed_stack.dart
+SliverWithKeepAliveWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/sliver.dart
+SlottedMultiChildRenderObjectWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/slotted_render_object_widget.dart
+SnackBar	material.dart	constructible	gallery	SnackBar	Search this SDK class in the gallery to open its live scene.	src/material/snack_bar.dart
+SnackBarAction	material.dart	constructible	gallery	SnackBarAction	Search this SDK class in the gallery to open its live scene.	src/material/snack_bar.dart
+SnackBarTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/snack_bar_theme.dart
+SnapshotWidget	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/snapshot_widget.dart
+Spacer	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/spacer.dart
+SpellCheckSuggestionsToolbar	material.dart	constructible	gallery	SpellCheckSuggestionsToolbar	Search this SDK class in the gallery to open its live scene.	src/material/spell_check_suggestions_toolbar.dart
+Stack	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+StatefulBuilder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+StatefulWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/framework.dart
+StatelessWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/framework.dart
+StatusTransitionWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/status_transitions.dart
+Stepper	material.dart	constructible	gallery	Stepper	Search this SDK class in the gallery to open its live scene.	src/material/stepper.dart
+StreamBuilder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/async.dart
+StreamBuilderBase	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/async.dart
+StretchEffect	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/stretch_effect.dart
+StretchingOverscrollIndicator	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/overscroll_indicator.dart
+SubmenuButton	material.dart	constructible	gallery	SubmenuButton	Search this SDK class in the gallery to open its live scene.	src/material/menu_anchor.dart
+Switch	material.dart	constructible	gallery	Switch	Search this SDK class in the gallery to open its live scene.	src/material/switch.dart
+SwitchListTile	material.dart	constructible	gallery	SwitchListTile	Search this SDK class in the gallery to open its live scene.	src/material/switch_list_tile.dart
+SwitchTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/switch_theme.dart
+SystemContextMenu	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/system_context_menu.dart
+Tab	material.dart	constructible	gallery	Tab	Search this SDK class in the gallery to open its live scene.	src/material/tabs.dart
+TabBar	material.dart	constructible	gallery	TabBar	Search this SDK class in the gallery to open its live scene.	src/material/tabs.dart
+TabBarTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/tab_bar_theme.dart
+TabBarView	material.dart	constructible	gallery	TabBarView	Search this SDK class in the gallery to open its live scene.	src/material/tabs.dart
+TabPageSelector	material.dart	constructible	gallery	TabPageSelector	Search this SDK class in the gallery to open its live scene.	src/material/tabs.dart
+TabPageSelectorIndicator	material.dart	constructible	gallery	TabPageSelectorIndicator	Search this SDK class in the gallery to open its live scene.	src/material/tabs.dart
+Table	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/table.dart
+TableCell	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/table.dart
+TableRowInkWell	material.dart	constructible	gallery	TableRowInkWell	Search this SDK class in the gallery to open its live scene.	src/material/data_table.dart
+TapRegion	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/tap_region.dart
+TapRegionSurface	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/tap_region.dart
+Text	cupertino.dart,material.dart,widgets.dart	constructible	gallery	Text	Search this SDK class in the gallery to open its live scene.	src/widgets/text.dart
+TextButton	material.dart	constructible	gallery	TextButton	Search this SDK class in the gallery to open its live scene.	src/material/text_button.dart
+TextButtonTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/text_button_theme.dart
+TextField	material.dart	constructible	gallery	TextField	Search this SDK class in the gallery to open its live scene.	src/material/text_field.dart
+TextFieldTapRegion	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/tap_region.dart
+TextFormField	material.dart	constructible	gallery	TextFormField	Search this SDK class in the gallery to open its live scene.	src/material/text_form_field.dart
+TextMagnifier	material.dart	constructible	gallery	TextMagnifier	Search this SDK class in the gallery to open its live scene.	src/material/magnifier.dart
+TextSelectionGestureDetector	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/text_selection.dart
+TextSelectionTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/text_selection_theme.dart
+TextSelectionToolbar	material.dart	constructible	gallery	TextSelectionToolbar	Search this SDK class in the gallery to open its live scene.	src/material/text_selection_toolbar.dart
+TextSelectionToolbarTextButton	material.dart	constructible	gallery	TextSelectionToolbarTextButton	Search this SDK class in the gallery to open its live scene.	src/material/text_selection_toolbar_text_button.dart
+Texture	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/texture.dart
+Theme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/theme.dart
+TickerMode	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/ticker_provider.dart
+TimePickerDialog	material.dart	constructible	gallery	TimePickerDialog	Search this SDK class in the gallery to open its live scene.	src/material/time_picker.dart
+TimePickerTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/time_picker_theme.dart
+Title	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/title.dart
+ToggleButtons	material.dart	constructible	gallery	ToggleButtons	Search this SDK class in the gallery to open its live scene.	src/material/toggle_buttons.dart
+ToggleButtonsTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/toggle_buttons_theme.dart
+Tooltip	material.dart	constructible	gallery	Tooltip	Search this SDK class in the gallery to open its live scene.	src/material/tooltip.dart
+TooltipTheme	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/tooltip_theme.dart
+TooltipVisibility	material.dart	constructible	infrastructure		Coordinates state, app hosting, theme inheritance, or configuration.	src/material/tooltip_visibility.dart
+Transform	cupertino.dart,material.dart,widgets.dart	constructible	painting		Paints, filters, clips, or positions supplied decoration, pixels, or content.	src/widgets/basic.dart
+TreeSliver	cupertino.dart,material.dart,widgets.dart	constructible	gallery	TreeSliver	Search this SDK class in the gallery to open its live scene.	src/widgets/sliver_tree.dart
+TweenAnimationBuilder	cupertino.dart,material.dart,widgets.dart	constructible	behavior		Animates, gestures, or scrolls supplied content. Review in an interaction scene.	src/widgets/tween_animation_builder.dart
+TwoDimensionalScrollView	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/two_dimensional_scroll_view.dart
+TwoDimensionalScrollable	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/scrollable.dart
+TwoDimensionalViewport	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/two_dimensional_viewport.dart
+UiKitView	cupertino.dart,material.dart,widgets.dart	constructible	system		Native surface, platform embedding, or operating-system command UI.	src/widgets/platform_view.dart
+UnconstrainedBox	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+UndoHistory	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/undo_history.dart
+UniqueWidget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/unique_widget.dart
+UnmanagedRestorationScope	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/restoration.dart
+UserAccountsDrawerHeader	material.dart	constructible	gallery	UserAccountsDrawerHeader	Search this SDK class in the gallery to open its live scene.	src/material/user_accounts_drawer_header.dart
+ValueListenableBuilder	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/value_listenable_builder.dart
+VerticalDivider	material.dart	constructible	gallery	VerticalDivider	Search this SDK class in the gallery to open its live scene.	src/material/divider.dart
+View	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/view.dart
+ViewAnchor	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/view.dart
+ViewCollection	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/view.dart
+Viewport	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/viewport.dart
+Visibility	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/indexed_stack.dart
+Widget	cupertino.dart,material.dart,widgets.dart	abstract	type		Framework contract or privately constructed type.	src/widgets/framework.dart
+WidgetInspector	cupertino.dart,material.dart,widgets.dart	constructible	developer		Development, debugging, or error instrumentation.	src/widgets/widget_inspector.dart
+WidgetToRenderBoxAdapter	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/basic.dart
+WidgetsApp	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/app.dart
+WillPopScope	cupertino.dart,material.dart,widgets.dart	constructible	infrastructure		Builds, coordinates, hosts, or modifies children without an independent product control.	src/widgets/will_pop_scope.dart
+Wrap	cupertino.dart,material.dart,widgets.dart	constructible	layout		Arranges supplied content or defines viewport geometry.	src/widgets/basic.dart
+YearPicker	material.dart	constructible	gallery	YearPicker	Search this SDK class in the gallery to open its live scene.	src/material/calendar_date_picker.dart

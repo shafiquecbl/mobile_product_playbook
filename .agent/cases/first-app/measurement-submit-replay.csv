@@ -1,0 +1,3 @@
+fixture,sha256,route,review_input,input_immediately_before_solve,result_equation,answer
+original,b63385734e12a499c0c6b38d793e159b37d44b0bc2674c2f8cc2b8c1b64be8a2,denied-select,2x − 3 = 11,2x + 3 = 11,2x + 3 = 11,x = 4
+changed,1d00979ccf2df5230620942d702a7cf5f41cafca68a9768349fed7c88014392b,denied-select,2x − 3 = 11,2x + 3 = 11,2x + 3 = 11,x = 4

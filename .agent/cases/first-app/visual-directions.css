@@ -1,0 +1,67 @@
+/* The two comparison views share the original specimen's form and solver fixture. */
+.comparison-only { display:none }
+:root[data-direction] { color-scheme:light }
+[data-direction] .comparison-only { display:block }
+[data-direction] main { padding:22px 20px 16px }
+[data-direction] .mast { font-size:.88rem; font-weight:650; margin:0 0 16px; color:var(--accent) }
+[data-direction] h1,[data-direction] h2 { margin-bottom:22px }
+[data-direction] textarea { resize:vertical; min-height:56px; field-sizing:content; }
+[data-direction] .primary { margin-top:16px }
+[data-direction] #result .submitted { color:var(--sub); margin-bottom:8px }
+[data-direction] #reason { margin:16px 0 0; max-width:32ch }
+[data-direction] #direction-picker {
+  display:flex; flex-wrap:wrap; gap:4px; margin:20px auto 8px; padding:8px 16px;
+  border-top:1px solid var(--edge); max-width:32rem; color:var(--ink)
+}
+#direction-picker button { flex:1 1 auto; border:0; border-radius:4px; color:inherit; background:transparent;
+  font:500 .875rem/1.3 system-ui,sans-serif; padding:8px }
+#direction-picker button[aria-pressed=true] { box-shadow:inset 0 -3px var(--accent); font-weight:750 }
+
+[data-direction="workbook"] {
+  --page:#fcf7eb; --ink:#2f2b24; --sub:#605748; --accent:#713b2e; --on-accent:#fffaf1;
+  --field:#fffcf5; --edge:#817365; --error:#9c2834; --sheet:#f4ecd8; --pencil:#383025; --rule:#dcd2bd;
+  --ruled:repeating-linear-gradient(0deg,var(--sheet) 0 23px,var(--rule) 23px 24px);
+}
+[data-direction="workbook"] .mast { font:italic 600 1.05rem/1.4 Georgia,serif; border-bottom:1px solid var(--edge); padding-bottom:10px }
+[data-direction="workbook"] h1,[data-direction="workbook"] h2 { font:500 2.45rem/1.07 Georgia,serif; letter-spacing:-.04em }
+[data-direction="workbook"] .sheet,[data-direction="workbook"] #answer {
+  background:linear-gradient(90deg,transparent 22px,#c99a80 22px 23px,transparent 23px),var(--ruled);
+  border:1px solid #d8c9ac; border-radius:2px
+}
+[data-direction="workbook"] .sheet { min-height:92px }
+[data-direction="workbook"] textarea { font:1.7rem/1.4 Georgia,serif; border-radius:3px }
+[data-direction="workbook"] #answer { padding:20px 36px; font:italic 2.75rem/1.25 Georgia,serif }
+[data-direction="workbook"] .submitted { font:1.45rem/1.45 Georgia,serif }
+[data-direction="workbook"] .primary { border-radius:4px }
+
+[data-direction="instrument"] {
+  --page:#eef3f1; --ink:#142b29; --sub:#425952; --accent:#175748; --on-accent:#ffffff;
+  --field:#fff; --edge:#658078; --error:#8c2435; --sheet:#dce9e1; --pencil:#142b29; --rule:#c3d6ca;
+  --notation:ui-monospace,Menlo,Consolas,monospace;
+}
+[data-direction="instrument"] .mast { border-left:5px solid var(--accent); padding-left:9px; font-family:var(--notation) }
+[data-direction="instrument"] h1,[data-direction="instrument"] h2 {
+  font:700 1.95rem/1.12 system-ui,sans-serif; letter-spacing:-.045em; margin-bottom:20px }
+[data-direction="instrument"] figcaption,[data-direction="instrument"] label {
+  font:650 .875rem/1.5 var(--notation); color:var(--sub)
+}
+[data-direction="instrument"] figure { margin-bottom:6px }
+[data-direction="instrument"] .sheet,[data-direction="instrument"] textarea,[data-direction="instrument"] #answer {
+  border:1px solid var(--edge); border-left:4px solid var(--accent); padding:10px 12px; border-radius:2px;
+  font:1.6rem/1.4 var(--notation); letter-spacing:0
+}
+[data-direction="instrument"] .sheet,[data-direction="instrument"] #answer {
+  background-color:var(--sheet);
+  background-image:linear-gradient(90deg,var(--rule) 1px,transparent 1px),linear-gradient(var(--rule) 1px,transparent 1px);
+  background-size:16px 16px;
+}
+[data-direction="instrument"] .sheet { min-height:60px; justify-items:start; text-align:left }
+[data-direction="instrument"] .sheet.tight { font-size:2rem }
+[data-direction="instrument"] textarea { margin-top:8px }
+[data-direction="instrument"] #answer { font-size:2.3rem }
+[data-direction="instrument"] .submitted { font:1.45rem/1.4 var(--notation) }
+[data-direction="instrument"] .primary { border-radius:2px }
+
+#open-comparison { max-width:32rem; margin:8px auto; padding:0 20px; font-size:.9rem }
+#open-comparison a { color:var(--accent) }
+[data-direction] #open-comparison { display:none }

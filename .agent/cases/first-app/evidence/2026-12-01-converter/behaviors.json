@@ -1,0 +1,134 @@
+[
+  {
+    "action": "Select standard gravity as source",
+    "readout": [
+      "ACCELERATION",
+      "0",
+      "g",
+      "Swap units",
+      "0",
+      "m/s²"
+    ]
+  },
+  {
+    "action": "Enter 1",
+    "readout": [
+      "ACCELERATION",
+      "1",
+      "g",
+      "Swap units",
+      "9.80665",
+      "m/s²"
+    ]
+  },
+  {
+    "action": "Swap once",
+    "readout": [
+      "ACCELERATION",
+      "1",
+      "m/s²",
+      "Swap units",
+      "0.1019716213",
+      "g"
+    ]
+  },
+  {
+    "action": "Swap twice",
+    "readout": [
+      "ACCELERATION",
+      "1",
+      "g",
+      "Swap units",
+      "9.80665",
+      "m/s²"
+    ]
+  },
+  {
+    "action": "Change source category to Fahrenheit",
+    "readout": [
+      "TEMPERATURE",
+      "1",
+      "°F",
+      "Swap units",
+      "-17.22222222",
+      "°C"
+    ]
+  },
+  {
+    "action": "Enter 32 Fahrenheit",
+    "readout": [
+      "TEMPERATURE",
+      "32",
+      "°F",
+      "Swap units",
+      "0",
+      "°C"
+    ]
+  },
+  {
+    "action": "Change source category to US gallon",
+    "readout": [
+      "VOLUME",
+      "32",
+      "gal",
+      "Swap units",
+      "121133.1771",
+      "mL"
+    ]
+  },
+  {
+    "action": "Choose liter as target",
+    "readout": [
+      "VOLUME",
+      "32",
+      "gal",
+      "Swap units",
+      "121.1331771",
+      "L"
+    ]
+  },
+  {
+    "action": "Enter 1 US gallon",
+    "readout": [
+      "VOLUME",
+      "1",
+      "gal",
+      "Swap units",
+      "3.785411784",
+      "L"
+    ]
+  },
+  {
+    "action": "Change source to Kelvin",
+    "readout": [
+      "TEMPERATURE",
+      "1",
+      "K",
+      "Swap units",
+      "-272.15",
+      "°C"
+    ]
+  },
+  {
+    "action": "Enter negative one kelvin",
+    "readout": [
+      "TEMPERATURE",
+      "-1",
+      "K",
+      "Swap units",
+      "-274.15",
+      "°C"
+    ]
+  },
+  {
+    "action": "Dismiss unit sheet with Android Back",
+    "readout": [
+      "TEMPERATURE",
+      "-1",
+      "K",
+      "Swap units",
+      "-274.15",
+      "°C"
+    ]
+  }
+]

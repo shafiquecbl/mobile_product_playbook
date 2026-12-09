@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folio · Surface presets</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f4;color:#19221c;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:clamp(12px,4vw,36px)}
+h1{font-size:clamp(24px,4vw,34px);letter-spacing:-.045em;margin:0 0 12px}
+.controls{display:flex;align-items:end;gap:10px;flex-wrap:wrap}
+label{display:grid;gap:4px;font-size:14px;font-weight:650}
+select{font:inherit;color:inherit;background:#fff;border:1px solid #94a298;border-radius:12px;padding:8px 10px;max-width:100%}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:clamp(6px,2vw,18px)}
+figure{margin:18px 0 0;min-width:0}
+figcaption{font-size:clamp(17px,2.7vw,23px);font-weight:650;margin:0 0 8px}
+a{display:block;color:inherit}
+img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid #d0d6d2}
+select:focus-visible,a:focus-visible{outline:3px solid #42682e;outline-offset:3px}
+</style>
+<main>
+<h1>Folio surface presets</h1>
+<div class="controls">
+<label>Screen or widget<select id="subject"><optgroup label="Folio · iPhone simulator">
+<option value="folio:work">Work</option><option value="folio:menu" selected>This week · open menu</option>
+<option value="folio:search">People · search results</option><option value="folio:sheet">Task · open sheet</option>
+<option value="folio:dialog">Move to Review · confirmation</option></optgroup></select></label>
+<label>Appearance<select id="appearance"><option value="light">Light</option><option value="dark">Dark</option></select></label>
+</div>
+<div class="comparison">
+<figure data-preset="outlined"><figcaption>Outlined</figcaption><a href="outlined-light-menu.webp"><img src="outlined-light-menu.webp" alt="Outlined, This week menu, light appearance"></a></figure>
+<figure data-preset="tonal"><figcaption>Tonal</figcaption><a href="tonal-light-menu.webp"><img src="tonal-light-menu.webp" alt="Tonal, This week menu, light appearance"></a></figure>
+</div>
+</main>
+<script>
+const subjects=document.querySelector('#subject');
+const appearance=document.querySelector('#appearance');
+const inventory={
+ "Widget gallery \u00b7 all samples": [
+  [
+   "Buttons",
+   "group:buttons"
+  ],
+  [
+   "Selection",
+   "group:selection"
+  ],
+  [
+   "Inputs",
+   "group:inputs"
+  ],
+  [
+   "Menus",
+   "group:menus"
+  ],
+  [
+   "Navigation",
+   "group:navigation"
+  ],
+  [
+   "Surfaces",
+   "group:surfaces"
+  ],
+  [
+   "Feedback",
+   "group:feedback"
+  ],
+  [
+   "Pickers",
+   "group:pickers"
+  ],
+  [
+   "Text editing",
+   "group:text-editing"
+  ]
+ ],
+ "Widget gallery \u00b7 interaction states": [
+  [
+   "DropdownButton",
+   "state:DropdownButton"
+  ],
+  [
+   "DropdownButtonFormField",
+   "state:DropdownButtonFormField"
+  ],
+  [
+   "DropdownMenu",
+   "state:DropdownMenu"
+  ],
+  [
+   "DropdownMenuFormField",
+   "state:DropdownMenuFormField"
+  ],
+  [
+   "Popup menu",
+   "state:popup-menu"
+  ],
+  [
+   "Anchored menu",
+   "state:anchored-menu"
+  ],
+  [
+   "Nested submenu",
+   "state:nested-submenu"
+  ],
+  [
+   "Autocomplete options",
+   "state:autocomplete-options"
+  ],
+  [
+   "Search suggestions",
+   "state:search-suggestions"
+  ],
+  [
+   "Search results",
+   "state:search-results"
+  ],
+  [
+   "Search empty",
+   "state:search-empty"
+  ],
+  [
+   "Dialog",
+   "state:Dialog"
+  ],
+  [
+   "AlertDialog",
+   "state:AlertDialog"
+  ],
+  [
+   "SimpleDialog",
+   "state:SimpleDialog"
+  ],
+  [
+   "AboutDialog",
+   "state:AboutDialog"
+  ],
+  [
+   "BottomSheet",
+   "state:BottomSheet"
+  ],
+  [
+   "MaterialBanner",
+   "state:MaterialBanner"
+  ],
+  [
+   "SnackBar",
+   "state:SnackBar"
+  ],
+  [
+   "DatePickerDialog",
+   "state:DatePickerDialog"
+  ],
+  [
+   "DateRangePickerDialog",
+   "state:DateRangePickerDialog"
+  ],
+  [
+   "TimePickerDialog",
+   "state:TimePickerDialog"
+  ],
+  [
+   "Focused error",
+   "state:focused-error"
+  ],
+  [
+   "Selected filter",
+   "state:selected-filter"
+  ],
+  [
+   "Expanded tile",
+   "state:expanded-tile"
+  ],
+  [
+   "Table next page",
+   "state:table-next-page"
+  ],
+  [
+   "Editing toolbar",
+   "state:editing-toolbar"
+  ],
+  [
+   "drawer",
+   "state:drawer"
+  ],
+  [
+   "Secondary tab",
+   "state:secondary-tab"
+  ],
+  [
+   "Segmented selection",
+   "state:segmented-selection"
+  ],
+  [
+   "Checkbox row off",
+   "state:checkbox-row-off"
+  ],
+  [
+   "Radio row on",
+   "state:radio-row-on"
+  ],
+  [
+   "Switch row on",
+   "state:switch-row-on"
+  ],
+  [
+   "Bookmarked icon",
+   "state:bookmarked-icon"
+  ],
+  [
+   "Tooltip open",
+   "state:tooltip-open"
+  ],
+  [
+   "Separated sections",
+   "state:separated-sections"
+  ],
+  [
+   "Stepper next",
+   "state:stepper-next"
+  ],
+  [
+   "Sorted table",
+   "state:sorted-table"
+  ],
+  [
+   "Range drag",
+   "state:range-drag"
+  ],
+  [
+   "refreshing",
+   "state:refreshing"
+  ]
+ ]
+};
+for(const [title,options] of Object.entries(inventory)){
+  const group=document.createElement('optgroup');
+  group.label=title;
+  for(const [label,value] of options) group.append(new Option(label,value));
+  subjects.add(group);
+}
+function show(){
+  const [kind,id]=subjects.value.split(':');
+  const label=subjects.selectedOptions[0].text;
+  for(const figure of document.querySelectorAll('figure')){
+    const preset=figure.dataset.preset,mode=appearance.value;
+    const path=kind==='folio' ? preset+'-'+mode+'-'+id+'.webp' :
+      '../../preset-gallery/'+preset+'-'+mode+'/'+(kind==='state'?'states/':'')+id+'.png';
+    const a=figure.querySelector('a'),img=figure.querySelector('img');
+    a.href=path;
+    img.src=path;
+    img.alt=figure.querySelector('figcaption').textContent+' · '+label+' · '+mode;
+  }
+}
+subjects.addEventListener('change',show);
+appearance.addEventListener('change',show);
+</script>
+</html>

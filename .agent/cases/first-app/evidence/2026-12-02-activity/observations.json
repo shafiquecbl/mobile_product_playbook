@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-02",
+  "package": "com.dcodax.mathsolver.ai",
+  "build": "1.0.0 (1)",
+  "device": "Disposable Android emulator, original APK from SM-G998B",
+  "conditions": "Fresh local data; network disabled for cold restore, second thread, clear and final probes. Labels come from app accessibility snapshots. Numeric characters in the calculator are separate nodes.",
+  "checks": [
+    {
+      "action": "Fresh Profile / History",
+      "labels": [
+        "Back",
+        "History",
+        "Everything you solved, kept on this phone.",
+        "No questions yet",
+        "Problems you solve will show up here, ready to review any time.",
+        "Scan your first problem"
+      ]
+    },
+    {
+      "action": "Empty Tutor recent list",
+      "labels": [
+        "Tutor\nAsk anything: homework, concepts, essays. Type or snap a photo.",
+        "Start with",
+        "Explain a concept",
+        "Check my answer",
+        "Quiz me",
+        "Help with an essay",
+        "Recent chats",
+        "Your chats will show up here.",
+        "New chat",
+        "Home\nTab 1 of 4",
+        "Tutor\nTab 2 of 4",
+        "Tools\nTab 3 of 4",
+        "Profile\nTab 4 of 4"
+      ]
+    },
+    {
+      "action": "First message sent",
+      "labels": [
+        "Back",
+        "AI Tutor\nExplain prime numbers 7319",
+        "Explain prime numbers 7319",
+        "Tutor is thinking",
+        "Photo",
+        "Stop"
+      ]
+    },
+    {
+      "action": "Tutor recent after sending",
+      "labels": [
+        "Tutor\nAsk anything: homework, concepts, essays. Type or snap a photo.",
+        "Start with",
+        "Explain a concept",
+        "Check my answer",
+        "Quiz me",
+        "Help with an essay",
+        "Recent chats",
+        "Explain prime numbers 7319\nGeneral · 10:07 AM",
+        "New chat",
+        "Home\nTab 1 of 4",
+        "Tutor\nTab 2 of 4",
+        "Tools\nTab 3 of 4",
+        "Profile\nTab 4 of 4"
+      ]
+    },
+    {
+      "action": "Profile history after sending",
+      "labels": [
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "Today",
+        "Explain prime numbers 7319\nGeneral · Tutor"
+      ]
+    },
+    {
+      "action": "Saved filter",
+      "labels": [
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "Nothing saved yet. Tap the bookmark on a solution to keep it here."
+      ]
+    },
+    {
+      "action": "History menu",
+      "labels": [
+        "Clear all",
+        "Dismiss menu"
+      ]
+    },
+    {
+      "action": "Clear all confirmation, then Cancel",
+      "labels": [
+        "Clear all history?\nThis removes every question and saved solution from this phone. It can't be undone.",
+        "Cancel",
+        "Clear all",
+        "Dismiss"
+      ]
+    },
+    {
+      "action": "Original thread reopened and offered Retry",
+      "labels": [
+        "Back",
+        "AI Tutor\nExplain prime numbers 7319",
+        "Explain prime numbers 7319",
+        "Stopped",
+        "Retry",
+        "Photo",
+        "Send"
+      ]
+    },
+    {
+      "action": "Retry entered pending state",
+      "labels": [
+        "Back",
+        "AI Tutor\nExplain prime numbers 7319",
+        "Explain prime numbers 7319",
+        "Tutor is thinking",
+        "Photo",
+        "Stop"
+      ]
+    },
+    {
+      "action": "Return without duplicate thread",
+      "labels": [
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "Today",
+        "Explain prime numbers 7319\nGeneral · Tutor"
+      ]
+    },
+    {
+      "action": "Scrolled Home after Tutor activity",
+      "labels": [
+        "Math Solver AI\nStuck on a problem?\nSnap it. Get every step.\nScan a problem",
+        "Pick a subject",
+        "Math",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "English",
+        "History",
+        "Study tools",
+        "See all",
+        "Quiz Me\nInstant questions",
+        "Flashcards\nReview made easy",
+        "Writing helper\nEssays, emails, rewrites",
+        "Calculator\nScientific & converter",
+        "Ask anything",
+        "Home\nTab 1 of 4",
+        "Tutor\nTab 2 of 4",
+        "Tools\nTab 3 of 4",
+        "Profile\nTab 4 of 4"
+      ]
+    },
+    {
+      "action": "Calculator history 7 × 8 = 56",
+      "labels": [
+        "History",
+        "Clear",
+        "Today",
+        "7",
+        "×",
+        "8",
+        "5",
+        "6",
+        "Scrim"
+      ]
+    },
+    {
+      "action": "Selected calculation in scientific keypad",
+      "labels": [
+        "Back",
+        "Scientific",
+        "Converter",
+        "DEG",
+        "5",
+        "6",
+        "∣",
+        "nCr",
+        "nPr",
+        "Move left",
+        "Move right",
+        "S⇔D",
+        "Deg",
+        "e",
+        "ln",
+        "log 10",
+        "log n",
+        "( )",
+        "|x|",
+        "sin",
+        "cos",
+        "tan",
+        "π",
+        "x!",
+        "xʸ",
+        "x°",
+        "a/b",
+        "x²",
+        "√x",
+        "∛x",
+        "ⁿ√x",
+        "Delete",
+        "±",
+        "%",
+        "÷",
+        "7",
+        "8",
+        "9",
+        "×",
+        "4",
+        "5",
+        "6",
+        "−",
+        "1",
+        "2",
+        "3",
+        "+",
+        "History",
+        "0",
+        ".",
+        "="
+      ]
+    },
+    {
+      "action": "Profile history after calculation",
+      "labels": [
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "Today",
+        "Explain prime numbers 7319\nGeneral · Tutor"
+      ]
+    },
+    {
+      "action": "Typed solve timed out",
+      "labels": [
+        "Back",
+        "Check the question",
+        "This is taking too long",
+        "The answer didn't arrive in time. Check your connection and try again.",
+        "No credit used",
+        "Try again"
+      ]
+    },
+    {
+      "action": "Offline cold launch History",
+      "labels": [
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "Today",
+        "Explain prime numbers 7319\nGeneral · Tutor"
+      ]
+    },
+    {
+      "action": "Offline reopen of same thread",
+      "labels": [
+        "Back",
+        "AI Tutor\nExplain prime numbers 7319",
+        "Explain prime numbers 7319",
+        "Stopped",
+        "Retry",
+        "Photo",
+        "Send"
+      ]
+    },
+    {
+      "action": "Swipe left on first test thread",
+      "labels": [
+        "Deleted · Undo",
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "No matches. Try a different word."
+      ]
+    },
+    {
+      "action": "History after swipe settles",
+      "labels": [
+        "Back",
+        "History",
+        "Everything you solved, kept on this phone.",
+        "No questions yet",
+        "Problems you solve will show up here, ready to review any time.",
+        "Scan your first problem"
+      ]
+    },
+    {
+      "action": "Tutor recent after swipe",
+      "labels": [
+        "Tutor\nAsk anything: homework, concepts, essays. Type or snap a photo.",
+        "Start with",
+        "Explain a concept",
+        "Check my answer",
+        "Quiz me",
+        "Help with an essay",
+        "Recent chats",
+        "Your chats will show up here.",
+        "New chat",
+        "Home\nTab 1 of 4",
+        "Tutor\nTab 2 of 4",
+        "Tools\nTab 3 of 4",
+        "Profile\nTab 4 of 4"
+      ]
+    },
+    {
+      "action": "Second prompt failed offline",
+      "labels": [
+        "Back",
+        "AI Tutor\nExplain factors 8427",
+        "Explain factors 8427",
+        "Check your internet connection and try again.",
+        "Retry",
+        "Photo",
+        "Send"
+      ]
+    },
+    {
+      "action": "Second thread before swipe",
+      "labels": [
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "Today",
+        "Explain factors 8427\nGeneral · Tutor"
+      ]
+    },
+    {
+      "action": "After second swipe and tap at banner text",
+      "labels": [
+        "Deleted · Undo",
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "No matches. Try a different word."
+      ]
+    },
+    {
+      "action": "Undo attempt after banner expires",
+      "labels": [
+        "Back",
+        "History",
+        "Everything you solved, kept on this phone.",
+        "No questions yet",
+        "Problems you solve will show up here, ready to review any time.",
+        "Scan your first problem"
+      ]
+    },
+    {
+      "action": "Third test thread before bulk clear",
+      "labels": [
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "Today",
+        "Explain factors 9563\nGeneral · Tutor"
+      ]
+    },
+    {
+      "action": "Confirmed clear on isolated install",
+      "labels": [
+        "Back",
+        "History",
+        "Everything you solved, kept on this phone.",
+        "No questions yet",
+        "Problems you solve will show up here, ready to review any time.",
+        "Scan your first problem"
+      ]
+    },
+    {
+      "action": "History after offline relaunch",
+      "labels": [
+        "Back",
+        "History",
+        "Everything you solved, kept on this phone.",
+        "No questions yet",
+        "Problems you solve will show up here, ready to review any time.",
+        "Scan your first problem"
+      ]
+    },
+    {
+      "action": "Tutor recent after confirmed clear",
+      "labels": [
+        "Tutor\nAsk anything: homework, concepts, essays. Type or snap a photo.",
+        "Start with",
+        "Explain a concept",
+        "Check my answer",
+        "Quiz me",
+        "Help with an essay",
+        "Recent chats",
+        "Your chats will show up here.",
+        "New chat",
+        "Home\nTab 1 of 4",
+        "Tutor\nTab 2 of 4",
+        "Tools\nTab 3 of 4",
+        "Profile\nTab 4 of 4"
+      ]
+    },
+    {
+      "action": "Calculator history after global clear",
+      "labels": [
+        "History",
+        "Clear",
+        "Today",
+        "7",
+        "×",
+        "8",
+        "5",
+        "6",
+        "Scrim"
+      ]
+    },
+    {
+      "action": "Fourth test thread before right swipe",
+      "labels": [
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "Today",
+        "Test bookmark 4671\nGeneral · Tutor"
+      ]
+    },
+    {
+      "action": "After right swipe on Tutor history row",
+      "labels": [
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "Today",
+        "Test bookmark 4671\nGeneral · Tutor"
+      ]
+    },
+    {
+      "action": "Saved filter after right swipe",
+      "labels": [
+        "Back",
+        "History",
+        "More",
+        "Everything you solved, kept on this phone.",
+        "All",
+        "Saved",
+        "General",
+        "Nothing saved yet. Tap the bookmark on a solution to keep it here."
+      ]
+    }
+  ]
+}

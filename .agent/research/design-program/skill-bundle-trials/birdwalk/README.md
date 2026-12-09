@@ -1,0 +1,9 @@
+# Bird identification · independent composition trial
+
+9 December 2026. A fresh designer with no conversation history received a verified copy of the updated standalone skill, the [Paylix Home](../../styles/mobile-style-comparison/14.webp) as the owner's taste example, and the one-line brief below. Isolation was by instruction. The operator requested one ImageGen screen and preservation of the first attempt. The operator supplied no screen, flow, header direction, kiln feedback or evaluation criteria.
+
+> A mobile app for birdwatchers to identify birds they hear on local walks.
+
+The [first render](first-render.png) and [designer's exact prompt](first-render-prompt.txt) are retained. The designer chose the moment after recording. The first third identifies a tentative species with a name and illustration. The central spectrogram shows a selected phrase at approximately 4–8 seconds. A filled button replays that phrase and a separate reference-song row allows comparison. The reference's pale surfaces, hairline edges, rounded controls and violet selection appear locally. Its balance hero and overlapping sheet are absent. This is evidence of independent transfer in this brief. The owner approved the first render as a designed screen on 9 December 2026. The one-line brief specified an audience and purpose. The designer authored the detailed renderer prompt. Starting from a name alone remains untested. The bird and recording are illustrative and playback is untested.
+
+The skill creator validator passed on the isolated folder. The distributed craft guide matched the visual specialist's copy byte for byte. Local Markdown targets and the composition procedure's anchor resolved inside the isolated folder. The [earlier kiln trial](../kiln-booking/README.md) records the approved selector and rejected header that prompted the repair.

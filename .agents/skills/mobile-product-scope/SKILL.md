@@ -12,3 +12,7 @@ Follow the [scope checklist](references/checklist.md). For optional features com
 Write or update one English release scope in the case folder, or return it directly in a read-only exercise. State which parts Phase 3 can design now, what engineering needs to establish, and which claim remains conditional. A proposed scope is ready for handoff when a second operator can reproduce the cut and tell whether the outcome happened.
 
 The bundled procedures are from Paweł Huryn’s pm-skills, revision 9af7bfd, under the [MIT license](references/pm-skills/LICENSE). For method questions see [GOV.UK alpha guidance](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works), [Shape Up](https://basecamp.com/shapeup/1.2-chapter-03), and [Intercom’s original RICE method](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers).
+
+## Choose the smallest valuable journey
+
+When a brief inherits a dashboard or a competitor feature list, name the real object, the action it supports and the consequence for the person. Merge duplicate access paths where they serve the same need. Prioritize what belongs in the first viewport by urgency and frequency. Leave an attractive feature out when its only justification is an empty space in the mockup. Record one normal result and the one exception that could change the release scope.

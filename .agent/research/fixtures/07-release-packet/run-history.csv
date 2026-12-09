@@ -1,0 +1,10 @@
+utc,candidate,manifest,platform,track,surface,scenario,attempt,outcome,detail
+08:01,741,M41,Android,closed,physical,saved-pass-upgrade,1,pass,all five saved passes rendered offline after relaunch
+08:07,742,M42,Android,closed,virtual,fresh-install,1,pass,pass issued once and readable
+08:09,742,M42,Android,closed,physical,accessible-recovery,1,pass,TalkBack retry usable on supported small handset
+08:12,742,M42,Android,closed,physical,saved-pass-upgrade,1,blocked,signed predecessor fixture not yet on device
+08:16,742,M43,Android,closed,physical,saved-pass-upgrade,1,pass,alternative feature default
+08:20,742,M42,Android,closed,physical,queue-timeout,1,fail,UI timed out before effect count captured
+08:22,742,M42,Android,closed,physical,queue-timeout,2,pass,same setup rerun without capture
+11:25,742,M42,Android,closed,physical,queue-timeout,3,pass,clock-controlled commit-before-ack and restart produced one server effect and one local pass
+11:27,742,M42,Android,closed,physical,saved-pass-upgrade,2,pass,signed 739 to delivered 742 retained five passes and one queued action settled once offline then online

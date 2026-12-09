@@ -1,0 +1,14 @@
+--- original.html
++++ changed.html
+@@ -92,7 +92,10 @@
+     action('Deny', () => {
+       go('denied','Camera access is off');
+       action('Type an equation', plainEditor);
+-      action('Choose a photo', () => beginImage('gallery', origin));
++      action('Choose a photo', () => {
++        source = 'gallery';
++        picker();
++      });
+       action('Back', cancelImage);
+     });
+   } else picker();

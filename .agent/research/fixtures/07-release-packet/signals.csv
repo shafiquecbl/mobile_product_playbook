@@ -1,0 +1,6 @@
+utc,scope,source,build,unit,numerator,denominator,window_complete,description
+08:25,control,client-report,739,distinct_active_installations,2,1000,no,still arriving
+08:25,pilot,client-report,742,distinct_active_installations,0,70,no,still arriving
+11:30,control,client-report,739,distinct_active_installations,2,1000,yes,matched elapsed window and collection
+11:30,pilot,client-report,742,distinct_active_installations,2,800,yes,matched elapsed window and collection
+11:30,pilot,store-dashboard,742,sessions,0,2000,no,fatal sessions from another source

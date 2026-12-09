@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Margin Press · Archive navigation</title>
+<link rel="stylesheet" href="navigation.css">
+<script defer src="navigation.js"></script>
+</head>
+<body>
+<main>
+  <header class="lab"><span>Navigation study</span><label><input id="reduce" type="checkbox"> Reduce motion</label></header>
+  <article class="phone" aria-label="Margin Press archive">
+    <div class="mast"><b>Margin Press<span>.</span></b><span>Independent editions</span></div>
+    <div class="stage" id="stage">
+      <section class="pane archive" id="archive" aria-label="Cover archive">
+        <header class="intro"><p>Collection / 01</p><h1>Cover archive</h1><p>Eight studies in printed form.</p></header>
+        <div class="grid" id="grid"></div>
+      </section>
+      <section class="pane detail" id="detail" aria-labelledby="detailTitle" hidden inert>
+        <div class="topline"><button id="back" type="button">← Archive</button></div>
+        <div class="mount" id="mount"></div>
+        <div class="caption">
+          <h2 id="detailTitle" class="edition-title" tabindex="-1"></h2>
+          <div class="catalog-line"><span id="category"></span><span id="editionNo"></span></div>
+          <p id="description"></p>
+        </div>
+      </section>
+      <div id="overlay" aria-hidden="true"></div>
+    </div>
+  </article>
+  <p class="hint" id="hint">Scroll the archive and open a cover.</p>
+  <p class="sr" role="status" id="status"></p>
+</main>
+</body></html>

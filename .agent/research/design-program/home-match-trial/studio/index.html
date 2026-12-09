@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#493b2b"><title>Your home brief · Sill</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="brand" viewBox="0 0 36 34"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="m3 17 13-12 8 7-13 12z"/><path d="m12 22 13-12 8 7-13 12z"/></g></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5.5 12 4.4 4.4L19 7.8"/></symbol>
+<symbol id="add" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+<symbol id="wallet" viewBox="0 0 24 24"><path d="M4 7.5h14.3A1.7 1.7 0 0 1 20 9.2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 1.5-2L16 2.8V7"/><path d="M20 11h-4a2 2 0 0 0 0 4h4"/></symbol>
+<symbol id="bike" viewBox="0 0 24 24"><circle cx="5" cy="16" r="3.3"/><circle cx="19" cy="16" r="3.3"/><path d="m5 16 4-8 4 8h-8m4-8h7m-1.5-4h3l1.5 12M7 6h4"/></symbol>
+<symbol id="train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M12 4v7M8 17l-3 4m11-4 3 4M9 19h6"/></symbol>
+<symbol id="walk" viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="m6 13 3-4 4-1 2 4 4 1m-7-4-2 7 4 3 1 3m-5-7-4 7"/></symbol>
+<symbol id="car" viewBox="0 0 24 24"><path d="m4 11 2-6h12l2 6M3 17V11h18v6H3Zm2 0v3m14-3v3M5 14h2m10 0h2"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><path d="m14 5 5 5M4 20l5-1 11-11a2.4 2.4 0 0 0-4-4L5 15z"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</defs></svg>
+<main class="phone">
+<header class="cover"><div class="brandbar"><div class="identity"><svg aria-hidden="true"><use href="#brand"/></svg>Sill</div><span class="saved" id="saved"><i></i> Draft saved</span></div><h1>Your home brief<span>.</span></h1></header>
+<form id="editor">
+<section><div class="head"><label class="heading" for="note">Life at home</label><svg class="light icon" aria-hidden="true"><use href="#edit"/></svg></div>
+<div class="note"><textarea id="note" maxlength="400" rows="3" placeholder="What would a good day at home look like?"></textarea><div class="notefoot"><button type="button" class="clear-note" id="clearnote">Clear note</button><output id="count" for="note" aria-live="off"></output></div></div></section>
+<section class="routines"><div class="head"><h2>Daily routines</h2><span class="quiet" id="routinecount"></span></div><div id="choices" class="choices"></div></section>
+<section class="parameters"><h2>Search details</h2><div class="pair">
+<div class="detail"><label for="budget">Max. budget</label><div class="field"><svg class="icon" aria-hidden="true"><use href="#wallet"/></svg><select id="budget"><option value="550000">$550,000</option><option value="650000">$650,000</option><option value="750000">$750,000</option><option value="900000">$900,000</option></select><svg class="chev icon" aria-hidden="true"><use href="#chevron"/></svg></div></div>
+<div class="detail"><label for="area">Search area</label><div class="field"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><select id="area"><option>Portland, OR</option><option>Beaverton, OR</option><option>Hillsboro, OR</option></select><svg class="chev icon" aria-hidden="true"><use href="#chevron"/></svg></div></div></div>
+<div class="commutelabel" id="commutelabel">Commute to work</div><button class="commute" id="commute" type="button" aria-haspopup="dialog" aria-labelledby="commutelabel commutesummary change"><span class="modeicon"><svg class="icon" aria-hidden="true"><use id="modeglyph" href="#bike"/></svg></span><span id="commutesummary"></span><span id="change">Change</span></button></section>
+<footer><button class="primary" type="submit">Review my brief<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button></footer></form>
+<section id="review" class="secondary" hidden><h2 tabindex="-1" id="reviewTitle">Review your brief</h2><dl id="reviewlist"></dl><button type="button" class="primary" id="find">Find homes<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button><button type="button" class="plain" id="reedit">Edit preferences</button></section>
+<section id="results" class="secondary" hidden><h2 tabindex="-1" id="resultTitle">Home matches</h2><p>Local sample listings filtered by area, budget and commute. Your lifestyle note and routines stay with your brief.</p><ul id="matches"></ul><button type="button" class="plain" id="revise">Edit preferences</button></section>
+</main>
+<dialog aria-labelledby="commutename" id="sheet"><form id="trip"><div class="head"><h2 id="commutename">Your commute</h2><button class="close" type="button" id="canceltrip" aria-label="Cancel commute changes"><svg class="icon" aria-hidden="true"><use href="#x"/></svg></button></div><label for="transport">How do you travel?</label><select id="transport" autofocus><option value="bike">By bike</option><option value="train">By transit</option><option value="walk">On foot</option><option value="car">By car</option></select><label for="duration">Maximum travel time</label><select id="duration"><option>15</option><option>25</option><option>35</option><option>45</option></select><small>Minutes each way</small><button class="primary" type="submit">Save commute</button></form></dialog>
+</body></html>

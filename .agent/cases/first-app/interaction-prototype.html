@@ -1,41 +1,16 @@
 <!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Math Solver AI · Interaction prototype</title>
-<style>
-  :root { font: 1rem/1.55 "Atkinson Hyperlegible Next", system-ui, sans-serif; color: #202d31; background: #edf1f0 }
-  * { box-sizing: border-box }
-  body { margin: 1.25rem auto; padding: 0 .8rem; max-width: 30rem }
-  main, details { background: white; border: 1px solid #bdcbc9; border-radius: .75rem; padding: 1.25rem; margin-bottom: 1rem }
-  h1 { font-size: 1.55rem; line-height: 1.2; margin-top: 0 }
-  button, input { font: inherit; padding: .65rem .85rem; border-radius: .4rem; border: 1px solid #647b79 }
-  button { background: white; color: #163d3c; cursor: pointer; margin: .25rem .2rem .25rem 0 }
-  button:first-child { background: #174e49; color: white }
-  input[type=text] { width: 100%; margin: .3rem 0 .7rem }
-  label, output { display: block }
-  output { padding: .6rem 0; font-size: 1.2rem }
-  :focus-visible { outline: .2rem solid #b35713; outline-offset: .1rem }
-  summary { cursor:pointer }
-</style>
-<p>Math Solver AI · Worked-example prototype</p>
-<main>
-  <h1 tabindex="-1" id="heading"></h1>
-  <div id="content"></div>
-  <p role="status" id="status"></p>
-  <div id="actions"></div>
-</main>
-<details>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Math Solver AI · First-release prototype</title><link rel="stylesheet" href="design-review/first-release.css"></head>
+<body><div class="sheet"><header><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 5Q8 2 2 3v15q6-1 10 2 4-3 10-2V3q-6-1-10 2v15"/></svg>Math Solver AI</header><main><h1 tabindex="-1" id="heading"></h1><div id="content"></div><p role="status" id="status"></p><div id="actions"></div><div id="foot"></div></main></div><details>
   <summary>Reviewer controls</summary>
   <label><input type="checkbox" id="cameraFirst"> Compare camera-first Home</label>
   <label><input type="checkbox" id="unreadable"> Simulate unreadable photo</label>
   <label><input type="checkbox" id="offline"> Simulate unavailable service</label>
   <p>Photos, permission requests and answers use local fixtures. The worksheet reads 2x + 3 = 11. The recognition fixture can misread its sign. Also try x² − 5x + 6 = 0.</p>
-</details>
+<p><a href="design-review/index.html">View the design boards</a></p></details>
 <script>
 const el = id => document.getElementById(id);
-let draft = '', previousDraft = '', source = 'type', returnTo = 'home', state = 'home';
-let previousSource = 'type', reviewDraft = null;
+let draft = '', source = 'type', state = 'home';
+let imageReturn, reviewDraft = null;
 let granted = false, cropped = false, stepOpen = false, request = 0;
 const worked = {
   '2x+3=11': ['x = 4','Subtract 3 from both sides to keep them equal. This leaves 2x = 8.', 'Divide both sides by 2 to get x = 4.'],
@@ -50,6 +25,8 @@ function node(tag, text) {
 function go(next, title, message = '') {
   request++;
   state = next;
+  document.querySelector('main').dataset.state = next;
+  el('foot').replaceChildren();
   el('heading').textContent = title;
   el('content').replaceChildren();
   el('actions').replaceChildren();
@@ -62,16 +39,28 @@ function action(label, handler) {
   el('actions').append(button);
   return button;
 }
-function line(text) { el('content').append(node('p',text)); }
+function line(text) { const item = node('p',text); if (text === draft && text) item.className = 'expression'; el('content').append(item); }
 function home() {
   go('home','Solve an equation');
   if (draft) action('Resume equation', editor);
   if (el('cameraFirst').checked) action('Scan a problem', hub);
   else {
-    action('Type an equation', plainEditor);
-    action('Take a photo', () => beginImage('camera','home'));
-    action('Choose a photo', () => beginImage('gallery','home'));
+    withIcon(action('Type an equation', plainEditor),'type');
+    withIcon(action('Take a photo', () => beginImage('camera','home')),'camera');
+    withIcon(action('Choose a photo', () => beginImage('gallery','home')),'photo');
   }
+  const example = node('section','');
+  example.className = 'home-example';
+  example.append(node('span','Try a worked example'));
+  const link = node('button','x² − 5x + 6 = 0');
+  link.onclick = () => { draft = 'x² − 5x + 6 = 0'; plainEditor(); };
+  example.append(link); el('foot').append(example);
+}
+function withIcon(button, key) {
+  const paths = { type:'<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M5 9h2m2 0h2m2 0h2m2 0h2M6 12h2m2 0h2m2 0h2M8 15h8"/>',
+    camera:'<path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="3.5"/>',
+    photo:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m4 17 5-6 4 4 3-4 4 5"/><circle cx="16" cy="8" r="1"/>' };
+  button.insertAdjacentHTML('afterbegin','<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+paths[key]+'</svg>');
 }
 function hub() {
   go('hub','Scan a problem');
@@ -80,11 +69,12 @@ function hub() {
   action('Type an equation', plainEditor);
   action('Back',home);
 }
+function rememberImageReturn(origin) {
+  imageReturn = { origin, draft, source, cropped, reviewDraft };
+}
 function beginImage(route, origin) {
-  previousDraft = draft;
-  previousSource = source;
+  rememberImageReturn(origin);
   source = route;
-  returnTo = origin;
   cropped = false;
   if (route === 'camera' && !granted) {
     go('permission','Allow camera for this photo?');
@@ -92,44 +82,88 @@ function beginImage(route, origin) {
     action('Deny', () => {
       go('denied','Camera access is off');
       action('Type an equation', plainEditor);
-      action('Choose a photo', () => beginImage('gallery', origin));
+      action('Choose a photo', () => { source = 'gallery'; picker(); });
       action('Back', cancelImage);
     });
   } else picker();
 }
 function plainEditor() { source = 'type'; editor(); }
-function cancelImage() { draft = previousDraft; source = previousSource; returnTo === 'hub' ? hub() : home(); }
+function cancelImage() {
+  const { origin, ...prior } = imageReturn;
+  ({ draft, source, cropped, reviewDraft } = prior);
+  if (origin === 'editor') return editor();
+  if (origin === 'hub') return hub();
+  home();
+}
+function worksheet(frame = '', unreadable = false) {
+  const art = node('div','');
+  art.className = 'source photo-art ' + frame + (unreadable ? ' unread' : '');
+  const box = frame.includes('large') ? '24 250 395 400' : '24 381 395 165';
+  const description = unreadable ? 'Blurred worksheet' : 'Handwritten equation: 2x + 3 = 11';
+  art.innerHTML = '<svg role="img" aria-label="'+description+'" viewBox="'+box+'"><image href="design-review/02-photo.png" width="1774" height="887"/></svg>';
+  el('content').append(art);
+}
 function picker() {
-  go('picker',source === 'camera' ? 'Camera preview' : 'Choose a worksheet');
-  line('Sample worksheet · 2x + 3 = 11');
-  action(source === 'camera' ? 'Capture worksheet' : 'Select worksheet', () => { cropped = false; reviewDraft = null; crop(); });
+  const camera = source === 'camera';
+  go('picker',camera ? 'Take a photo' : 'Choose a worksheet');
+  worksheet('large');
+  action(camera ? 'Capture worksheet' : 'Select worksheet', () => {
+    cropped = false; reviewDraft = null;
+    if (!camera) return crop();
+    go('captured','Check photo'); worksheet('large');
+    action('Use photo', crop); action('Retake', picker); action('Cancel', cancelImage);
+  });
   action('Cancel', cancelImage);
 }
 function crop() {
   go('crop','Crop the equation');
-  line(cropped ? 'Selected area · 2x + 3 = 11' : 'Worksheet · 2x + 3 = 11');
+  worksheet(cropped ? 'large framed tight' : 'large framed');
   action('Review equation', () => {
     draft = reviewDraft ?? (el('unreadable').checked ? '' : '2x − 3 = 11');
     editor();
   });
-  action('Adjust frame', () => { cropped = true; crop(); });
+  action('Adjust frame', () => { cropped = !cropped; crop(); });
   action(source === 'camera' ? 'Retake' : 'Choose another photo', picker);
   action('Cancel', cancelImage);
 }
 function editor() {
   go('editor',source === 'type' ? 'Type an equation' : 'Check the equation');
   if (source !== 'type') {
-    line('Source crop · 2x + 3 = 11');
+    el('content').append(node('h2','Source crop')); worksheet('',el('unreadable').checked);
     if (!draft) line('Could not read an equation. Enter it below or adjust the crop.');
   }
   const label = node('label', source === 'type' ? 'Equation' : 'Equation read from photo');
   const input = document.createElement('input');
-  input.type = 'text'; input.value = draft;
+  input.type = 'text'; input.value = draft; input.placeholder = 'Enter an equation'; input.autocomplete = 'off'; input.spellcheck = false; input.enterKeyHint = 'go';
   label.append(input); el('content').append(label);
   const solve = action('Solve', submit);
   solve.disabled = !draft.trim();
   input.oninput = () => { draft = input.value; solve.disabled = !draft.trim(); };
-  if (source !== 'type') action('Adjust crop', () => { reviewDraft = draft; crop(); });
+  input.onkeydown = event => { if (event.key === 'Enter' && draft.trim()) submit(); };
+  if (source === 'type') {
+    const pad = node('div',''); pad.className = 'pad';
+    for (const key of ['x','²','−','+','7','8','9','=','4','5','6','(', '1','2','3',')','0','.','^','⌫']) {
+      const button = node('button',key);
+      if (key === '⌫') button.setAttribute('aria-label','Delete previous character');
+      button.onpointerdown = event => event.preventDefault();
+      button.onclick = () => {
+        let start = input.selectionStart, end = input.selectionEnd;
+        if (key === '⌫' && start === end) start = Math.max(0,start-1);
+        input.setRangeText(key === '⌫' ? '' : key,start,end,'end');
+        input.dispatchEvent(new Event('input')); input.focus();
+      };
+      pad.append(button);
+    }
+    const toggle = node('button','Math keypad'); toggle.setAttribute('aria-expanded','false');
+    pad.hidden = true; pad.style.display = 'none';
+    toggle.onclick = () => { pad.hidden = !pad.hidden; input.inputMode = pad.hidden ? 'text' : 'none'; pad.style.display = pad.hidden ? 'none' : ''; toggle.setAttribute('aria-expanded',String(!pad.hidden)); };
+    el('content').append(toggle,pad);
+  }
+  if (source !== 'type') action('Adjust crop', () => {
+    rememberImageReturn('editor');
+    reviewDraft = draft;
+    crop();
+  });
   action('Back to Home',home);
 }
 function submit() {
@@ -148,21 +182,35 @@ function submit() {
       else {
         go('unsupported',key === 'x^3=8' || key === 'x³=8' ? 'This equation is outside the supported families' : 'No worked example for this input');
         line(draft); line('First release covers linear equations and factorable monic quadratics with integer roots.'); line('This prototype includes two linear examples and one quadratic.');
-        action('Edit equation', editor);
+        action('Edit equation', editor); action('New equation', newEquation);
       }
     }
-  }, 480);
+  }, 900);
 }
+function graph() {
+  const x = value => 20 + (value - 1.25) * 124;
+  const y = value => 102 - value * 59;
+  const points = Array.from({length:101}, (_,i) => {
+    const t=1.25+i*.025;
+    return x(t).toFixed(2)+','+y((t-2)*(t-3)).toFixed(2);
+  }).join(' ');
+  const grid = [];
+  for(let t=1.25;t<=3.75;t+=.25) grid.push('<line x1="'+x(t)+'" x2="'+x(t)+'" y1="10" y2="132"/>');
+  for(let t=-.5;t<=1.5;t+=.25) grid.push('<line x1="12" x2="342" y1="'+y(t)+'" y2="'+y(t)+'"/>');
+  const marks = [2,3].map(t => '<circle cx="'+x(t)+'" cy="102" r="4" fill="#9b4529"/><text x="'+x(t)+'" y="122" text-anchor="middle">'+t+'</text>').join('');
+  el('content').insertAdjacentHTML('beforeend','<svg class="graph" viewBox="0 0 354 140" role="img" aria-label="Graph of y equals x squared minus 5x plus 6. Roots at 2 and 3. Vertex at 2.5, minus 0.25."><g stroke="#d6d7c9" stroke-width=".7">'+grid.join('')+'</g><path d="M12 102h330" stroke="#647264"/><polyline fill="none" stroke="#284d36" stroke-width="2.5" points="'+points+'"/><g font-family="Georgia,serif" font-size="14" fill="#914226">'+marks+'</g></svg>');
+}
+function newEquation() { draft = ''; source = 'type'; home(); }
 function result(answer) {
   go('result','Your solution');
-  line(draft); el('content').append(node('output',answer[0]));
+  line(draft); el('content').append(node('h2', answer === worked['x^2-5x+6=0'] ? 'Roots' : 'Answer'),node('output',answer[0]));
+  if (answer === worked['x^2-5x+6=0']) graph();
   el('content').append(node('h2','Step 1')); line(answer[1]);
   if (stepOpen) { el('content').append(node('h2','Step 2')); line(answer[2]); }
   else action('Show next step', () => { stepOpen = true; result(answer); });
   action('Edit equation',editor);
-  action('New equation', () => { draft = ''; source = 'type'; home(); });
+  action('New equation', newEquation);
 }
 el('cameraFirst').onchange = () => { draft = ''; source = 'type'; home(); };
 home();
-</script>
-</html>
+</script></body></html>

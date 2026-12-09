@@ -1,0 +1,7 @@
+.DS_Store
+
+# Device diagnostics and locally retained reference captures.
+*.log
+/.agent/research/design-program/skill-bundle-trials/relay/workspace-reference.jpg
+/.agent/research/design-program/skill-bundle-trials/encore/*.png
+/.agent/research/design-program/skill-bundle-trials/encore/*.jpg

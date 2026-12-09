@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pickup branch comparison</title>
+<style>
+* { box-sizing: border-box; }
+html { font: 16px/1.25 system-ui, sans-serif; color: #222; background: #fff; }
+body { margin: 0; }
+h1 { font-size: 1.25rem; line-height: 1.3; margin: 0; padding: 18px 16px; }
+.gradient h1 { background: linear-gradient(120deg,#e0f5ea,#fff); }
+fieldset { border: 0; margin: 0; padding: 0 16px; min-inline-size: 0; }
+legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+label { display: block; border-bottom: 1px solid #ccd5d1; }
+.photo { height: 88px; background: #e1e8e4; }
+.photo.missing { background: white; }
+.info { padding: 12px 0; min-height: 48px; display: grid; grid-template-columns: 1fr 24px; gap: 4px; align-items: center; }
+strong { font-weight: 600; } small { display: block; font-size: 1rem; margin-top: 4px; }
+input { width: 20px; height: 20px; }
+.action { padding: 12px 16px; background: white; }
+button { min-height: 48px; width: 100%; padding: 8px; border: 0; border-radius: 8px; background: #005a48; color: white; font: 600 1rem/1.25 system-ui; }
+.floating .action { position: fixed; bottom: 0; left: 0; right: 0; }
+.floating main { padding-bottom: max(80px, calc(2rem + 52px)); }
+:focus-visible { outline: 3px solid #005a48; outline-offset: 3px; }
+</style>
+<main>
+<h1>Choose pickup branch</h1>
+<fieldset><legend>Pickup options</legend></fieldset>
+<div class="action"><button type="button" disabled>Reserve</button></div>
+</main>
+<script>
+const params = new URLSearchParams(location.search);
+const variant = params.get('variant') || 'list';
+const scale = params.get('scale') === '2' ? 2 : 1;
+document.documentElement.style.fontSize = (16 * scale) + 'px';
+document.body.classList.toggle('gradient', ['gradient', 'floating'].includes(variant));
+document.body.classList.toggle('floating', variant === 'floating');
+const records = [
+  ['North Riverside Community Library', 'Today, 4 pm'],
+  ['South Riverside Community Library', 'Today, 2 pm'],
+  ['Hill Library', 'Unavailable'],
+  ['East Library', 'Tomorrow, 9 am'],
+  ['Park Library', 'Today, 5 pm'],
+  ['West Library', 'Friday, 11 am']
+];
+const group = document.querySelector('fieldset');
+for (const [name, time] of records) {
+  const row = document.createElement('label');
+  if (variant !== 'list') {
+    const photo = document.createElement('div');
+    photo.className = name === 'East Library' ? 'photo missing' : 'photo';
+    photo.setAttribute('aria-hidden','true');
+    row.append(photo);
+  }
+  const info = document.createElement('div');
+  info.className = 'info';
+  const text = document.createElement('div');
+  const branch = document.createElement('strong');
+  branch.textContent = name;
+  const pickup = document.createElement('small');
+  pickup.textContent = time;
+  text.append(branch, pickup);
+  const radio = document.createElement('input');
+  radio.type = 'radio';
+  radio.name = 'branch';
+  radio.value = name;
+  radio.disabled = time === 'Unavailable';
+  info.append(text, radio);
+  row.append(info);
+  group.append(row);
+}
+group.addEventListener('change', () => { document.querySelector('button').disabled = false; });
+</script>
+</html>

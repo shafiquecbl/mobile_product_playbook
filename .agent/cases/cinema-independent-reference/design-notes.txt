@@ -1,0 +1,25 @@
+THE BEACON CINEMA
+One-screen evening programme • 8 December 2026
+
+Source
+Curzon Cinemas, shipped iPhone app. "Check Showtimes" is the second image on its UK App Store listing.
+https://apps.apple.com/gb/app/curzon-cinemas/id6443817252
+https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/45/c3/1045c339-8b77-1c18-9147-8bbfead0eff9/2-Showtimes.png/900x1900bb.png
+The original 875 × 1900 store image is included. reference.png crops its illustrated phone to the published screen area at x79–797 and y400–1899. The bottom of the original ends below the navigation labels. Both phone views are displayed at equal width with their original proportions.
+
+Reference decision
+The inspected Soho venue state shows the active day, a photographic film thumbnail, title and runtime, followed by two concrete times. Their shared reading order makes the relationship clear. Rounded, quiet boundaries let the images and times lead. The adjacent Bandsintown discovery view foregrounds artist tiles. Curzon's own film browser also emphasizes a poster grid. Neither alternative shows a choice of times next to the current film.
+https://apps.apple.com/gb/app/bandsintown-concerts/id471394851
+
+Product decision
+A neighbour arriving at 17:42 needs to compare tonight's films and see which fits before their journey home. This is an assumption for the fictional brief. The Beacon's identity is based on a printed neighbourhood programme, with a projector-beam masthead, ink-blue actions, a warm page, title typography and ruled rows. Single-venue scope frees the venue chooser and date-strip space for the films. The end time is visible inside each available time control. Sold-out sessions remain legible beside the available alternative.
+
+Interaction and checks
+Select the 18:00 Perfect Days screening to see it checked, with its auditorium and language beneath. Pick the 21:00 Fallen Angels screening to replace that selection. Activating a chosen time clears it. Sold-out sessions have a disabled control. The prototype remembers the choice for this fixture after reload where browser storage is available. Choosing a screening makes no ticket purchase or reservation.
+The finished screen was rendered and inspected at 390 × 814 CSS pixels alongside the source and a showtime control crop. Chromium keyboard activation, single selection, disabled behaviour, reload and clearing were exercised. A 320 CSS pixel viewport at 200% text exposed overflow, which was fixed and replayed. The resulting document width measured 320 pixels with 74-pixel-tall time controls. Stakeholder preference, native screen readers, user testing and real-time inventory remain unverified.
+
+Artwork
+The fictional venue, date programme, cinema mark and screening times are demonstration content. Real films are shown with existing promotional poster artwork retrieved via the corresponding Cinemeta records. All three thumbnails are embedded in screen.html for offline viewing.
+Perfect Days: https://images.metahub.space/poster/small/tt27503384/img
+Fallen Angels: https://images.metahub.space/poster/small/tt0112913/img
+Paris, Texas: https://images.metahub.space/poster/small/tt0087884/img

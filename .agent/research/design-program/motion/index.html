@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading room · Motion lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#1e3530;font:16px/1.45 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:30px 20px 48px}header{display:flex;align-items:start;justify-content:space-between;gap:10px}h1,h2,h3{font-family:Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.025em}h1{font-size:clamp(35px,7vw,60px);margin:0}h2{font-size:27px;margin:0 0 8px}h3{font-size:23px;margin:8px 0}.intro{max-width:55ch;color:#405850}.motion{white-space:nowrap;font-size:14px;display:flex;gap:4px;align-items:center;min-height:44px}section{background:#fffefa;border:1px solid #d7dcd2;border-radius:20px;padding:18px;margin-top:20px}p{margin:8px 0 14px}.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}button{font:inherit;font-size:.93rem;background:#f0f2e9;border:1px solid transparent;border-radius:999px;color:#223c32;padding:8px 14px;min-height:44px;cursor:pointer}button.primary{color:#fff;background:#244c3d}button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #b04d14;outline-offset:2px}button:disabled{opacity:.6;cursor:default}[hidden]{display:none!important}.stage{position:relative;overflow:hidden;height:226px;background:#e4eee2;border-radius:14px;margin:12px 0}.stage-title{margin:18px;font:24px Georgia,serif;color:#294d3c}.sheet{position:absolute;bottom:0;left:8px;right:8px;height:198px;background:#fffefa;border:1px solid #bbcdbd;border-bottom:0;border-radius:18px 18px 0 0;transform:translateY(136px);padding:0 15px;will-change:transform}.handle{height:52px;width:100%;min-height:44px;touch-action:none;background:transparent;border-radius:8px;cursor:ns-resize;display:grid;place-items:center;font-weight:600}.grip{display:inline-block;width:36px;height:4px;background:#769084;border-radius:8px;margin:0 auto 2px}.handle span{display:grid;line-height:1.2}.sheet p{font-size:15px}.status{display:block;min-height:1.6em;color:#35594a;font-weight:550;margin:10px 0 0}.shelf{height:190px;overflow:auto;overflow-anchor:none;background:#f4f5ed;border-radius:12px;list-style:none;padding:0 12px;margin:12px 0}.shelf li{min-height:50px;border-bottom:1px solid #cdd9ca;padding:12px 2px}.reader{min-height:78px;margin:12px 0}.reader span{display:block}.fresh{animation:appear .2s ease-out}@keyframes appear{from{opacity:.4;transform:translateY(3px)}}.state{display:inline-block;min-width:5ch}.compact{font-size:14px;color:#445c51}.low *, .low *::before{animation:none!important;transition:none!important}@media (prefers-reduced-motion:reduce){.fresh{animation:none}}@media(max-width:480px){header{display:block}.motion{width:max-content}main{padding:22px 12px}section{padding:14px}}
+
+#note{display:flex;flex-direction:column;height:143px}
+#note h3{margin:3px 0 6px}
+#passage{overflow:auto;overscroll-behavior:contain;min-height:0;touch-action:pan-y}
+#passage p{margin:4px 0 13px}
+</style>
+<main><header><h1>Reading room</h1><label class="motion"><input type="checkbox" id="reduce"> Reduce motion</label></header>
+<p class="intro">Try each interaction twice. Interrupt the second attempt or turn on reduced motion to compare what happens.</p>
+<section><h2>Reading notes</h2><p>Drag the handle up or down. Try grabbing it again while it settles. Use Summary to peek, Open notes to read, or drag the handle. Scroll the passage inside the open sheet.</p>
+<div class="stage"><div class="stage-title">The winter garden</div><div class="sheet" id="sheet"><button class="handle" id="handle" aria-controls="note" aria-expanded="false"><span><i class="grip"></i>Reading notes</span></button><div id="note" inert><h3>A garden under glass</h3><div id="passage" tabindex="0" aria-label="Scrollable field notes" inert><p>A field guide to growing herbs through the coldest months.</p><p>Look for clear growth at the base before watering. Lift each pot to feel how much moisture the roots still hold.</p><p>Open the glass for a few minutes in the warmest part of the day. Close it before the evening temperature falls.</p><p>Rotate the trays once a week and keep the tallest stems away from the glass.</p></div></div></div></div>
+<div class="actions"><button id="open" class="primary">Open notes</button><button id="peek">Summary</button><button id="close">Close notes</button></div><output id="sheetStatus" class="status">Closed.</output></section>
+<section><h2>Save to your shelf</h2><p>Save this title, undo before the reply arrives, or simulate a failed request.</p>
+<div class="actions"><button id="save" class="primary" aria-pressed="false">Save title</button><button id="undo" hidden>Undo</button><label class="motion"><input type="checkbox" id="fail"> Fail next request</label></div><p id="saveStatus" role="status" class="status">Available to save.</p></section>
+<section><h2>Your reading position</h2><p>Scroll to a title, then change the collection. The same title should stay at the reading edge.</p><ul class="shelf" tabindex="0" aria-label="Scrollable reading list" id="shelf"></ul>
+<div class="actions"><button id="prepend">Add earlier title</button><button id="reorder">Swap adjacent titles</button></div><p id="listStatus" class="status" role="status"></p></section>
+<section><h2>Read an excerpt</h2><p>Request an excerpt and stop it between paragraphs. Earlier text stays available while new text arrives.</p>
+<div class="actions"><button id="read" class="primary">Load excerpt</button><button id="stop" hidden>Stop loading</button></div><p id="readStatus" class="status" role="status">Ready.</p><div class="reader" id="reader" aria-label="Excerpt"></div></section><p><a href="advanced/index.html">Soundings harbor log</a> · <a href="motion-repertoire.md">Fifteen motion situations and replay evidence</a></p></main>
+<script>
+const $=id=>document.getElementById(id);
+const preference=matchMedia('(prefers-reduced-motion: reduce)');
+const reduce=$('reduce');
+let override=false;
+function syncPreference(){if(!override)reduce.checked=preference.matches;document.body.classList.toggle('low',reduce.checked);if(reduce.checked && frame)settle(target)}
+const range=136, summary=68;
+const detents=[0,summary,range];
+let position=range,velocity=0,target=range,frame=0,drag=null,suppressClick=false;
+function paint(value){position=Math.max(0,Math.min(range,value));$('sheet').style.transform='translateY('+position+'px)'}
+function settle(destination){
+  cancelAnimationFrame(frame);frame=0;target=destination;
+  const expanded=target<range;
+  $('handle').setAttribute('aria-expanded',String(expanded));
+  $('note').inert=!expanded;
+  $('passage').inert=target!==0;
+  $('passage').style.visibility=target===0?'visible':'hidden';
+  $('sheetStatus').textContent=target===0?'Open.':target===summary?'Summary.':'Closed.';
+  if(reduce.checked){velocity=0;paint(target);return}
+  let last=performance.now();
+  function step(now){
+    const dt=Math.min(.024,(now-last)/1000);last=now;
+    velocity+=(380*(target-position)-34*velocity)*dt;
+    paint(position+velocity*dt);
+    if(Math.abs(target-position)<.4 && Math.abs(velocity)<5){paint(target);velocity=0;frame=0}
+    else frame=requestAnimationFrame(step);
+  }
+  frame=requestAnimationFrame(step);
+}
+$('peek').onclick=()=>settle(summary);$('open').onclick=()=>settle(0);$('close').onclick=()=>settle(range);
+const handle=$('handle');
+handle.onpointerdown=e=>{
+  if(drag || e.button!==0)return;
+  cancelAnimationFrame(frame);frame=0;velocity=0;suppressClick=false;
+  drag={id:e.pointerId,startY:e.clientY,start:position,lastY:e.clientY,time:e.timeStamp,moved:false,returnTo:target};
+  handle.setPointerCapture(e.pointerId);
+};
+handle.onpointermove=e=>{
+  if(!drag || e.pointerId!==drag.id)return;
+  const delta=e.clientY-drag.startY;if(Math.abs(delta)>4)drag.moved=true;
+  const elapsed=e.timeStamp-drag.time;
+  if(elapsed>0)velocity=Math.max(-1500,Math.min(1500,(e.clientY-drag.lastY)*1000/elapsed));
+  drag.lastY=e.clientY;drag.time=e.timeStamp;paint(drag.start+delta);
+};
+handle.onpointerup=e=>{
+  if(!drag || drag.id!==e.pointerId)return;
+  if(e.timeStamp-drag.time>100)velocity=0;
+  suppressClick=drag.moved;
+  if(drag.moved){const projected=position+.12*velocity;settle(detents.reduce((best,stop)=>Math.abs(stop-projected)<Math.abs(best-projected)?stop:best))}
+  drag=null;
+};
+handle.onlostpointercapture=handle.onpointercancel=e=>{if(drag && drag.id===e.pointerId){suppressClick=true;const original=drag.returnTo;drag=null;velocity=0;settle(original)}};
+handle.onclick=()=>{if(!suppressClick)settle(target===0?range:0);suppressClick=false};
+reduce.onchange=()=>{override=true;syncPreference()};preference.addEventListener('change',syncPreference);syncPreference();
+let saved=false,confirmed=false,version=0;
+function renderSave(){const b=$('save');b.setAttribute('aria-pressed',String(saved));b.textContent=saved?'Saved':'Save title'}
+function changeSave(next){
+  const before=saved;const myVersion=++version;
+  const fail=$('fail').checked;$('fail').checked=false;
+  saved=next;renderSave();$('undo').hidden=false;
+  $('saveStatus').textContent=next?'Saving title…':'Removing title…';
+  $('undo').onclick=()=>{
+    ++version;saved=before;confirmed=before;renderSave();$('undo').hidden=true;
+    $('save').focus();$('saveStatus').textContent='Change undone.';
+  };
+  setTimeout(()=>{
+    if(myVersion!==version)return;
+    if(fail){saved=confirmed;renderSave();$('undo').hidden=true;$('saveStatus').textContent='Could not update the shelf. Try again.'}
+    else {confirmed=next;$('saveStatus').textContent=next?'Title saved.':'Title removed.'}
+  },850);
+}
+$('save').onclick=()=>changeSave(!saved);
+const names=['The winter garden','Among the reeds','The quiet estuary','A field of stars','Atlas of islands','An ordinary forest','Birds before dawn','A house of moss','Under the canopy','The old orchard','A pocket of rain','Salt and stone'];
+const shelf=$('shelf');let additions=0;
+function item(name){let li=document.createElement('li');li.textContent=name;return li}
+for(const name of names)shelf.append(item(name));
+function updateList(kind){
+  const edge=shelf.getBoundingClientRect().top;
+  const anchor=[...shelf.children].find(el=>el.getBoundingClientRect().bottom>edge+1);
+  const offset=anchor.getBoundingClientRect().top;
+  if(kind==='prepend')shelf.prepend(item('Archive volume '+(++additions)));
+  else{const other=anchor.nextElementSibling||anchor.previousElementSibling;if(other){if(other===anchor.nextElementSibling)shelf.insertBefore(other,anchor);else shelf.insertBefore(anchor,other)}}
+  shelf.scrollTop+=anchor.getBoundingClientRect().top-offset;
+  $('listStatus').textContent=(kind==='prepend'?'Added an earlier title. ':'Swapped titles. ')+'Reading '+anchor.textContent+'.';
+}
+$('prepend').onclick=()=>updateList('prepend');$('reorder').onclick=()=>updateList('reorder');
+const lines=['The first frost reached the garden just before dawn.','Inside the glasshouse, small leaves were still unfolding.','By noon the ice had slipped away from the panes.'];
+let readTimer,readVersion=0;
+$('read').onclick=()=>{
+  clearTimeout(readTimer);const current=++readVersion;
+  $('reader').replaceChildren();$('read').disabled=true;$('stop').hidden=false;$('stop').focus();
+  $('readStatus').textContent='Loading excerpt…';
+  function arrive(i){
+    if(current!==readVersion)return;
+    const line=document.createElement('span');line.className='fresh';line.textContent=lines[i];$('reader').append(line);
+    if(i<lines.length-1)readTimer=setTimeout(()=>arrive(i+1),650);
+    else finish('Excerpt ready.');
+  }
+  readTimer=setTimeout(()=>arrive(0),550);
+};
+function finish(msg){
+  const restoreFocus=document.activeElement===$('stop');$('read').disabled=false;$('stop').hidden=true;
+  if(restoreFocus)$('read').focus();$('readStatus').textContent=msg;
+}
+$('stop').onclick=()=>{clearTimeout(readTimer);readVersion++;finish('Loading stopped.')};
+</script></html>

@@ -1,0 +1,125 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mobile surface studies · Relay</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edece8;color:#242623;font:15px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}main{max-width:1340px;margin:auto;padding:32px clamp(16px,4vw,54px) 48px}h1{font-size:clamp(26px,4vw,46px);font-weight:550;letter-spacing:-.055em;line-height:1.06;margin:0 0 8px}header>p{margin:0;color:#51574e}button,input,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1887a1;outline-offset:2px}.toolbar{margin:22px 0 25px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;font-size:13px}.toolbar select{margin-left:5px;border:1px solid #b6b9ae;border-radius:6px;padding:6px 9px;background:#fafaf8}.toolbar label{display:flex;align-items:center;gap:4px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px}figure{margin:0;min-width:0}.phone{--ink:#19291f;--muted:#526158;--accent:#274e36;--bg:#eff1ec;--card:#fff;--rule:#d6dbd6;--r:18px;--ctl:36px;border-radius:26px;color:var(--ink);background:var(--bg);padding:24px 20px 20px;box-shadow:inset 0 0 0 1px #18182014;overflow:hidden;position:relative}.head,.status,.place,.loc,.stats,.sec,.field{display:flex;align-items:center}.head,.status,.sec{justify-content:space-between}.brand{font-weight:700;letter-spacing:-.055em;font-size:21px}.brand b{display:inline-block;vertical-align:baseline;border:2px solid currentColor;border-radius:0 75% 0 75%;width:15px;height:15px;transform:rotate(-13deg);margin-right:7px}.icon{width:38px;height:38px;border-radius:var(--ctl);background:var(--card);border:0;display:grid;place-items:center}.icon i,.field i{width:15px;height:15px;border:1.6px solid currentColor;border-radius:50%;position:relative}.icon i:before{content:"";position:absolute;left:5.2px;top:2px;width:1px;height:5px;background:currentColor}.icon i:after{content:"";position:absolute;left:6px;top:6px;width:4px;height:1px;background:currentColor;transform:rotate(24deg);transform-origin:left}.screen-title{font-size:clamp(27px,2.7vw,38px);font-weight:540;letter-spacing:-.062em;line-height:1.1;margin:22px 0 17px}.panel,.place,.field{background:var(--card);border:1px solid transparent;border-radius:var(--r)}.panel{padding:15px 16px;position:relative;isolation:isolate;overflow:hidden}.panel canvas{position:absolute;z-index:-1;right:-10px;top:5px;width:135px;height:120px;opacity:.46;color:var(--accent);pointer-events:none}.status{justify-content:flex-start;gap:6px;font-size:11px;font-weight:650}.dot{width:7px;height:7px;border:1.5px solid var(--accent);border-radius:50%}.on .dot{background:var(--accent)}.panel h3{font-size:23px;letter-spacing:-.05em;line-height:1.05;font-weight:560;margin:14px 0 4px}.caption,.loc small{font-size:12px;color:var(--muted)}.action{margin-top:20px;width:100%;border:0;border-radius:var(--ctl);height:41px;font-weight:600;background:var(--accent);color:white}.action:active{transform:scale(.988)}.sec{margin:18px 0 8px;font-size:14px;font-weight:650}.field{height:36px;border-radius:var(--ctl);gap:10px;padding:0 13px}.field i{width:12px;height:12px;color:var(--muted)}.field i:after{content:"";width:6px;height:1.5px;background:currentColor;position:absolute;left:8px;top:9px;transform:rotate(45deg)}.field input{width:100%;background:transparent;border:0;outline:0;font-size:13px}.field input::placeholder{color:var(--muted)}.place{width:100%;margin-top:7px;text-align:left;padding:10px 12px;gap:10px}.place strong{display:block;font-size:14px;font-weight:620}.loc{flex:1;justify-content:space-between}.flag{border:1px solid #17231718;height:21px;width:29px;border-radius:4px;display:block;background:linear-gradient(#b34949 0 33.3%,#faf9f4 33.3% 66.6%,#3a648a 66.6%)}.flag.se{background:linear-gradient(to right,transparent 31%,#f4cb5b 31% 43%,transparent 43%),linear-gradient(#407799 41%,#f4cb5b 41% 59%,#407799 59%)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.history{position:absolute;inset:62px 12px auto;background:var(--card);border:1px solid var(--rule);color:var(--ink);border-radius:12px;padding:14px;box-shadow:0 10px 30px #0002;z-index:3}.history button{float:right;background:transparent;border:0}.history p{margin:6px 0 0}.history[hidden],.place[hidden]{display:none}.note{font-size:13px;color:var(--muted);padding:5px}.note:empty{display:none}figcaption{padding:10px 3px 0}.name{font-size:17px;letter-spacing:-.03em;font-weight:630}.why{display:block;font-size:13px;color:#53584f;margin-top:3px}
+.outline{--bg:#fff;--card:#fff;--ink:#163336;--accent:#19766f;--muted:#526764;--rule:#bbceca;--r:9px;--ctl:8px}
+.outline :is(.panel,.place,.field,.icon){border:1px solid var(--rule)}.outline .icon{border-radius:50%}
+.flat{--bg:#fbfaf7;--card:#fbfaf7;--ink:#252923;--accent:#373e31;--muted:#666858;--rule:#cccbbf;--r:0px;--ctl:5px}
+.flat .panel{padding:12px 0 14px;border-block:1px solid var(--rule)}.flat .place{padding-inline:0;margin:0;border-bottom:1px solid var(--rule)}.flat .field{padding-inline:0;border-bottom:1px solid var(--rule);border-radius:0}.flat .screen-title{font-family:Georgia,serif;font-weight:400}.flat .icon{background:transparent}
+.tonal{--bg:#f4f0ef;--card:#e4dddf;--ink:#3c263b;--muted:#62505e;--accent:#69455c;--r:12px;--ctl:10px}.tonal .panel{background:#d7c8d1}.tonal .field{background:#ebe5e7}
+.raised{--bg:#edf1f4;--card:#fff;--ink:#253347;--muted:#58687a;--accent:#335775;--r:13px;--ctl:9px}.raised :is(.panel,.place,.icon){box-shadow:0 5px 11px -5px #192e4750,0 1px 3px #1a29351a}.raised .field{background:#e0e6eb}
+.soft{--bg:#e9e8e2;--card:#e9e8e2;--ink:#30352e;--muted:#53594e;--accent:#4d5a44;--r:18px;--ctl:22px}.soft :is(.panel,.place,.icon){box-shadow:4px 4px 9px #c6c6bd,-4px -4px 8px #fdfcf6}.soft .field{box-shadow:inset 2px 2px 4px #c6c6bd,inset -2px -2px 4px #fdfcf6}.soft .place{margin-top:10px}
+body.matched .phone{--ink:#20312d;--muted:#52645d;--accent:#276554}body[data-shape="pills"] .phone{--ctl:30px;--r:21px}body[data-shape="compact"] .phone{--ctl:5px;--r:7px}body[data-shape] :is(.icon,.field,.action){border-radius:var(--ctl)}
+@media(max-width:950px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:610px){.grid{grid-template-columns:1fr}.phone{max-width:430px;margin:auto}.screen-title{font-size:36px}}
+
+/* Four further studies retain the task and change the structure of its surfaces. */
+.grouped{--bg:#efeff4;--card:#fff;--ink:#202236;--muted:#585c72;--accent:#435897;--r:16px;--ctl:12px}
+.grouped .panel{padding-bottom:0}.grouped .panel canvas{width:112px;height:100px;right:8px}
+.grouped .action{margin:16px -16px 0;width:calc(100% + 32px);background:var(--card);color:var(--accent);border-radius:0;border-top:1px solid #dedee7}
+.grouped .icon{border-radius:50%;color:var(--accent)}.grouped .field{background:#dddfe8;border-radius:10px}
+.grouped .rows{border-radius:var(--r);overflow:hidden;margin-top:10px;background:var(--card);padding:0 14px}
+.grouped .place{margin:0;border-radius:0;padding:11px 0}.grouped .place+.place{border-top:1px solid #dedee7}
+.grouped .sec{text-transform:uppercase;font-size:11px;letter-spacing:.085em;color:var(--muted)}
+.overlay{--bg:#faf4eb;--ink:#452820;--muted:#714f46;--accent:#7b3929;--card:#fffdf8;--r:12px;--ctl:24px}
+.overlay .panel{background:radial-gradient(ellipse at 88% 56%,#a1472a 0 15%,transparent 44%),linear-gradient(132deg,#f1cf98,#eab081 43%,#a55b46 80%);padding-bottom:12px}
+.overlay .panel canvas{width:172px;height:148px;top:-8px;right:-18px;color:#673824;opacity:.72}
+.overlay .action{display:block;position:relative;width:fit-content;margin-left:auto;padding:0 25px;color:#3b241d;background:rgba(255,250,238,.77);backdrop-filter:blur(8px);border:1px solid #fff7dfb8;box-shadow:0 2px 8px #5b301c28}
+.overlay .icon{border:1px solid #dbceba;border-radius:50%}.overlay .field{border:1px solid #c6b49c;background:#fffaf2}
+.overlay .place{background:transparent;padding-inline:0;border-bottom:1px solid #d3c5b4;border-radius:0}.overlay .history{background:#fff9edeb;backdrop-filter:blur(12px)}
+.fluid{--bg:#f4f5f5;--ink:#122f35;--muted:#435b60;--accent:#005764;--card:#e3eceb;--r:0px;--ctl:0px}
+.fluid .head .icon{background:transparent;border-bottom:2px solid var(--accent)}.fluid .panel{background:#d3e4e5;padding:15px 16px 0}
+.fluid .action{margin:16px -16px 0;width:calc(100% + 32px);padding-inline:16px;text-align:left}.fluid .action:after{content:"→" / "";float:right}
+.fluid .field{background:white;border-bottom:2px solid var(--accent);border-radius:0}.fluid .rows{background:var(--card);border-left:4px solid #72a6a9}
+.fluid .place{margin:0;border-radius:0;border-bottom:1px solid #9fb7b7;padding:11px 12px}.fluid .place small{font-family:ui-monospace,monospace}
+.ink{--bg:#fff2c7;--card:#fffdf5;--ink:#251c24;--muted:#534653;--accent:#462548;--r:3px;--ctl:3px}
+.ink .screen-title{font-weight:780;letter-spacing:-.07em}.ink :is(.panel,.field,.icon){border:2px solid var(--ink)}
+.ink .panel{background:#ffd7b7;box-shadow:4px 4px 0 var(--ink);margin-right:4px}
+.ink .action{display:block;width:fit-content;margin-bottom:3px;padding:0 23px;background:#ebabbc;color:var(--ink);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.ink .icon{background:#ebabbc;box-shadow:2px 2px 0 var(--ink)}.ink .rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:11px}
+.ink .place{display:grid;gap:6px;margin:0;border:2px solid var(--ink);border-radius:2px;padding:8px;background:var(--card)}.ink .loc{display:grid;gap:2px}
+.ink :is(.action,.icon):active{transform:translate(2px,2px);box-shadow:none}.ink .place[hidden]{display:none}
+@supports not (backdrop-filter:blur(8px)){.overlay .action,.overlay .history{background:#fff6e8}}
+@media(prefers-reduced-transparency:reduce){.overlay .action,.overlay .history{background:#fff6e8;backdrop-filter:none}}
+@media(min-width:611px){body.additional .grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px;margin:auto}}
+/* Equal geometry allows comparison of the four finishes at phone scale. */
+body.surface-study .grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:840px;margin:auto}
+body.surface-study .phone{--ink:#182c2b;--muted:#495f5b;--accent:#1c6962;--ctl:24px;--r:16px;padding:24px 20px 20px}
+body.surface-study .phone .screen-title{font:540 36px/1.1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;letter-spacing:-.06em}
+body.surface-study .panel{padding:16px;border:1px solid transparent}
+body.surface-study .panel canvas{right:-10px;top:5px;width:135px;height:120px}
+body.surface-study .icon{width:44px;height:44px;border-radius:50%}
+body.surface-study .action{position:relative;width:100%;margin:20px 0 0;padding:0;height:44px;border-radius:var(--ctl)}
+body.surface-study .field{height:44px;padding:0 13px;border:1px solid transparent}
+body.surface-study .place{height:46px;padding:0 12px;margin:7px 0 0;border:1px solid transparent}
+body.surface-study .flat :is(.panel,.field,.place){border-bottom:1px solid #c4cecb;border-radius:0}
+body.surface-study .outline :is(.panel,.field,.place){border-color:#b9cbc6}
+body.surface-study :is(.filled,.outline,.overlay) .field{border-radius:var(--ctl)}
+body.surface-study .overlay .action{background:rgba(255,254,246,.60);backdrop-filter:blur(8px);color:#38271b}
+body.surface-study .field:focus-within{outline:2px solid var(--accent);outline-offset:1px}
+@media(max-width:610px){body.surface-study .grid{grid-template-columns:1fr}}
+@media(prefers-reduced-transparency:reduce){body.surface-study .overlay .action{background:#fff8eb;backdrop-filter:none}}
+@supports not (backdrop-filter:blur(8px)){body.surface-study .overlay .action{background:#fff8eb}}
+</style>
+<main><header><h1>VPN surface studies</h1><p>Compare the canvas, cards, search field and buttons on the same VPN screen.</p><a href="admission/index.html">Compare these finishes on timed entry →</a></header>
+<div class="toolbar"><label>Studies <select id="set"><option value="surfaces">Four matched surfaces</option><option value="first">Original six</option><option value="new">Four further treatments</option><option value="all">All ten</option></select></label><label>Control shape <select id="shape"><option value="">As designed</option><option value="pills">Round</option><option value="compact">Small radius</option></select></label><label><input id="accent" type="checkbox">Match accent and text colors</label></div><div class="grid"></div></main>
+<script>
+const directions=[
+ ['filled','Filled surfaces','White controls on a cool canvas. Circular actions and capsule fields.'],
+ ['outline','Outlined surfaces','Fine teal edges on white. The icon stays round while inputs have a smaller radius.'],
+ ['flat','Flat, ruled rows','Whitespace and rules group content. The primary action carries the strongest fill.'],
+ ['tonal','Tonal layers','Related background tones distinguish groups. A darker plum marks the primary action.'],
+ ['raised','Raised surfaces','One soft shadow separates the card from its canvas. The field sits in a shallow well.'],
+ ['soft','Soft relief','Matching fills and paired shadows create raised controls and an inset search field.'],
+ ['grouped','Inset grouped','A shared white section collects inset rows. The connection action occupies its own row.'],
+ ['overlay','Translucent control layer','An opaque location list supports a warm map. A frosted action floats above its detail.'],
+ ['fluid','Fluid field grid','The action meets the panel edge. A full-width field and aligned rows form a single work surface.'],
+ ['ink','Hard-edge offset','Dark outlines, solid offset shadows and compact location tiles give controls a tactile edge.']
+];
+const cities=[['Amsterdam','Netherlands','NL','18 ms'],['Stockholm','Sweden','SE','24 ms']];
+const grid=document.querySelector('.grid');
+function drawGlobe(canvas){
+ const width=300,height=240;canvas.width=width;canvas.height=height;const ctx=canvas.getContext('2d');ctx.lineWidth=1.55;ctx.strokeStyle=getComputedStyle(canvas).color;
+ function curve(points){ctx.beginPath();let last=false;for(const [lat,lon] of points){const a=lat*Math.PI/180,b=(lon-12)*Math.PI/180,x=Math.cos(a)*Math.sin(b),y=Math.sin(a),z=Math.cos(a)*Math.cos(b),v=y*.94-z*.342,depth=y*.342+z*.94;const px=144+(x*.91-v*.41)*104,py=116-(x*.41+v*.91)*104;if(depth>=0){if(last)ctx.lineTo(px,py);else ctx.moveTo(px,py);}last=depth>=0}ctx.stroke()}
+ for(let l=-75;l<90;l+=15)curve(Array.from({length:181},(_,i)=>[l,i*2-180]));
+ for(let l=-180;l<180;l+=18)curve(Array.from({length:91},(_,i)=>[i*2-90,l]));
+ ctx.beginPath();ctx.arc(144,116,104,0,Math.PI*2);ctx.stroke();
+}
+directions.forEach(([rule,title,why],index)=>{
+ const f=document.createElement('figure');f.innerHTML='<section class="phone '+rule+'" aria-label="'+title+'"><div class="head"><span class="brand"><b></b>Relay</span><button class="icon" aria-label="Connection history"><i></i></button></div><h2 class="screen-title">Connection</h2><div class="panel"><canvas aria-hidden="true"></canvas><div class="status"><span class="dot"></span><span class="state">Offline</span></div><h3>Amsterdam</h3><span class="caption">Netherlands · NL</span><button class="action">Connect</button></div><div class="sec">Locations</div><label class="field"><i></i><span class="sr">Search locations</span><input type="search" placeholder="Search locations"></label><div class="rows"></div><div class="note" role="status"></div><aside class="history" hidden><button aria-label="Close history">✕</button><strong>Connection history</strong><p>No connections yet.</p></aside></section><figcaption><span class="name">'+title+'</span><span class="why">'+why+'</span></figcaption>';f.dataset.set=index<6?'first':'new';grid.append(f);
+ const get=s=>f.querySelector(s);let selected=cities[0],active=false;const history=get('.history');get('.icon').onclick=()=>history.hidden=!history.hidden;history.querySelector('button').onclick=()=>history.hidden=true;
+ const setStatus=()=>{get('.state').textContent=active?'Connected':'Offline';get('.action').textContent=active?'Disconnect':'Connect';get('.panel').classList.toggle('on',active)};
+ get('.action').onclick=()=>{active=!active;setStatus();history.querySelector('p').textContent=(active?'Connected to ':'Disconnected from ')+selected[0]+' (preview).'};
+ cities.forEach((city,i)=>{const b=document.createElement('button');b.className='place';b.innerHTML='<span class="flag '+(i?'se':'')+'"></span><span class="loc"><strong>'+city[0]+'</strong><small>'+city[3]+'</small></span>';b.onclick=()=>{selected=city;active=false;get('h3').textContent=city[0];get('.caption').textContent=city[1]+' · '+city[2];setStatus()};get('.rows').append(b)});
+ get('input').oninput=e=>{const value=e.target.value.trim().toLowerCase();const rows=[...f.querySelectorAll('.place')];rows.forEach((r,i)=>r.hidden=!cities[i].join(' ').toLowerCase().includes(value));get('.note').textContent=rows.every(r=>r.hidden)?'No matching location.':''};drawGlobe(get('canvas'))
+});
+const setControl=document.querySelector('#set');
+function selectSet(value){
+ const current=['surfaces','first','new','all'].includes(value)?value:'first';
+ setControl.value=current;
+ document.body.classList.toggle('additional',current==='new');
+ const study=current==='surfaces';
+ document.body.classList.toggle('surface-study',study);
+ document.querySelector('header>p').textContent=study?'Same screen, content and control positions. Compare filled, outlined, flat and glass treatments.':'Compare the canvas, cards, search field and buttons on the same VPN screen.';
+ for(const id of ['shape','accent']){const control=document.getElementById(id);control.closest('label').style.display=study?'none':''}
+ const descriptions={
+  filled:'A pale canvas separates white cards, a white field and a white history button.',
+  outline:'White surfaces stay level. A fine stroke defines their edges.',
+  flat:'The canvas runs through the panel and rows. Fine bottom rules separate locations.',
+  overlay:'The Connect control picks up the warm map beneath it. Text and locations sit on an opaque surface.'
+ };
+ for(const figure of grid.children){
+  const index=Array.prototype.indexOf.call(grid.children,figure);
+  const [key,,description]=directions[index];
+  figure.querySelector('.why').textContent=study&&descriptions[key]?descriptions[key]:description;
+ }
+ if(study){delete document.body.dataset.shape;document.body.classList.remove('matched');document.getElementById('shape').value='';document.getElementById('accent').checked=false}
+ for(const f of grid.children){f.hidden=study?!f.querySelector('.filled,.outline,.flat,.overlay'):current!=='all'&&f.dataset.set!==current}
+}
+selectSet(new URL(location.href).searchParams.get('set'));
+setControl.addEventListener('change',()=>{
+ selectSet(setControl.value);
+ const link=new URL(location.href);link.searchParams.set('set',setControl.value);
+ window.history.replaceState(null,'',link);
+});
+document.querySelector('#shape').onchange=e=>e.target.value?document.body.dataset.shape=e.target.value:delete document.body.dataset.shape;
+document.querySelector('#accent').onchange=e=>{document.body.classList.toggle('matched',e.target.checked);document.querySelectorAll('canvas').forEach(drawGlobe)};
+</script></html>

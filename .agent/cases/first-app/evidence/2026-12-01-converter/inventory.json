@@ -1,0 +1,270 @@
+{
+  "Length": [
+    {
+      "name": "Millimeter",
+      "symbol": "mm",
+      "apk_label_key": "unit_mm"
+    },
+    {
+      "name": "Centimeter",
+      "symbol": "cm",
+      "apk_label_key": "unit_cm"
+    },
+    {
+      "name": "Meter",
+      "symbol": "m",
+      "apk_label_key": "unit_m"
+    },
+    {
+      "name": "Kilometer",
+      "symbol": "km",
+      "apk_label_key": "unit_km"
+    },
+    {
+      "name": "Inch",
+      "symbol": "in",
+      "apk_label_key": "unit_in"
+    },
+    {
+      "name": "Foot",
+      "symbol": "ft",
+      "apk_label_key": "unit_ft"
+    },
+    {
+      "name": "Yard",
+      "symbol": "yd",
+      "apk_label_key": "unit_yd"
+    },
+    {
+      "name": "Mile",
+      "symbol": "mi",
+      "apk_label_key": "unit_mi"
+    }
+  ],
+  "Area": [
+    {
+      "name": "Square millimeter",
+      "symbol": "mm²",
+      "apk_label_key": "unit_mm2"
+    },
+    {
+      "name": "Square centimeter",
+      "symbol": "cm²",
+      "apk_label_key": "unit_cm2"
+    },
+    {
+      "name": "Square meter",
+      "symbol": "m²",
+      "apk_label_key": "unit_m2"
+    },
+    {
+      "name": "Hectare",
+      "symbol": "ha",
+      "apk_label_key": "unit_ha"
+    },
+    {
+      "name": "Square kilometer",
+      "symbol": "km²",
+      "apk_label_key": "unit_km2"
+    },
+    {
+      "name": "Square inch",
+      "symbol": "in²",
+      "apk_label_key": "unit_in2"
+    },
+    {
+      "name": "Square foot",
+      "symbol": "ft²",
+      "apk_label_key": "unit_ft2"
+    },
+    {
+      "name": "Acre",
+      "symbol": "ac",
+      "apk_label_key": "unit_acre"
+    }
+  ],
+  "Volume": [
+    {
+      "name": "Milliliter",
+      "symbol": "mL",
+      "apk_label_key": "unit_ml"
+    },
+    {
+      "name": "Liter",
+      "symbol": "L",
+      "apk_label_key": "unit_l"
+    },
+    {
+      "name": "Cubic centimeter",
+      "symbol": "cm³",
+      "apk_label_key": "unit_cm3"
+    },
+    {
+      "name": "Cubic meter",
+      "symbol": "m³",
+      "apk_label_key": "unit_m3"
+    },
+    {
+      "name": "Fluid ounce (US)",
+      "symbol": "fl oz",
+      "apk_label_key": "unit_floz"
+    },
+    {
+      "name": "Pint (US)",
+      "symbol": "pt",
+      "apk_label_key": "unit_pt"
+    },
+    {
+      "name": "Quart (US)",
+      "symbol": "qt",
+      "apk_label_key": "unit_qt"
+    },
+    {
+      "name": "Gallon (US)",
+      "symbol": "gal",
+      "apk_label_key": "unit_gal"
+    }
+  ],
+  "Speed": [
+    {
+      "name": "Meter per second",
+      "symbol": "m/s",
+      "apk_label_key": "unit_mps"
+    },
+    {
+      "name": "Kilometer per hour",
+      "symbol": "km/h",
+      "apk_label_key": "unit_kmh"
+    },
+    {
+      "name": "Mile per hour",
+      "symbol": "mph",
+      "apk_label_key": "unit_mph"
+    },
+    {
+      "name": "Foot per second",
+      "symbol": "ft/s",
+      "apk_label_key": "unit_fps"
+    },
+    {
+      "name": "Knot",
+      "symbol": "kn",
+      "apk_label_key": "unit_knot"
+    }
+  ],
+  "Weight": [
+    {
+      "name": "Milligram",
+      "symbol": "mg",
+      "apk_label_key": "unit_mg"
+    },
+    {
+      "name": "Gram",
+      "symbol": "g",
+      "apk_label_key": "unit_g"
+    },
+    {
+      "name": "Kilogram",
+      "symbol": "kg",
+      "apk_label_key": "unit_kg"
+    },
+    {
+      "name": "Tonne",
+      "symbol": "t",
+      "apk_label_key": "unit_t"
+    },
+    {
+      "name": "Ounce",
+      "symbol": "oz",
+      "apk_label_key": "unit_oz"
+    },
+    {
+      "name": "Pound",
+      "symbol": "lb",
+      "apk_label_key": "unit_lb"
+    }
+  ],
+  "Time": [
+    {
+      "name": "Millisecond",
+      "symbol": "ms",
+      "apk_label_key": "unit_ms"
+    },
+    {
+      "name": "Second",
+      "symbol": "s",
+      "apk_label_key": "unit_s"
+    },
+    {
+      "name": "Minute",
+      "symbol": "min",
+      "apk_label_key": "unit_min"
+    },
+    {
+      "name": "Hour",
+      "symbol": "h",
+      "apk_label_key": "unit_h"
+    },
+    {
+      "name": "Day",
+      "symbol": "d",
+      "apk_label_key": "unit_day"
+    },
+    {
+      "name": "Week",
+      "symbol": "wk",
+      "apk_label_key": "unit_week"
+    }
+  ],
+  "Temperature": [
+    {
+      "name": "Celsius",
+      "symbol": "°C",
+      "apk_label_key": "unit_c"
+    },
+    {
+      "name": "Fahrenheit",
+      "symbol": "°F",
+      "apk_label_key": "unit_f"
+    },
+    {
+      "name": "Kelvin",
+      "symbol": "K",
+      "apk_label_key": "unit_k"
+    }
+  ],
+  "Angle": [
+    {
+      "name": "Degree",
+      "symbol": "°",
+      "apk_label_key": "unit_deg"
+    },
+    {
+      "name": "Radian",
+      "symbol": "rad",
+      "apk_label_key": "unit_rad"
+    },
+    {
+      "name": "Gradian",
+      "symbol": "grad",
+      "apk_label_key": "unit_grad"
+    }
+  ],
+  "Acceleration": [
+    {
+      "name": "Meter per second squared",
+      "symbol": "m/s²",
+      "apk_label_key": "unit_mps2"
+    },
+    {
+      "name": "Standard gravity",
+      "symbol": "g",
+      "apk_label_key": "unit_g0"
+    },
+    {
+      "name": "Foot per second squared",
+      "symbol": "ft/s²",
+      "apk_label_key": "unit_fps2"
+    }
+  ]
+}

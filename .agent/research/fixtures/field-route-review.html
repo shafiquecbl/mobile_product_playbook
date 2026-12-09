@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field route review fixture</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0; font:1rem/1.5 system-ui,sans-serif; color:#182e32; background:#fff}
+main {max-width:34rem; margin:auto; padding:16px}
+h1 {margin:0 0 8px}
+label, small {display:block}
+small {color:#777}
+ol {padding:0; list-style:none}
+li {display:grid; grid-template-columns:30px minmax(0,1fr) auto; gap:8px; align-items:center; min-height:72px; border-bottom:1px solid #cedcd9}
+.site {white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+button {min-height:44px; background:white; color:#153c34; border:1px solid #467367; border-radius:4px; padding:6px 10px; font:inherit}
+button:focus-visible,input:focus-visible {outline:3px solid #5037b4;outline-offset:2px}
+footer {position:fixed; bottom:0; left:0; right:0; background:rgba(255,255,255,.88); border-top:1px solid #79968c; padding:12px 16px}
+</style>
+<main>
+<h1>Route order</h1>
+<label><input id="extended" type="checkbox"> Show expanded site records</label>
+<small>Offline · 6 stops</small>
+<ol id="stops"></ol>
+<p id="feedback" role="status"></p>
+</main>
+<footer><button id="save">Save on this phone</button></footer>
+<script>
+const ids = ['A','B','C','D','E','F'];
+const stops = document.getElementById('stops');
+const feedback = document.getElementById('feedback');
+const extended = document.getElementById('extended');
+function render() {
+  stops.replaceChildren();
+  ids.forEach((id,index) => {
+    const row=document.createElement('li');
+    const position=document.createElement('span');
+    position.textContent=index+1;
+    const site=document.createElement('bdi');
+    site.className='site';
+    site.textContent=extended.checked ? 'محطة الوادي الشمالي · FIELD-STATION-09/07-'+id : 'Gate '+id;
+    const button=document.createElement('button');
+    button.textContent='Move up';
+    button.disabled=index===0;
+    button.setAttribute('aria-label','Move '+site.textContent+' up');
+    button.onclick=()=>{
+      ids.splice(index,1); ids.splice(index-1,0,id);
+      render();
+      stops.children[index-1].querySelector('button').focus();
+      feedback.textContent='Moved '+id+' to '+index+' of 6';
+    };
+    row.append(position,site,button); stops.append(row);
+  });
+}
+extended.onchange=render;
+document.getElementById('save').onclick=()=>{ feedback.textContent='Saved for this visit'; };
+render();
+</script>
+</html>

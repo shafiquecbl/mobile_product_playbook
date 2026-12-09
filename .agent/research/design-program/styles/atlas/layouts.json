@@ -1,0 +1,68 @@
+[
+  {
+    "id": "bento",
+    "title": "Bento grid",
+    "creator": "Visionary Designs",
+    "work": "Bento Grid Style Photo Gallery",
+    "source": "https://dribbble.com/shots/23906090-Bento-Grid-style-Photo-Gallery",
+    "image": "https://cdn.dribbble.com/userupload/13810196/file/original-a5536ef08df54e7b8d5c1adc3fd1b8fe.png?resize=840x&vertical=center",
+    "cue": "Look at the photo mosaics inside each phone. A tall portrait sits alongside several smaller tiles that share its overall height.",
+    "kind": "Design concept",
+    "alt": "Light and dark gallery screens showing mixed-size photographs."
+  },
+  {
+    "id": "card-based",
+    "title": "Card-based layout",
+    "creator": "Farhan Ahmed Jibon",
+    "work": "Food Recipe App UI",
+    "source": "https://dribbble.com/shots/27150347-Food-Recipe-App-UI",
+    "image": "https://cdn.dribbble.com/userupload/46953446/file/f7c4d0ac68480763bd57b5f5046619b4.png?resize=1000x&vertical=center",
+    "cue": "On the right, each photo, recipe name, description and heart belong to one bounded card. The cards happen to use an even two-column grid.",
+    "kind": "Design concept",
+    "alt": "Recipe search, a salmon detail screen and a two-column list of favourite recipes."
+  },
+  {
+    "id": "masonry",
+    "title": "Masonry / staggered grid",
+    "creator": "Vortana Say",
+    "work": "Pinterest-style grid in Jetpack Compose",
+    "source": "https://medium.com/%40sayvortana.itc/building-a-production-ready-pinterest-style-grid-with-jetpack-compose-part-2-7c9401d3e093",
+    "image": "https://miro.medium.com/v2/1%2A4vacR-wmGPGm4NHT1TnTJg.png",
+    "cue": "Follow the bottom edges of the photos. The two columns have similar widths, but each next image starts where its own column has room.",
+    "kind": "Developer specimen",
+    "alt": "Two independent columns of travel photographs of different heights."
+  },
+  {
+    "id": "inset-grouped",
+    "title": "Inset grouped lists",
+    "creator": "OpenClassrooms",
+    "work": "D\u00e9couvrez UITableView",
+    "source": "https://openclassrooms.com/courses/4504866-ajoutez-des-listes-dans-vos-applications-ios/5337597-decouvrez-uitableview",
+    "image": "https://user.oc-static.com/upload/2022/01/13/16420646369329_image15.jpg",
+    "cue": "Compare the three phones. On the rightmost phone the rows sit inside inset sections with rounded outside corners; the separators stay inside each section.",
+    "kind": "Teaching specimen",
+    "alt": "Three phones labeled Plain, Grouped and Inset Grouped."
+  },
+  {
+    "id": "full-bleed",
+    "title": "Full-bleed / immersive",
+    "creator": "Riel",
+    "work": "TRAVA \u00b7 Travel App Onboarding UI",
+    "source": "https://dribbble.com/shots/26776021-TRAVA-Travel-App-Onboarding-UI",
+    "image": "https://cdn.dribbble.com/userupload/45714761/file/067cea3a41b96d0040d746fb573618b3.png?resize=1600x1200",
+    "cue": "Across all three phones the landscape runs behind the status area and down to the bottom action. The photo supplies the screen background.",
+    "kind": "Design concept",
+    "alt": "Three travel onboarding screens with edge-to-edge mountain and lake photography."
+  },
+  {
+    "id": "outlined-filled",
+    "title": "Outlined, ghost, filled and tonal controls",
+    "creator": "Conceptzilla",
+    "work": "AI Home Match Mobile App Design",
+    "source": "https://dribbble.com/shots/27937789-AI-Home-Match-Mobile-App-Design",
+    "image": "https://cdn.dribbble.com/userupload/49797012/file/ff65b261cee27af2dd73c14ed1915d7d.png?resize=840x&vertical=center",
+    "cue": "On the same form, compare the editor\u2019s thin outline, quiet grey suggestions, pale selected home type, plain Clear all action and solid coral submit button.",
+    "kind": "Design concept",
+    "alt": "Close-up of a home preference form with several control treatments on one phone."
+  }
+]

@@ -1,0 +1,7 @@
+.dart_tool/
+build/
+pubspec.lock
+.DS_Store
+tool/readme_media/
+media/theme-preview.gif
+media/soft-surface.png

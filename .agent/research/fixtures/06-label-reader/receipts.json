@@ -1,0 +1,7 @@
+[
+  {"fixture":"existing","state":"ready","label":"Bay 4"},
+  {"fixture":"legacy-empty","state":"empty"},
+  {"fixture":"proposal","state":"processing","label":null},
+  {"fixture":"old-disk","state":"ready"},
+  {"fixture":"nullable-label","state":"ready","label":null}
+]

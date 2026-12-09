@@ -1,0 +1,7 @@
+fixture,route,resume_or_review,source_context,editable_input,result_equation,answer,first_step
+original,denied-cancel,Check the equation,Source crop · 2x + 3 = 11  Equation read from photo,x² − 5x + 6 = 0,x² − 5x + 6 = 0,x = 2 or x = 3,Rewrite the left side as (x − 2)(x − 3). Its expansion is the same polynomial.
+original,denied-select,Check the equation,Source crop · 2x + 3 = 11  Equation read from photo,2x − 3 = 11,2x + 3 = 11,x = 4,Subtract 3 from both sides to keep them equal. This leaves 2x = 8.
+original,direct-cancel,Type an equation,Equation,x² − 5x + 6 = 0,x² − 5x + 6 = 0,x = 2 or x = 3,Rewrite the left side as (x − 2)(x − 3). Its expansion is the same polynomial.
+changed,denied-cancel,Type an equation,Equation,x² − 5x + 6 = 0,x² − 5x + 6 = 0,x = 2 or x = 3,Rewrite the left side as (x − 2)(x − 3). Its expansion is the same polynomial.
+changed,denied-select,Check the equation,Source crop · 2x + 3 = 11  Equation read from photo,2x − 3 = 11,2x + 3 = 11,x = 4,Subtract 3 from both sides to keep them equal. This leaves 2x = 8.
+changed,direct-cancel,Type an equation,Equation,x² − 5x + 6 = 0,x² − 5x + 6 = 0,x = 2 or x = 3,Rewrite the left side as (x − 2)(x − 3). Its expansion is the same polynomial.

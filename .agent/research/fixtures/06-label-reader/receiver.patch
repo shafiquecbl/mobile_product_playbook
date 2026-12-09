@@ -1,0 +1,25 @@
+--- reader.py
++++ candidate.py
+@@ -9,9 +9,19 @@
+ 
+ 
+ def drawer_v2(row):
+-    if row.get("state") == "ready":
+-        return "Collected: " + row["label"]
+-    return "Check again"
++    if not isinstance(row, dict):
++        return "Status unavailable"
++    state = row.get("state")
++    if state == "ready":
++        label = row.get("label")
++        if isinstance(label, str) and label.strip():
++            return "Collected: " + label.strip()
++        return "Collected"
++    if state == "empty":
++        return "No result"
++    if state == "processing":
++        return "Processing"
++    return "Status unavailable"
+ 
+ 
+ def open_drawer(receipt, decoder):

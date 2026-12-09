@@ -1,0 +1,79 @@
+[
+  {
+    "id": "skeuomorphic-tactile",
+    "title": "Skeuomorphic / tactile",
+    "creator": "Apple",
+    "work": "GarageBand for iPhone · Drums Touch Instrument",
+    "source": "https://support.apple.com/en-ca/guide/garageband-iphone/chs392830c2/ios",
+    "image": "https://help.apple.com/assets/6A6A707F56A9B842F00100CF/6A6A708946D048584D0452C2/en_US/eddca2b80c2dbe172fec29d944eb7560.png",
+    "cue": "Tap targets take the shape of drumheads and cymbals. Metal rims, concentric grooves and reflected light make each instrument recognizable.",
+    "kind": "shipped",
+    "alt": "Landscape GarageBand screen with gold cymbals, white drumheads and playback controls."
+  },
+  {
+    "id": "neumorphism",
+    "title": "Neumorphism",
+    "creator": "Jinu for QClay",
+    "work": "Music Player App Neumorphic Concept",
+    "source": "https://dribbble.com/shots/13850616-Music-Player-App-Neumorphic-Concept",
+    "image": "https://cdn.dribbble.com/userupload/37000188/file/original-a07057f74b889edac5bcaff31f6d9416.png?resize=800x&vertical=center",
+    "cue": "The circular playback buttons share the panel’s pale surface. A light upper edge and a soft shadow below make them appear pressed out of it.",
+    "kind": "concept",
+    "alt": "Two pale music-player screens with raised round buttons, an album image and a blue pause control."
+  },
+  {
+    "id": "glassmorphism",
+    "title": "Glassmorphism",
+    "creator": "Irena Onishchuk",
+    "work": "Banking Wallet | Glassmorphism style",
+    "source": "https://dribbble.com/shots/20549791-Banking-Wallet-Glassmorphism-style",
+    "image": "https://cdn.dribbble.com/userupload/41424082/file/original-0b301f3321dbde1990af7a656748670d.jpg?resize=800x&vertical=center",
+    "cue": "Two pale payment cards extend beyond the phone. The warm and cool background colors show through their frosted surfaces while the card numbers remain sharp.",
+    "kind": "concept",
+    "alt": "Two wallet screens with translucent Mastercard and Visa cards over a pastel background."
+  },
+  {
+    "id": "claymorphism",
+    "title": "Claymorphism",
+    "creator": "Michał Nabrdalik",
+    "work": "User Profile – Claymorphism",
+    "source": "https://dribbble.com/shots/20518842-User-Profile-Claymorphism",
+    "image": "https://cdn.dribbble.com/userupload/41376408/file/original-87a73557300bcc27e599530fc2c078a1.png?resize=800x&vertical=center",
+    "cue": "The white profile card has a thick, pillowy rim. The rounded portrait and floating objects reinforce the look of molded pieces.",
+    "kind": "concept",
+    "alt": "A green phone screen with a rounded white profile card, a sculpted avatar and small three-dimensional objects."
+  },
+  {
+    "id": "mesh-aurora-gradient",
+    "title": "Mesh / aurora gradient",
+    "creator": "Daniel Adegoke",
+    "work": "Onboarding screen (Mesh Gradient)",
+    "source": "https://dribbble.com/shots/25060293-Onboarding-screen-Mesh-Gradient",
+    "image": "https://cdn.dribbble.com/userupload/17176380/file/original-63fa8c097fb0dd5e029d22dbfc4c8d15.jpg?resize=800x&vertical=center",
+    "cue": "Peach, orange and dark blue blend in broad, soft patches behind the headings. The color boundary curves as it travels down each screen.",
+    "kind": "concept",
+    "alt": "Three barber-app onboarding screens with warm-to-dark color fields, white headings and pill-shaped buttons."
+  },
+  {
+    "id": "material-three-expressive",
+    "title": "Material 3 Expressive",
+    "creator": "Google Design",
+    "work": "Expressive email app · Material 3 Expressive research",
+    "source": "https://design.google/library/expressive-material-design-google-research",
+    "image": "https://design.google/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fgd-prod%2Fimages%2Fd651bb02-a503-448d-b70e-968ecfaa266c.799a99c1196c2fd4.webp&w=828&q=75",
+    "cue": "The large pink Send control sits just above the keyboard. Its shape, size and color distinguish it from the smaller attachment controls.",
+    "kind": "concept",
+    "alt": "Google’s research mockup of a mobile email composer with a prominent pink Send button above the keyboard."
+  },
+  {
+    "id": "metro-modern-ui",
+    "title": "Metro / Modern UI",
+    "creator": "Microsoft",
+    "work": "Windows Phone 8 · Start screen and Live Tiles",
+    "source": "https://blogs.windows.com/windowsexperience/2012/11/02/the-story-behind-the-windows-phone-8-start-screen/",
+    "image": "https://upload.wikimedia.org/wikipedia/en/b/b4/Windows_Phone_8_StartScreen.png",
+    "cue": "Look at the narrow gutters between square and wide Live Tiles. Their icons, labels and updates sit directly on the coloured surface.",
+    "kind": "shipped",
+    "alt": "Windows Phone 8 Start screen with mixed-size Live Tiles."
+  }
+]

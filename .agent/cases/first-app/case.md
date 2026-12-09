@@ -73,3 +73,17 @@ The user confirmed that the backend is offline and that no additional owner reso
 **What this establishes.** Both apps support typed input from a scan-oriented interface. Photomath exposes the answer, then a sequence of operations, then detail for an individual operation. This gives the team three concrete things to look for when our solver returns. Launch conditions differed, so this run establishes the available routes and outcomes only. It does not rank onboarding speed or learning effectiveness. The matched task was typed without taking a photo. Photomath's camera recognition and edit-after-scan behavior remain documentation-only in this comparison. [Official calculator guide](https://support.google.com/photomath/answer/14335006?hl=en) · [Official scanning guide](https://support.google.com/photomath/answer/14333327?hl=en)
 
 **Live camera follow-up · 2026-11-27.** Tested the physical shutter, Retake, crop adjustment, and Use this with a blank frame. The app reached the same offline checking state as Gallery. Recognition of a photographed equation remains unverified. [Updated journey](learner-journey.md)
+
+**Phase 4 · 27 November 2026.** The [visual handoff](visual-handoff.md) records the crop-first worksheet review, light and dark roles, and tested correction and return behavior. [Open the specimen](visual-specimen.html) or [view the mobile render](visual-review.png). Native Android accessibility remains open.
+
+**Visual direction comparison.** The [matched screen renders](visual-directions.png) cover review and solution. Precision instrument aligns the two signs for the typeset fixture. The [decision and measurements](visual-handoff.md#workbook-and-precision-instrument-comparison) describe the real-photo retest.
+
+**Phase 3 and 4 redo.** Independent operators repeated the image-to-explanation and sign-review tasks using each revised skill in isolation. The direct entry saved one activation on the tested gallery path. The instrument direction aligned the displayed and editable expressions. See the [observations, alternative cue and limits](../../research/03-04-isolated-trials.md#rendered-math-solver-pilot). The same research record links cross-category desk and browser trials.
+
+**Phase 5 · 27 November 2026.** The [monetization decision](monetization.md) keeps the first explained solve uninterrupted in the prototype. It links the credit, offline, pricing and ad evidence and assigns the live checks needed to reconsider ads, packs or Pro.
+
+**Phase 6 · 27 November 2026.** The [engineering handoff](engineering-handoff.md) traces the typed path through the worked-example specimen, records four browser checks, defines the proposed solver boundary and keeps native persistence and live-service verification open.
+
+**Phase 7 · 27 November 2026.** The [QA and release record](qa-release.md) holds native release and records QA-01 on a simulated permission and gallery path, its control, and a separate corrected-specimen retest.
+
+**Phase 8 · 28 November 2026.** The [measurement decision](measurement-learning.md) compares complete cancellation tasks across two browser fixtures. An observed submit-time edit resolves an apparent worksheet discrepancy. The learner outcome and live baseline remain open.

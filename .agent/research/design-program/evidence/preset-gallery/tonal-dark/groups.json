@@ -1,0 +1,195 @@
+{
+  "preset": "tonal",
+  "brightness": "dark",
+  "materialWidgets": 131,
+  "groups": [
+    {
+      "name": "Buttons",
+      "image": "buttons.png",
+      "samples": [
+        "FilledButton",
+        "FilledButton.icon",
+        "FilledButton.tonal",
+        "FilledButton.tonalIcon",
+        "ElevatedButton",
+        "ElevatedButton.icon",
+        "OutlinedButton",
+        "OutlinedButton.icon",
+        "TextButton",
+        "TextButton.icon",
+        "IconButton",
+        "IconButton.filled",
+        "IconButton.filledTonal",
+        "IconButton.outlined",
+        "FloatingActionButton",
+        "FloatingActionButton.small",
+        "FloatingActionButton.large",
+        "FloatingActionButton.extended",
+        "MaterialButton",
+        "RawMaterialButton",
+        "ButtonBar"
+      ]
+    },
+    {
+      "name": "Selection",
+      "image": "selection.png",
+      "samples": [
+        "Checkbox",
+        "CheckboxListTile",
+        "Switch",
+        "SwitchListTile",
+        "Radio",
+        "RadioListTile",
+        "ToggleButtons",
+        "SegmentedButton",
+        "Chip typography",
+        "Chip",
+        "ActionChip",
+        "ActionChip.elevated",
+        "ChoiceChip",
+        "ChoiceChip.elevated",
+        "FilterChip",
+        "FilterChip.elevated",
+        "InputChip",
+        "RawChip"
+      ]
+    },
+    {
+      "name": "Inputs",
+      "image": "inputs.png",
+      "samples": [
+        "TextField",
+        "TextFormField",
+        "InputDecorator",
+        "Autocomplete",
+        "SearchBar",
+        "SearchAnchor",
+        "SearchAnchor.bar",
+        "Slider",
+        "RangeSlider",
+        "Stepper"
+      ]
+    },
+    {
+      "name": "Menus",
+      "image": "menus.png",
+      "samples": [
+        "DropdownButton · DropdownMenuItem",
+        "DropdownButtonFormField",
+        "DropdownMenu · DropdownMenuEntry",
+        "DropdownMenuFormField",
+        "PopupMenuButton · CheckedPopupMenuItem · PopupMenuDivider · PopupMenuItem",
+        "MenuBar",
+        "MenuAnchor",
+        "MenuItemButton",
+        "SubmenuButton",
+        "MenuAcceleratorLabel",
+        "CheckboxMenuButton",
+        "RadioMenuButton"
+      ]
+    },
+    {
+      "name": "Navigation",
+      "image": "navigation.png",
+      "samples": [
+        "TabBar · Tab · TabBarView · TabPageSelector · TabPageSelectorIndicator",
+        "TabBar.secondary",
+        "NavigationBar · NavigationDestination",
+        "NavigationDestinationLabelBehavior.alwaysShow",
+        "NavigationDestinationLabelBehavior.alwaysHide",
+        "NavigationDestinationLabelBehavior.onlyShowSelected",
+        "BottomNavigationBar · BottomNavigationBarItem",
+        "BottomNavigationBarType.fixed",
+        "BottomNavigationBarType.shifting",
+        "NavigationRail · NavigationRailDestination",
+        "NavigationRail extended",
+        "NavigationRailLabelType.none",
+        "NavigationRailLabelType.selected",
+        "NavigationRailLabelType.all",
+        "NavigationIndicator",
+        "AppBar · Scaffold · Drawer · DrawerHeader · DrawerButton · EndDrawerButton",
+        "NavigationDrawer · NavigationDrawerDestination · UserAccountsDrawerHeader",
+        "BottomAppBar · FloatingActionButton",
+        "SliverAppBar · FlexibleSpaceBar",
+        "SliverAppBar.medium",
+        "SliverAppBar.large",
+        "BackButtonIcon · CloseButtonIcon · DrawerButtonIcon · EndDrawerButtonIcon",
+        "BackButton · CloseButton",
+        "AnimatedIcon · ExpandIcon"
+      ]
+    },
+    {
+      "name": "Surfaces",
+      "image": "surfaces.png",
+      "samples": [
+        "Card",
+        "Card.filled",
+        "Card.outlined",
+        "ListTile",
+        "ExpansionTile",
+        "ExpansionPanelList · ExpansionPanel",
+        "ExpansionPanelList.radio · ExpansionPanelRadio",
+        "GridTile · GridTileBar",
+        "Divider",
+        "VerticalDivider",
+        "Scrollbar · RefreshIndicator",
+        "CarouselView",
+        "CarouselView.weighted",
+        "ReorderableListView",
+        "DataTable · DataColumn · DataRow · DataCell",
+        "PaginatedDataTable",
+        "Material · Ink · InkWell",
+        "InkResponse",
+        "TableRowInkWell",
+        "MergeableMaterial · MaterialSlice · MaterialGap"
+      ]
+    },
+    {
+      "name": "Feedback",
+      "image": "feedback.png",
+      "samples": [
+        "Badge",
+        "CircleAvatar",
+        "LinearProgressIndicator",
+        "CircularProgressIndicator",
+        "RefreshProgressIndicator",
+        "Tooltip",
+        "SnackBar · SnackBarAction",
+        "MaterialBanner",
+        "BottomSheet",
+        "Dialog",
+        "AlertDialog",
+        "SimpleDialog · SimpleDialogOption",
+        "AboutDialog",
+        "AboutListTile",
+        "LicensePage"
+      ]
+    },
+    {
+      "name": "Pickers",
+      "image": "pickers.png",
+      "samples": [
+        "DatePickerDialog",
+        "DateRangePickerDialog",
+        "TimePickerDialog",
+        "CalendarDatePicker",
+        "YearPicker",
+        "InputDatePickerFormField"
+      ]
+    },
+    {
+      "name": "Text editing",
+      "image": "text-editing.png",
+      "samples": [
+        "SelectableText",
+        "SelectionArea",
+        "AdaptiveTextSelectionToolbar",
+        "TextSelectionToolbar · TextSelectionToolbarTextButton",
+        "DesktopTextSelectionToolbar · DesktopTextSelectionToolbarButton",
+        "SpellCheckSuggestionsToolbar",
+        "Magnifier",
+        "TextMagnifier"
+      ]
+    }
+  ]
+}

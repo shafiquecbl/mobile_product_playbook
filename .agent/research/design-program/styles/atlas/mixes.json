@@ -1,0 +1,11 @@
+[
+  {
+    "id":"modern-bento", "title":"Modern Bento + filled cards", "creator":"Mobile Product Playbook", "work":"Home energy dashboard", "source":"../layouts/index.html", "image":"../layouts/bento-phone.png", "cue":"One tile spans two rows and columns. The surrounding smaller cards repeat its edge, type and inset. Open the live example and switch to Equal grid to see precisely what Bento contributes.", "kind":"Working study", "alt":"Energy dashboard using one large primary circuit tile and smaller supporting circuit tiles."
+  },
+  {
+    "id":"vpn-mix", "title":"Minimal + outline + one gradient", "creator":"Owner-supplied reference", "work":"White-and-teal VPN", "source":"../../craft/index.html", "image":"../../craft/private/selected-vpn.png", "cue":"The teal power control has depth; server rows have quiet outlines and aligned values. Follow the different roles of that accent from Home into the list.", "kind":"Private project reference", "alt":"Three white VPN screens with a teal power control, a timer and an outlined server list."
+  },
+  {
+    "id":"math-mix", "title":"Filled cards + bright accent + floating navigation", "creator":"Math Solver AI project", "work":"Approved Home variants", "source":"../../craft/approved-home.png", "image":"../../craft/approved-home.png", "cue":"The lime feature card leads. Pale shortcut surfaces repeat the same icon and label rhythm; the navigation floats below them. The three equal shortcuts alone do not establish a Bento grid.", "kind":"Approved concept", "alt":"Two Math Solver Home variants with a lime feature card, three study shortcuts and floating navigation."
+  }
+]

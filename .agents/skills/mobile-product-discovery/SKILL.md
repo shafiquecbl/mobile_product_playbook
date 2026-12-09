@@ -14,3 +14,7 @@ When discovery uncovers a proposed feature or a disputed explanation that would 
 In a case folder, write or update the English case record. In a discussion or read-only exercise, return the same closeout in the response. Give the next operator the task, evidence boundaries, working hook, credible alternative, and one decision they can make now. For an independent owner comparison, date the team's interpretation before incorporating the owner's rationale. Keep owner questions with the case.
 
 **Method anchors.** Use the GOV.UK manual to frame research questions and distinguish observed events from interpretations. The local checklist adapts those methods for independent walkthroughs. [Research planning](https://www.gov.uk/service-manual/user-research/plan-user-research-for-your-service) · [Research analysis](https://www.gov.uk/service-manual/user-research/analyse-a-research-session)
+
+## Find the reason for a return visit
+
+When a brief asks for engagement, identify the situation likely to recur, the smallest useful result, and the point where the person can leave satisfied. Walk the same situation with reminders disabled. Separate a hypothesis about return visits from evidence of task completion. When an idea came from a competitor review, reproduce the specific failure if possible and record the alternative explanation. For a remembered preference, try changing it, leaving and returning. Carry the first-visit and returning-user scenarios into scope.

@@ -1,0 +1,13 @@
+event_id,attempt,owner_alias,schema,event,occurred_utc,arrived_utc,traffic
+e1,A1,K1,1,retrieved,09:01,09:02,production
+e1,A1,K1,1,retrieved,09:01,09:03,production
+e2,A1,K1,1,retrieved,09:01,09:04,production
+e3,A2,K2,1,retrieved,09:03,12:10,production
+e4,A3,K3,1,retrieved,09:04,09:05,production
+e4,A3,K3,1,failed,09:04,09:06,production
+e5,A4,K4,1,failed,09:05,09:06,production
+e6,A5,K5,1,retrieved,09:06,09:07,production
+e7,A7,K7,2,preview,09:07,09:08,production
+e8,A8,K1,1,retrieved,09:08,09:09,production
+e9,A11,K11,1,retrieved,09:09,09:10,production
+et,Q0,QA,1,retrieved,09:00,09:01,synthetic

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wind at the pier · Ambient motion study</title>
+<link rel="stylesheet" href="wind.css">
+<script defer src="wind.js"></script>
+</head>
+<body>
+<main>
+  <article>
+    <header><small>COASTAL FIELD NOTES</small><button type="button" id="pause">Pause motion</button></header>
+    <h1>Wind at the pier</h1>
+    <p id="direction">Wind from the west</p>
+    <svg id="scene" viewBox="0 0 680 365" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="sky" x2="0" y2="1">
+          <stop stop-color="#e0ede5"/><stop offset="1" stop-color="#f6f2db"/>
+        </linearGradient>
+        <linearGradient id="sea" x2="0" y2="1">
+          <stop stop-color="#b2cbba"/><stop offset="1" stop-color="#dce6d5"/>
+        </linearGradient>
+        <linearGradient id="rust" x2=".22" y2="1">
+          <stop stop-color="#f08756"/><stop offset=".44" stop-color="#d96843"/><stop offset="1" stop-color="#a74730"/>
+        </linearGradient>
+        <linearGradient id="linen" x2=".22" y2="1">
+          <stop stop-color="#fff3cf"/><stop offset=".55" stop-color="#f6e6b9"/><stop offset="1" stop-color="#d1be97"/>
+        </linearGradient>
+      </defs>
+      <rect width="680" height="365" rx="10" fill="url(#sky)"/>
+      <circle cx="530" cy="70" r="31" fill="#f4edcf"/>
+      <path d="M0 236 Q62 220 119 230 T238 229 Q292 230 345 236 T455 235 Q522 221 583 232 T680 226 V255 H0Z" fill="#c1d1bd"/>
+      <path d="M0 247 Q86 238 157 246 T302 242 Q369 236 461 244 T605 242 Q646 240 680 242 V259 H0Z" fill="#a8beac"/>
+      <path d="M0 252 H680 V365 H0Z" fill="url(#sea)"/>
+      <g fill="none" stroke="#859f90" stroke-linecap="round" opacity=".62" stroke-width="1.5">
+        <path d="M0 267h104m18 0h28m151 4h67m140-6h104m20 0h48M42 289h125m236-2h97m48 8h105M0 324h119m32-14h63m196 14h130m8 16h132"/>
+      </g>
+      <g fill="#526b5c">
+        <path d="M280 321h114v7H280zm8 7h7v37h-7zm88 0h7v37h-7z"/>
+        <path d="m295 331 25 34h6l-28-34zm80 0-26 34h-6l27-34z" opacity=".64"/>
+      </g>
+      <g id="streaks" fill="none" stroke="#7e9e91" stroke-width="2.5" stroke-linecap="round" opacity=".72"></g>
+      <path d="M337 322V76q3-6 6 0v246z" fill="#52695d"/>
+      <path d="M339 318V79" stroke="#9aa997" stroke-width="1.4"/>
+      <path id="bridle" fill="none" stroke="#5e6959" stroke-width="2.8" stroke-linejoin="round"/>
+      <g id="cloth" stroke-width="1" stroke-linejoin="round"></g>
+      <path id="seam" fill="none" stroke="#fff4cc" stroke-width="1.4" opacity=".65"/>
+      <path id="rim" fill="none" stroke="#905035" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="340" cy="83" r="4.5" fill="#e1d4ac" stroke="#52695d" stroke-width="2"/>
+    </svg>
+    <footer><span id="speed">8 knots</span><span>Harbour entrance</span></footer>
+  </article>
+  <nav aria-label="Wind sample">
+    <button type="button" aria-pressed="true" data-sample="0">Westerly breeze<span>8 knots</span></button>
+    <button type="button" aria-pressed="false" data-sample="1">Easterly gust<span>18 knots</span></button>
+  </nav>
+  <p id="mode" role="status" aria-atomic="true">Showing 8 knots from the west.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Timed entry · Surface comparison</title>
+  <link rel="stylesheet" href="admission.css">
+  <script defer src="admission.js"></script>
+</head>
+<body>
+<main>
+  <header class="intro">
+    <h1>One visit, four finishes</h1>
+    <p>Compare the same booking from time selection to confirmation. Each preview simulates one interrupted reservation so you can try recovery.</p>
+  </header>
+  <fieldset class="settings">
+    <legend>Preview settings</legend>
+    <label><input type="checkbox" id="night"> Dark surfaces</label>
+    <label><input type="checkbox" id="opaque"> Opaque materials</label>
+    <label><input type="checkbox" id="large"> 200% text</label>
+  </fieldset>
+  <div class="board"></div>
+</main>
+<template id="specimen">
+  <section class="study">
+    <h2 class="finish-name"></h2>
+    <div class="phone">
+      <div class="brand"><i class="arch" aria-hidden="true"></i>River House</div>
+      <div class="poster">
+        <img src="../../directions/pavilion.jpg" alt="">
+        <span class="date">Saturday, 12 June</span>
+      </div>
+      <div class="details">
+        <p class="kind">Timed admission</p>
+        <h3>Pavilion visit</h3>
+        <p class="meta">1 adult <span>·</span> 60 minutes</p>
+        <fieldset class="slots">
+          <legend>Choose a time</legend>
+          <label class="slot"><input type="radio" value="10:30" checked><span>10:30</span><small>Morning</small></label>
+          <label class="slot"><input type="radio" value="14:00"><span>14:00</span><small>Afternoon</small></label>
+        </fieldset>
+        <button class="cta review">Review entry <span aria-hidden="true">↗</span></button>
+        <p class="result" role="status"></p>
+      </div>
+      <dialog>
+        <div class="sheet">
+          <h3 class="sheet-title">Review your visit</h3>
+          <p class="trip"></p>
+          <div class="ticket"><span>General admission</span><strong>1 adult</strong></div>
+          <p class="error" role="alert" hidden></p>
+          <button class="cta commit">Confirm time</button>
+          <button class="back">Back to times</button>
+        </div>
+      </dialog>
+    </div>
+  </section>
+</template>
+</body>
+</html>

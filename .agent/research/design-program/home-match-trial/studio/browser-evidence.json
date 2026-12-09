@@ -1,0 +1,88 @@
+{
+  "browser": "Chrome/158.0.8127.89",
+  "default": [
+    390,
+    844,
+    844,
+    true
+  ],
+  "review": "Life at home\nA quiet place for cooking and weekend rides.\nDaily routines\nWork from home, Dog walks, Cooking\nMax. budget\n$750,000\nSearch area\nBeaverton, OR\nCommute to work\nBy transit · 35 min max",
+  "result": "Meadow bungalow · $598,000 · 16 min by transit",
+  "returnFocus": "note",
+  "retained": {
+    "note": "A quiet place for cooking and weekend rides.",
+    "budget": "750000",
+    "area": "Beaverton, OR",
+    "routines": [
+      "Work from home",
+      "Dog walks",
+      "Cooking"
+    ],
+    "mode": "train",
+    "duration": "35"
+  },
+  "cancel": "Escape discarded uncommitted choice and returned focus",
+  "narrow": [
+    320,
+    320,
+    500,
+    "Review my brief",
+    482
+  ],
+  "enlarged": [
+    320,
+    320,
+    true
+  ],
+  "controls": [
+    {
+      "role": "textbox",
+      "name": "Life at home"
+    },
+    {
+      "role": "button",
+      "name": "Clear note"
+    },
+    {
+      "role": "button",
+      "name": "Commute to work By transit · 35 min max Change"
+    },
+    {
+      "role": "button",
+      "name": "Review my brief"
+    },
+    {
+      "role": "button",
+      "name": "Work from home",
+      "state": "true"
+    },
+    {
+      "role": "button",
+      "name": "Dog walks",
+      "state": "true"
+    },
+    {
+      "role": "button",
+      "name": "Coffee runs",
+      "state": "false"
+    },
+    {
+      "role": "button",
+      "name": "Cooking",
+      "state": "true"
+    },
+    {
+      "role": "button",
+      "name": "Weekend hikes",
+      "state": "false"
+    },
+    {
+      "role": "combobox",
+      "name": "Max. budget"
+    },
+    {
+      "role": "combobox",
+      "name": "Search area"
+    }
+  ]
+}

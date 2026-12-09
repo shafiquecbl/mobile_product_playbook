@@ -1,0 +1,101 @@
+[
+  {
+    "id": "minimalist",
+    "title": "Minimalist",
+    "creator": "Tanuj M. (tanujnotes)",
+    "work": "Olauncher for Android",
+    "source": "https://github.com/tanujnotes/Olauncher/blob/480d8973193f3e6d46144fcd57a809b69775aa83/fastlane/metadata/android/en-US/images/phoneScreenshots/05.jpg",
+    "image": "https://raw.githubusercontent.com/tanujnotes/Olauncher/480d8973193f3e6d46144fcd57a809b69775aa83/fastlane/metadata/android/en-US/images/phoneScreenshots/05.jpg",
+    "cue": "Six plain-text shortcuts share one right edge. The gap between the clock and the list gives both room to stand out.",
+    "kind": "Production",
+    "alt": "Android home screen with green leaves in one corner, a clock at upper right and six small, right-aligned app names on white."
+  },
+  {
+    "id": "flat",
+    "title": "Flat / Flat 2.0",
+    "creator": "Impending",
+    "work": "Clear: To Dos & Reminders",
+    "source": "https://apps.apple.com/us/app/clear-to-dos-reminders/id493136154",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/74/fb/5774fb9c-b031-6636-9d9b-7f88aeea19cc/4993f8ec-b64b-4097-957c-4caab6f40f1e_01.png/640x1386bb.webp",
+    "cue": "Clear uses adjacent bands of solid color to group and rank tasks. Each label sits directly on its row without a raised button.",
+    "kind": "Production",
+    "alt": "A phone on a wooden desk shows the Today list, with white task names on stacked red, orange and yellow bars."
+  },
+  {
+    "id": "swiss-typography",
+    "title": "Swiss typography",
+    "creator": "Josef Müller-Brockmann",
+    "work": "4. Junifestkonzert (1957), Museum für Gestaltung Zürich edition",
+    "source": "https://eshop.museum-gestaltung.ch/?id=9284&lang=en&op=product",
+    "image": "https://eshop.museum-gestaltung.ch/?op=pimage&id=f6255c50-fbdc-4469-ae24-44703f5b2cba&height=800",
+    "cue": "Small first names end at the same vertical line where larger surnames begin. The concert details below align to that line again.",
+    "kind": "Specimen",
+    "alt": "A concert poster with stepped orange and white rectangles, a column of composer and performer names, and small flush-aligned event details below.",
+    "companions": [
+      {
+        "work": "Talking About Swiss Style",
+        "creator": "Franta Toman",
+        "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808/14a94854442557.Y3JvcCwxMTc2LDkyMCwwLDA.png",
+        "source": "https://www.behance.net/gallery/54442557/Talking-About-Swiss-Style-App-Concept",
+        "alt": "Angled phone showing the Wim Crouwel interview. A chapter number sits at the upper left, a play control at center and the name in two lines at the lower left over a red-tinted portrait.",
+        "cue": "The chapter number and speaker name sit on the same left margin. White sans-serif type establishes a hierarchy against a single red portrait.",
+        "kind": "Design concept"
+      }
+    ]
+  },
+  {
+    "id": "editorial",
+    "title": "Editorial",
+    "creator": "The New Yorker / Condé Nast",
+    "work": "The New Yorker for iPhone",
+    "source": "https://apps.apple.com/us/app/the-new-yorker/id1081530898",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/26/a2/1c26a25f-b74e-590a-dfe9-549861f7fe9f/Screen_2.png/640x1386bb.webp",
+    "cue": "A masthead identifies the publication. A lead illustration, serif headline and short introduction give one story the emphasis of a magazine cover.",
+    "kind": "Production",
+    "alt": "The New Yorker masthead sits above a blue-toned illustration carrying a white headline about 3-D printing and the housing crisis."
+  },
+  {
+    "id": "neo-brutalism",
+    "title": "Neo-brutalism",
+    "creator": "Aleksey Kostiuk",
+    "work": "Neo brutalism mobile app concept",
+    "source": "https://dribbble.com/shots/25484234-Neo-brutalism-mobile-app-concept",
+    "image": "https://cdn.dribbble.com/userupload/18472285/file/original-abedd1cec45e58007c3eff6c20f9a94a.jpg?resize=800x0",
+    "cue": "Thick black outlines divide the menu and frame the order controls. Lime, orange and pink fills echo the oversized cartoon faces.",
+    "kind": "Design concept",
+    "alt": "Two illustrated café ordering screens on a lime background, with oversized cartoon faces, boxed menu rows and bright rectangular buttons."
+  },
+  {
+    "id": "illustrated-hand-drawn",
+    "title": "Illustrated / hand-drawn",
+    "creator": "Mountains / Annapurna Interactive",
+    "work": "Florence",
+    "source": "https://apps.apple.com/us/app/florence/id1297430468",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/87/fb/d4/87fbd4cf-6e8c-2ebc-fcce-f96567112306/mzl.wobnzyku.png/640x1386bb.webp",
+    "cue": "Ink-like contours and comic panels tell the story. The speech bubble continues into the puzzle area as pieces the player assembles.",
+    "kind": "Production",
+    "alt": "A man and woman sit across a table in an outlined comic panel. Below them, salmon-colored puzzle pieces fit the outline of a speech bubble."
+  },
+  {
+    "id": "retro-pixel-1-bit",
+    "title": "Retro pixel / 1-bit",
+    "creator": "Hydra Softworks",
+    "work": "Pocket Planner for Playdate",
+    "source": "https://play.date/games/pocket-planner/",
+    "image": "https://play.date/media/games/com.hydrasoftworks.pocketplanner/calendar1.png",
+    "cue": "Black and white pixels define the day labels, spiral binding and control icons. The selected date flips to white-on-black.",
+    "kind": "Production",
+    "alt": "Monochrome January 2024 calendar with a spiral notebook edge, a black highlight around day 22 and a small control legend in the lower right.",
+    "companions": [
+      {
+        "work": "Pixel Weather – Forecast for iPhone",
+        "creator": "Tao Wu (涛 吴)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/bd/fd/60/bdfd601a-83f3-7111-096b-8b0d6b65140c/pr_source.png/392x696bb.png",
+        "source": "https://apps.apple.com/us/app/pixel-weather-forecast/id1278650505",
+        "alt": "A large white 58 on blue shows the temperature. A purple strip holds a five-day forecast with pixelated yellow suns and white clouds.",
+        "cue": "Square-ended numerals and stepped cloud outlines carry the pixel treatment from the current temperature to the forecast. This version uses several colors.",
+        "kind": "Production"
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+attempt,owner_alias,eligible_at_utc,telemetry_permitted,validator
+A1,K1,09:00,yes,valid
+A2,K2,09:01,yes,valid
+A3,K3,09:02,yes,valid
+A4,K4,09:03,yes,valid
+A5,K5,09:04,yes,invalid
+A6,K6,09:05,yes,valid
+A7,K7,09:06,yes,valid
+A8,K8,09:07,yes,valid
+A9,K9,09:08,no,valid
+A10,K10,09:09,no,valid

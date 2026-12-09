@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Penalty reason</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4f3;color:#142b23;font:17px system-ui}main{max-width:390px;margin:auto;height:100dvh;padding:24px 20px;display:flex;flex-direction:column}h1{font-size:27px}small{color:#496353}.details{position:absolute;top:66dvh;width:min(calc(100% - 40px),350px);background:white;border-radius:14px;padding:16px;margin-bottom:40px}.row{display:flex;align-items:center;justify-content:space-between;gap:9px;border-bottom:1px solid #dde5df;padding:12px 0}.value{display:block;width:145px;text-align:left;line-height:1.4}button{font:inherit;color:inherit;cursor:pointer}#reason{width:100%;background:white;border:0;border-bottom:1px solid #dde5df;text-align:left}#reason:active,.option:active{background:#ceecdf}.stable .value{min-height:2.8em;display:flex;align-items:center}output{display:block;min-height:3em;font-size:15px;margin-top:12px;color:#315b47}dialog{position:fixed;inset:auto 0 0;margin:0 auto;border:0;width:min(100%,390px);max-width:none;padding:20px 20px 28px;border-radius:18px 18px 0 0;background:white;color:inherit}dialog::backdrop{background:#10291c55}.option,#cancel{display:block;width:100%;background:white;text-align:left;padding:14px;border:0;border-top:1px solid #dae1da}.option[aria-pressed=true]{font-weight:bold;color:#236143}h2{font-size:20px}
+</style>
+<main><small>Match 12 · Period 2</small><h1>Harbor vs Vale</h1><section class="details"><small>Penalty · 08:42 · Harbor #7</small><button class="row" id="reason" aria-haspopup="dialog"><span>Penalty reason</span><span class="value">Foul</span><span aria-hidden="true">⌄</span></button><div class="row" id="score"><span>Recorded score</span><strong>2 – 1</strong></div><output aria-live="polite"></output></section></main>
+<dialog aria-labelledby="title"><h2 id="title">Penalty reason</h2><button class="option">Foul</button><button class="option">Unsportsmanlike conduct</button><button id="cancel">Cancel</button></dialog>
+<script>
+const stable=new URLSearchParams(location.search).get('variant')!=='compact';
+document.body.classList.toggle('stable',stable);
+const reason=document.querySelector('#reason'),value=document.querySelector('.value'),sheet=document.querySelector('dialog'),statusLine=document.querySelector('output'),options=[...document.querySelectorAll('.option')];
+let dismiss=null,highlight=null;
+function closePicker(){
+  if(dismiss) return;
+  if(stable || matchMedia('(prefers-reduced-motion: reduce)').matches){sheet.close();reason.focus();return}
+  const anim=sheet.animate([{transform:'translateY(0)'},{transform:'translateY(100%)'}],{duration:180,easing:'ease-out'});
+  dismiss=anim;
+  anim.onfinish=()=>{if(dismiss!==anim)return;dismiss=null;sheet.close();reason.focus()};
+}
+function pick(option){
+  value.textContent=option.textContent;
+  statusLine.textContent=stable?'Reason updated. Score '+document.querySelector('#score strong').textContent+'.':'Reason updated.';
+  options.forEach(o=>o.setAttribute('aria-pressed',o===option));
+  closePicker();
+  if(stable && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    highlight?.cancel();
+    highlight=reason.animate([{backgroundColor:'#cbe9d9'},{backgroundColor:'white'}],{duration:220});
+  }
+}
+reason.onclick=()=>{highlight?.cancel();sheet.showModal();options.forEach(o=>o.setAttribute('aria-pressed',o.textContent===value.textContent));options.find(o=>o.textContent===value.textContent).focus()};
+options.forEach(o=>o.onclick=()=>pick(o));
+document.querySelector('#cancel').onclick=closePicker;
+sheet.oncancel=e=>{e.preventDefault();closePicker()};
+</script>

@@ -1,0 +1,18 @@
+{
+  "135": {
+    "summary": "The experiment revealed that tray A had the highest germination rate, with 12 seeds out of 12 (8/12 = 1/2) out of 12 seeds covered. The water amount was 20 mL, and the frequency of the water was 20 mL/12 seeds. The experiment did not measure the seed counts, which were 12 seeds out of 12 (8/12 = 1/2).",
+    "cards": "1. What was the total number of seeds in tray A?\n2. What was the total number of seeds in tray B?\n3. What was the total number of seeds in tray A and tray B?",
+    "cloze": "Both trays received 20 mL of water each morning.",
+    "missing": "To determine the percentage of seeds germinated, we need to calculate the number of seeds that germinated and divide it by the total number of seeds in both trays.\n\nThe number of seeds germinated is the number of seeds that were covered in tray A (8) divided by the total number of seeds in both trays (12).\n\nNumber of seeds germinated = 8 / 12 = 0.6\n\nSo, 60% of the seeds in tray A were germinated.\n\nTo confirm, we can plug this result back into the original question:\n\nPercentage of seeds germinated = 0.6 / 12 = 0.04\n\nThis means that 40% of the seeds in tray A"
+  },
+  "360": {
+    "summary": "In the class experiment, tray A held 12 seeds and tray B held 8 seeds. Both trays received 20 mL of water each morning. No germination rate was recorded.",
+    "cards": "1. What is the germination rate of tray A compared to tray B?\n2. How many seeds were in each tray?\n3. What was the watering routine for tray A?",
+    "cloze": "Both trays received 20 mL of water each morning.",
+    "missing": "The result was not measured."
+  },
+  "500": {
+    "summary": "Tray A held 12 seeds and tray B held 8 seeds. Both trays received 20 mL of water each morning. Tray A was covered, and no germination rate was recorded.",
+    "cards": "**Question 1:**\nWhat is the total number of seeds in both trays combined?\n\n**Answer 1:**\nThe total number of seeds in both trays combined is 20 mL x 2 trays = 40 mL.\n\n**Question 2:**\nWhat is the germination rate for tray A?\n\n**Answer 2:**\nThe germination rate for tray A is 12 seeds / 12 seeds = 100%.\n\n**Question 3:**\nWhat is the germination rate for tray B?\n\n**Answer 3:**\nThe germination rate for tray B is 8 seeds / 8 seeds = 100%.\n\n**Question 4:**\nIf the germination rate for tray A is 100%, what can be inferred"
+  }
+}

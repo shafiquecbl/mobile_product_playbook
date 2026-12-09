@@ -6,6 +6,10 @@ Copy this file into the case folder as case.md. Fill each section when its stage
 
 App and version · target user and situation · desired outcome · comparison apps · available inputs · unknowns · current scope.
 
+### Visual handoff
+
+When visual design begins, attach the selected reference and identify the specific screen/state and approval scope. Include the mobile design usage guide supplied with the Visual Design and Accessibility skill. Record the task, main action, applicable roles, critical alternate state and verification evidence in the handoff.
+
 ## Evidence
 
 | ID and date | Source type, version, and task | Observation or statement with evidence link | Interpretation and uncertainty | Next check |

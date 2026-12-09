@@ -1,0 +1,738 @@
+{
+  "language": [
+    {
+      "label": "1 / 5",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Choose your language",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "You can change it later in Settings",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "English\nEnglish",
+      "enabled": true,
+      "selected": true
+    },
+    {
+      "label": "العربية\nArabic",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Continue",
+      "enabled": true,
+      "selected": false
+    }
+  ],
+  "intro1": [
+    {
+      "label": "Scan\nSnap or type any problem\nMath, physics, chemistry, biology and more.\n2 / 5",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "2",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "x",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "+",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "7",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "=",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "3",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "x",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "−",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "5",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Next",
+      "enabled": true,
+      "selected": false
+    }
+  ],
+  "intro2": [
+    {
+      "label": "Subtract 2x from both sides\nAdd 5 to both sides\nSo x = 12\nEvery step explained\nAsk why, get a simpler version, check your answer.\n3 / 5",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "2",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "x",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "+",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "7",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "=",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "3",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "x",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "−",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "5",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "7",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "=",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "x",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "−",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "5",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "1",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "2",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "=",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "x",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "x",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "=",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "1",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "2",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Next",
+      "enabled": true,
+      "selected": false
+    }
+  ],
+  "intro3": [
+    {
+      "label": "Why do we subtract 2x?\nWe move 2x so every x sits on one side.\n8/10\nPractice quiz\nA tutor and study tools\nChat, quizzes, flashcards and mock tests.\n4 / 5",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Continue",
+      "enabled": true,
+      "selected": false
+    }
+  ],
+  "subjects": [
+    {
+      "label": "5 / 5",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "What do you need help with?",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "We'll set the app up for you.",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Math\nMath\nAlgebra, calculus, geometry",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Physics\nPhysics\nForces, energy, circuits",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Chemistry\nChemistry\nReactions, moles, balancing",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Biology\nBiology\nCells, genetics, ecosystems",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Writing\nWriting\nFix grammar, summarize, rewrite",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Exam practice\nExam practice\nQuizzes, flashcards, mock tests",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Continue",
+      "enabled": false,
+      "selected": false
+    }
+  ],
+  "one": [
+    {
+      "label": "5 / 5",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "What do you need help with?",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "We'll set the app up for you.",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Math\nMath\nAlgebra, calculus, geometry",
+      "enabled": true,
+      "selected": true
+    },
+    {
+      "label": "Physics\nPhysics\nForces, energy, circuits",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Chemistry\nChemistry\nReactions, moles, balancing",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Biology\nBiology\nCells, genetics, ecosystems",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Writing\nWriting\nFix grammar, summarize, rewrite",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Exam practice\nExam practice\nQuizzes, flashcards, mock tests",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Continue",
+      "enabled": true,
+      "selected": false
+    }
+  ],
+  "two": [
+    {
+      "label": "5 / 5",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "What do you need help with?",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "We'll set the app up for you.",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Math\nMath\nAlgebra, calculus, geometry",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Physics\nPhysics\nForces, energy, circuits",
+      "enabled": true,
+      "selected": true
+    },
+    {
+      "label": "Chemistry\nChemistry\nReactions, moles, balancing",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Biology\nBiology\nCells, genetics, ecosystems",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Writing\nWriting\nFix grammar, summarize, rewrite",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Exam practice\nExam practice\nQuizzes, flashcards, mock tests",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Continue",
+      "enabled": true,
+      "selected": false
+    }
+  ],
+  "profile": [
+    {
+      "label": "Profile\nYour plan, history and settings.",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Support",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "About",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Get Pro\nSolve without counting credits. Cancel any time.\nShare with friends\nHomework is easier together",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "See Pro plans",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "History",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Language\nEnglish",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Theme\nSystem",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Rate us",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Share",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Home\nTab 1 of 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Tutor\nTab 2 of 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Tools\nTab 3 of 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Profile\nTab 4 of 4",
+      "enabled": true,
+      "selected": true
+    }
+  ],
+  "theme": [
+    {
+      "label": "Theme",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "System",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Light",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Dark",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "Scrim",
+      "enabled": true,
+      "selected": false
+    }
+  ],
+  "ar-draft": [
+    {
+      "label": "رجوع",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "اللغة",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "English\nEnglish",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "العربية\nArabic",
+      "enabled": true,
+      "selected": true
+    },
+    {
+      "label": "تم",
+      "enabled": true,
+      "selected": false
+    }
+  ],
+  "arabic-profile": [
+    {
+      "label": "حسابي\nخطتك وسجلّك وإعداداتك.",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الدعم",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "حول التطبيق",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "احصل على Pro\nحلّ بلا عدّ للرصيد. يمكنك الإلغاء في أي وقت.\nشارك مع الأصدقاء\nالواجبات أسهل معاً",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "اعرض خطط Pro",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "السجل",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "اللغة\nالعربية",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "المظهر\nداكن",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "قيّمنا",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "مشاركة",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الرئيسية\nعلامة التبويب 1 من 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "المعلّم\nعلامة التبويب 2 من 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الأدوات\nعلامة التبويب 3 من 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "حسابي\nعلامة التبويب 4 من 4",
+      "enabled": true,
+      "selected": true
+    }
+  ],
+  "home-return": [
+    {
+      "label": "Math Solver AI\nعالق في مسألة؟\nصوّرها واحصل على كل الخطوات.\nامسح مسألة",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "اختر مادة",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الرياضيات",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الفيزياء",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الكيمياء",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الأحياء",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الإنجليزية",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "التاريخ",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "أدوات المذاكرة",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "عرض الكل",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "اختبرني\nأسئلة فورية",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "البطاقات التعليمية\nمراجعة سهلة",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "اسأل أي شيء",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الرئيسية\nعلامة التبويب 1 من 4",
+      "enabled": true,
+      "selected": true
+    },
+    {
+      "label": "المعلّم\nعلامة التبويب 2 من 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الأدوات\nعلامة التبويب 3 من 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "حسابي\nعلامة التبويب 4 من 4",
+      "enabled": true,
+      "selected": false
+    }
+  ],
+  "offline-profile": [
+    {
+      "label": "حسابي\nخطتك وسجلّك وإعداداتك.",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الدعم",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "حول التطبيق",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "احصل على Pro\nحلّ بلا عدّ للرصيد. يمكنك الإلغاء في أي وقت.\nشارك مع الأصدقاء\nالواجبات أسهل معاً",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "اعرض خطط Pro",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "السجل",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "اللغة\nالعربية",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "المظهر\nداكن",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "قيّمنا",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "مشاركة",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الرئيسية\nعلامة التبويب 1 من 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "المعلّم\nعلامة التبويب 2 من 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "الأدوات\nعلامة التبويب 3 من 4",
+      "enabled": true,
+      "selected": false
+    },
+    {
+      "label": "حسابي\nعلامة التبويب 4 من 4",
+      "enabled": true,
+      "selected": true
+    }
+  ]
+}

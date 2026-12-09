@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home Match · Phone-scale review</title>
+<style>
+*{box-sizing:border-box}html{color:#20231e;background:#f1f1ed;font:16px/1.45 system-ui,sans-serif}body{margin:0}
+main{margin:auto;max-width:900px;padding:28px 16px 44px}h1{font-size:clamp(22px,4vw,36px);font-weight:620;letter-spacing:-.045em;margin:0}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:14px 0 20px}select{font:inherit;background:white;border:1px solid #abb2a8;border-radius:8px;padding:8px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,390px));gap:16px;align-items:start}figure{margin:0}figcaption{margin-bottom:7px;font-weight:600}span,p{font-size:14px;color:#4b534b}p{margin:10px 0}a{color:#1d513c}
+.frame{position:relative;aspect-ratio:390/844;overflow:hidden;border-radius:12px;background:#e0e3dc;box-shadow:0 0 0 1px #182d211d}.frame img{display:block;width:100%;height:auto}
+.reference img{position:absolute;width:433.88%;max-width:none;left:-101.65%;top:-25.09%}
+.fallback{position:absolute;inset:14px;background:#f8f9f6;padding:12px}.fallback[hidden]{display:none}
+@media(max-width:590px){.grid{gap:9px}main{padding-inline:10px}figcaption{font-size:13px}.controls{gap:4px}select{font-size:14px}.fallback{inset:3px;padding:5px}}
+</style></head><body><main>
+<h1>Home Match at the same width</h1>
+<div class="controls"><label for="candidate">Compare with </label><select id="candidate"><option value="studio/phone.png">Current editable screen</option><option value="crafted-preview.png">Rejected saved summary</option></select></div>
+<div class="grid">
+<figure><figcaption>Selected reference</figcaption><div class="frame reference">
+<img id="published" src="https://cdn.dribbble.com/userupload/49797011/file/3abc377682d433f946b29bb18f6918d8.png?resize=1050x&amp;vertical=center" alt="Upright editor from Conceptzilla’s published Home Match study, enlarged to the same phone width">
+<p class="fallback" hidden>Preview unavailable. <a href="https://dribbble.com/shots/27937789-AI-Home-Match-Mobile-App-Design">View the original shot</a>.</p></div>
+<p><a href="https://dribbble.com/shots/27937789-AI-Home-Match-Mobile-App-Design">Conceptzilla on Dribbble</a>. Upright screen cropped from the published board.</p></figure>
+<figure><figcaption id="label">Current editable screen</figcaption><div class="frame"><img id="specimen" src="studio/phone.png" alt="Original Home Match specimen"></div>
+<p id="note">390 × 844 browser capture. <a href="studio/index.html">Open the working editor</a>.</p></figure></div>
+</main><script>
+const control=document.querySelector('#candidate'),picture=document.querySelector('#specimen'),label=document.querySelector('#label'),note=document.querySelector('#note');
+control.onchange=()=>{picture.src=control.value;label.textContent=control.selectedOptions[0].textContent;note.textContent='';
+ if(control.selectedIndex===0){const link=document.createElement('a');link.href='studio/index.html';link.textContent='Open the working editor';note.append('390 × 844 browser capture. ',link)}
+ else note.textContent='Shown at its original proportions. At 390 pixels wide the artwork ends after 643 pixels; the grey area shows the difference in frame height.';
+};const source=document.querySelector('#published');function showFallback(){source.hidden=true;document.querySelector('.fallback').hidden=false}source.addEventListener('error',showFallback);if(source.complete&&!source.naturalWidth)showFallback();
+</script></body></html>

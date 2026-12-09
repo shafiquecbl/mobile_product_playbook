@@ -1,0 +1,109 @@
+Capture	Visible body text (OCR)
+Soft Surface-light-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Soft Surface-light-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Soft Surface-light-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Soft Surface-light-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Soft Surface-light-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Soft Surface-light-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Soft Surface-light-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Soft Surface-light-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Soft Surface-light-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Soft Surface-dark-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Soft Surface-dark-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Soft Surface-dark-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Soft Surface-dark-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Soft Surface-dark-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Soft Surface-dark-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Soft Surface-dark-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Soft Surface-dark-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Soft Surface-dark-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Studio-light-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Studio-light-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Studio-light-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Studio-light-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Studio-light-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Studio-light-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Studio-light-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Studio-light-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Studio-light-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Studio-dark-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Studio-dark-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Studio-dark-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Studio-dark-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Studio-dark-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Studio-dark-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Studio-dark-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Studio-dark-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Studio-dark-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Outlined-light-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Outlined-light-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Outlined-light-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Outlined-light-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Outlined-light-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Outlined-light-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Outlined-light-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Outlined-light-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Outlined-light-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Outlined-dark-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Outlined-dark-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Outlined-dark-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Outlined-dark-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Outlined-dark-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Outlined-dark-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Outlined-dark-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Outlined-dark-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Outlined-dark-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Tonal-light-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Tonal-light-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Tonal-light-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Tonal-light-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Tonal-light-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Tonal-light-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Tonal-light-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Tonal-light-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Tonal-light-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Tonal-dark-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Tonal-dark-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Tonal-dark-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Tonal-dark-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Tonal-dark-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Tonal-dark-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Tonal-dark-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Tonal-dark-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Tonal-dark-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Flat-light-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Flat-light-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Flat-light-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Flat-light-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Flat-light-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Flat-light-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Flat-light-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Flat-light-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Flat-light-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Flat-dark-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Flat-dark-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Flat-dark-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Flat-dark-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Flat-dark-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Flat-dark-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Flat-dark-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Flat-dark-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Flat-dark-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Layered outline-light-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Layered outline-light-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Layered outline-light-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Layered outline-light-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Layered outline-light-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Layered outline-light-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Layered outline-light-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Layered outline-light-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Layered outline-light-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes
+Layered outline-dark-1.png	FilledButton | Save | FilledButton.icon | FilledButton.tonal | Save | FilledButton.tonallcon | ElevatedButton
+Layered outline-dark-2.png	Checkbox | CheckboxListTile | Include archived | Switch | SwitchListTile | Send reminders | Radio
+Layered outline-dark-3.png	TextField | Note title | TextFormField | Notebook name | InputDecorator | Current notebook | Personal | Autocomplete | Find a notebook | SearchBar
+Layered outline-dark-4.png	DropdownButton . DropdownMenultem | Name | DropdownButtonFormField | Sort by | Name | DropdownMenu . DropdownMenuEntry | Sort by | Name | DropdownMenuFormField | Sort by | Name | PopupMenuButton . CheckedPopupMenultem .
+Layered outline-dark-5.png	TabBar. Tab . TabBarView. TabPageSelector. | TabPageSelectorlndicator | Library | Saved | Library notes | TabBar.secondary | Library | Saved | Library notes
+Layered outline-dark-6.png	Card | Field notes | Card.f illed | Field notes | Card.outlined | Field notes | ListTile | Field notes | Save to library
+Layered outline-dark-7.png	Badge | CircleAvatar | AB | LinearProgresslndicator | CircularProgresslndicator | RefreshProgresslndicator | Tooltip
+Layered outline-dark-8.png	DatePickerDialog | Mon, Dec 7 | DateRangePickerDialog | Dec 7, 2026 - Dec 9, 2026 | TimePickerDialog | 10:30 AM | CalendarDatePicker | December 2026
+Layered outline-dark-9.png	SelectableText | Select a word in this sentence. | SelectionArea | Select across both lines. | The selection can include this line. | AdaptiveTextSelectionToolbar | Field notes | Uppercase | Lowercase | TextSelectionToolbar . | TextSelectionToolbarTextButton | Field notes

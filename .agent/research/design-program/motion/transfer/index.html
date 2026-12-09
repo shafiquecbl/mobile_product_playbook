@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fieldcopy · Transfer motion study</title>
+<link rel="stylesheet" href="transfer.css"><script defer src="transfer.js"></script></head>
+<body><main>
+<header class="study"><div class="study-name">Transfer motion study</div><div class="switch" role="group" aria-label="Motion comparison"><button id="baseline" aria-pressed="false">Baseline</button><button id="refined" aria-pressed="true">Refined</button></div></header>
+<article class="phone" aria-labelledby="title">
+<div class="mast"><span class="wordmark"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Fieldcopy</span><span class="device"><span></span>Local session</span></div>
+<h1 id="title">Transfer</h1>
+<section class="record" aria-label="Selected recording"><div class="record-top"><span>Field recording</span><span>WAV</span></div><h2>Dawn signal</h2><p>00:08 <span>·</span> Mono <span>·</span> 24 kHz</p><canvas id="wave" aria-label="Waveform of the sample audio"></canvas><div class="wave-ends"><span>0:00</span><span>0:08</span></div></section>
+<div class="route"><span class="drive" aria-hidden="true"><i></i></span><div><span class="minor">Destination</span><strong>Listening room</strong></div><span class="route-end">Local copy</span></div>
+<section class="transfer" aria-label="Copy status"><div class="status-row"><span class="dot"></span><strong id="status">Ready to copy</strong><span id="percent">0%</span></div><div id="meter" role="progressbar" aria-label="Bytes copied" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div></div></div><p id="detail">0 of 384 KB copied</p></section>
+<button id="action" class="primary">Copy recording <span aria-hidden="true">↑</span></button>
+</article>
+<div class="controls"><label><input type="checkbox" id="reduced">Reduce motion</label><button type="button" id="interrupt" disabled>Simulate interruption</button></div>
+<p class="explain">Copies a generated audio sample between local memory buffers. No device connection is required.</p>
+<p id="announce" class="sr" role="status" aria-live="polite"></p>
+</main></body></html>

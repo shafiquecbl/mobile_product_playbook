@@ -1,0 +1,99 @@
+{
+  "before": [
+    [
+      22,
+      240,
+      316,
+      52
+    ],
+    [
+      22,
+      292,
+      316,
+      52
+    ],
+    [
+      22,
+      344,
+      316,
+      52
+    ]
+  ],
+  "after": [
+    [
+      22,
+      240,
+      316,
+      52
+    ],
+    [
+      22,
+      292,
+      316,
+      52
+    ],
+    [
+      22,
+      344,
+      316,
+      52
+    ]
+  ],
+  "ax": [
+    [
+      "group",
+      "Seat zone",
+      null
+    ],
+    [
+      "button",
+      "Review booking",
+      null
+    ],
+    [
+      "radio",
+      "Stalls",
+      "false"
+    ],
+    [
+      "radio",
+      "Circle",
+      "true"
+    ],
+    [
+      "radio",
+      "Wheelchair + companion",
+      "false"
+    ]
+  ],
+  "tab": "Circle",
+  "changed": "Wheelchair + companion",
+  "submitted": [
+    "Wheelchair + companion",
+    "Booking overview"
+  ],
+  "returned": "Wheelchair + companion",
+  "restored": "Circle",
+  "enlarged": [
+    320,
+    320,
+    [
+      "Stalls",
+      234,
+      46,
+      "46.4px"
+    ],
+    [
+      "Circle",
+      234,
+      46,
+      "46.4px"
+    ],
+    [
+      "Wheelchair + companion",
+      234,
+      93,
+      "46.4px"
+    ]
+  ]
+}

@@ -1,0 +1,175 @@
+Group,Widget or state,light cards | differing pixels,light controls | differing pixels,light fields | differing pixels,light tabs | differing pixels,light menus | differing pixels,dark cards | differing pixels,dark controls | differing pixels,dark fields | differing pixels,dark tabs | differing pixels,dark menus | differing pixels
+Buttons,FilledButton,0,0,0,0,0,0,0,0,0,0
+Buttons,FilledButton.icon,0,0,0,0,0,0,0,0,0,0
+Buttons,FilledButton.tonal,0,0,0,0,0,0,0,0,0,0
+Buttons,FilledButton.tonalIcon,0,0,0,0,0,0,0,0,0,0
+Buttons,ElevatedButton,0,0,0,0,0,0,0,0,0,0
+Buttons,ElevatedButton.icon,0,0,0,0,0,0,0,0,0,0
+Buttons,OutlinedButton,0,0,0,0,0,0,0,0,0,0
+Buttons,OutlinedButton.icon,0,0,0,0,0,0,0,0,0,0
+Buttons,TextButton,0,0,0,0,0,0,0,0,0,0
+Buttons,TextButton.icon,0,0,0,0,0,0,0,0,0,0
+Buttons,IconButton,0,0,0,0,0,0,0,0,0,0
+Buttons,IconButton.filled,0,3911,0,0,0,0,3870,0,0,0
+Buttons,IconButton.filledTonal,0,0,0,0,0,0,0,0,0,0
+Buttons,IconButton.outlined,0,3495,0,0,0,0,3538,0,0,0
+Buttons,FloatingActionButton,0,0,0,0,0,0,0,0,0,0
+Buttons,FloatingActionButton.small,0,0,0,0,0,0,0,0,0,0
+Buttons,FloatingActionButton.large,0,0,0,0,0,0,0,0,0,0
+Buttons,FloatingActionButton.extended,0,0,0,0,0,0,0,0,0,0
+Buttons,MaterialButton,0,0,0,0,0,0,0,0,0,0
+Buttons,RawMaterialButton,0,0,0,0,0,0,0,0,0,0
+Buttons,ButtonBar,0,0,0,0,0,0,0,0,0,0
+Selection,Checkbox,0,0,0,0,0,0,0,0,0,0
+Selection,CheckboxListTile,46374,0,0,0,0,46769,0,0,0,0
+Selection,Switch,0,0,0,0,0,0,0,0,0,0
+Selection,SwitchListTile,44636,0,0,0,0,45135,0,0,0,0
+Selection,Radio,0,0,0,0,0,0,0,0,0,0
+Selection,RadioListTile,92343,0,0,0,0,93811,0,0,0,0
+Selection,ToggleButtons,0,0,0,0,0,0,0,0,0,0
+Selection,SegmentedButton,0,0,0,0,0,0,0,0,0,0
+Selection,Chip typography,0,0,0,0,0,0,0,0,0,0
+Selection,Chip,0,8885,0,0,0,0,8880,0,0,0
+Selection,ActionChip,0,11117,0,0,0,0,11100,0,0,0
+Selection,ActionChip.elevated,0,11739,0,0,0,0,11587,0,0,0
+Selection,ChoiceChip,0,14210,0,0,0,0,8084,0,0,0
+Selection,ChoiceChip.elevated,0,15312,0,0,0,0,8907,0,0,0
+Selection,FilterChip,0,9192,0,0,0,0,9188,0,0,0
+Selection,FilterChip.elevated,0,9772,0,0,0,0,9607,0,0,0
+Selection,InputChip,0,7572,0,0,0,0,7556,0,0,0
+Selection,RawChip,0,7591,0,0,0,0,7586,0,0,0
+Inputs,TextField,0,0,42499,0,0,0,0,42493,0,0
+Inputs,TextFormField,0,0,42112,0,0,0,0,42151,0,0
+Inputs,InputDecorator,0,0,40538,0,0,0,0,40544,0,0
+Inputs,Autocomplete,0,0,42118,0,0,0,0,42165,0,0
+Inputs,SearchBar,0,0,37487,0,0,0,0,37554,0,0
+Inputs,SearchAnchor,0,0,37303,0,0,0,0,37358,0,0
+Inputs,SearchAnchor.bar,0,0,37303,0,0,0,0,37358,0,0
+Inputs,Slider,0,0,0,0,0,0,0,0,0,0
+Inputs,RangeSlider,0,0,0,0,0,0,0,0,0,0
+Inputs,Stepper,0,0,0,0,0,0,0,0,0,0
+Menus,DropdownButton · DropdownMenuItem,0,0,21037,0,0,0,0,20992,0,0
+Menus,DropdownButtonFormField,0,0,43517,0,0,0,0,43481,0,0
+Menus,DropdownMenu · DropdownMenuEntry,0,0,19979,0,0,0,0,19962,0,0
+Menus,DropdownMenuFormField,0,0,19979,0,0,0,0,19962,0,0
+Menus,PopupMenuButton · CheckedPopupMenuItem · PopupMenuDivider · PopupMenuItem,0,0,0,0,0,0,0,0,0,0
+Menus,MenuBar,0,0,0,0,0,0,0,0,0,0
+Menus,MenuAnchor,0,0,0,0,0,0,0,0,0,0
+Menus,MenuItemButton,0,0,0,0,0,0,0,0,0,0
+Menus,SubmenuButton,0,0,0,0,0,0,0,0,0,0
+Menus,MenuAcceleratorLabel,0,0,0,0,0,0,0,0,0,0
+Menus,CheckboxMenuButton,0,0,0,0,0,0,0,0,0,0
+Menus,RadioMenuButton,0,0,0,0,0,0,0,0,0,0
+Navigation,TabBar · Tab · TabBarView · TabPageSelector · TabPageSelectorIndicator,0,0,0,15112,0,0,0,0,15441,0
+Navigation,TabBar.secondary,0,0,0,15395,0,0,0,0,15357,0
+Navigation,NavigationBar · NavigationDestination,0,0,0,0,0,0,0,0,0,0
+Navigation,NavigationDestinationLabelBehavior.alwaysShow,0,0,0,0,0,0,0,0,0,0
+Navigation,NavigationDestinationLabelBehavior.alwaysHide,0,0,0,0,0,0,0,0,0,0
+Navigation,NavigationDestinationLabelBehavior.onlyShowSelected,0,0,0,0,0,0,0,0,0,0
+Navigation,BottomNavigationBar · BottomNavigationBarItem,0,0,0,0,0,0,0,0,0,0
+Navigation,BottomNavigationBarType.fixed,0,0,0,0,0,0,0,0,0,0
+Navigation,BottomNavigationBarType.shifting,0,0,0,0,0,0,0,0,0,0
+Navigation,NavigationRail · NavigationRailDestination,0,0,0,0,0,0,0,0,0,0
+Navigation,NavigationRail extended,0,0,0,0,0,0,0,0,0,0
+Navigation,NavigationRailLabelType.none,0,0,0,0,0,0,0,0,0,0
+Navigation,NavigationRailLabelType.selected,0,0,0,0,0,0,0,0,0,0
+Navigation,NavigationRailLabelType.all,0,0,0,0,0,0,0,0,0,0
+Navigation,NavigationIndicator,0,0,0,0,0,0,0,0,0,0
+Navigation,AppBar · Scaffold · Drawer · DrawerHeader · DrawerButton · EndDrawerButton,0,0,0,0,0,0,0,0,0,0
+Navigation,NavigationDrawer · NavigationDrawerDestination · UserAccountsDrawerHeader,0,0,0,0,0,0,0,0,0,0
+Navigation,BottomAppBar · FloatingActionButton,0,0,0,0,0,0,0,0,0,0
+Navigation,SliverAppBar · FlexibleSpaceBar,101853,0,0,0,0,102290,0,0,0,0
+Navigation,SliverAppBar.medium,115195,0,0,0,0,115589,0,0,0,0
+Navigation,SliverAppBar.large,82276,0,0,0,0,82743,0,0,0,0
+Navigation,BackButtonIcon · CloseButtonIcon · DrawerButtonIcon · EndDrawerButtonIcon,0,0,0,0,0,0,0,0,0,0
+Navigation,BackButton · CloseButton,0,0,0,0,0,0,0,0,0,0
+Navigation,AnimatedIcon · ExpandIcon,0,0,0,0,0,0,0,0,0,0
+Surfaces,Card,45787,0,0,0,0,44692,0,0,0,0
+Surfaces,Card.filled,0,0,0,0,0,0,0,0,0,0
+Surfaces,Card.outlined,0,0,0,0,0,0,0,0,0,0
+Surfaces,ListTile,59893,0,0,0,0,60426,0,0,0,0
+Surfaces,ExpansionTile,47521,0,0,0,0,46974,0,0,0,0
+Surfaces,ExpansionPanelList · ExpansionPanel,45760,0,0,0,0,44723,0,0,0,0
+Surfaces,ExpansionPanelList.radio · ExpansionPanelRadio,91047,0,0,0,0,91110,0,0,0,0
+Surfaces,GridTile · GridTileBar,2991,0,0,0,0,2708,0,0,0,0
+Surfaces,Divider,0,0,0,0,0,0,0,0,0,0
+Surfaces,VerticalDivider,0,0,0,0,0,0,0,0,0,0
+Surfaces,Scrollbar · RefreshIndicator,171467,0,0,0,0,172184,0,0,0,0
+Surfaces,CarouselView,77562,0,0,0,0,77362,0,0,0,0
+Surfaces,CarouselView.weighted,77806,0,0,0,0,77218,0,0,0,0
+Surfaces,ReorderableListView,139332,0,0,0,0,139317,0,0,0,0
+Surfaces,DataTable · DataColumn · DataRow · DataCell,114900,0,0,0,0,113618,0,0,0,0
+Surfaces,PaginatedDataTable,207043,0,0,0,0,207084,0,0,0,0
+Surfaces,Material · Ink · InkWell,0,0,0,0,0,0,0,0,0,0
+Surfaces,InkResponse,0,0,0,0,0,0,0,0,0,0
+Surfaces,TableRowInkWell,0,0,0,0,0,0,0,0,0,0
+Surfaces,MergeableMaterial · MaterialSlice · MaterialGap,90564,0,0,0,0,90467,0,0,0,0
+Feedback,Badge,0,0,0,0,0,0,0,0,0,0
+Feedback,CircleAvatar,0,0,0,0,0,0,0,0,0,0
+Feedback,LinearProgressIndicator,0,0,0,0,0,0,0,0,0,0
+Feedback,CircularProgressIndicator,0,0,0,0,0,0,0,0,0,0
+Feedback,RefreshProgressIndicator,0,0,0,0,0,0,0,0,0,0
+Feedback,Tooltip,0,0,0,0,0,0,0,0,0,0
+Feedback,SnackBar · SnackBarAction,0,0,0,0,0,0,0,0,0,0
+Feedback,MaterialBanner,0,0,0,0,0,0,0,0,0,0
+Feedback,BottomSheet,0,0,0,0,0,0,0,0,0,0
+Feedback,Dialog,0,0,0,0,0,0,0,0,0,0
+Feedback,AlertDialog,0,0,0,0,0,0,0,0,0,0
+Feedback,SimpleDialog · SimpleDialogOption,0,0,0,0,0,0,0,0,0,0
+Feedback,AboutDialog,0,0,0,0,0,0,0,0,0,0
+Feedback,AboutListTile,44662,0,0,0,0,44598,0,0,0,0
+Feedback,LicensePage,0,0,0,0,0,0,0,0,0,0
+Pickers,DatePickerDialog,0,0,0,0,0,0,0,0,0,0
+Pickers,DateRangePickerDialog,0,0,0,0,0,0,0,0,0,0
+Pickers,TimePickerDialog,0,0,0,0,0,0,0,0,0,0
+Pickers,CalendarDatePicker,0,0,0,0,0,0,0,0,0,0
+Pickers,YearPicker,0,0,0,0,0,0,0,0,0,0
+Pickers,InputDatePickerFormField,0,0,42231,0,0,0,0,42233,0,0
+Text editing,SelectableText,0,0,0,0,0,0,0,0,0,0
+Text editing,SelectionArea,0,0,0,0,0,0,0,0,0,0
+Text editing,AdaptiveTextSelectionToolbar,0,0,0,0,17604,0,0,0,0,17519
+Text editing,TextSelectionToolbar · TextSelectionToolbarTextButton,0,0,0,0,17604,0,0,0,0,17519
+Text editing,DesktopTextSelectionToolbar · DesktopTextSelectionToolbarButton,0,0,0,0,52241,0,0,0,0,52142
+Text editing,SpellCheckSuggestionsToolbar,0,0,0,0,34554,0,0,0,0,34369
+Text editing,Magnifier,0,0,0,0,0,0,0,0,0,0
+Text editing,TextMagnifier,0,0,40441,0,0,0,0,40343,0,0
+Open / active,search-suggestions,182804,4021,29097,0,0,184428,3987,29223,0,0
+Open / active,DatePickerDialog,0,0,0,0,0,0,0,0,0,0
+Open / active,DropdownButtonFormField,0,0,0,0,0,0,0,0,0,0
+Open / active,focused-error,0,0,39823,0,0,0,0,39921,0,0
+Open / active,BottomSheet,52935,0,0,0,0,52740,0,0,0,0
+Open / active,DateRangePickerDialog,0,0,0,0,0,0,0,0,0,0
+Open / active,anchored-menu,0,0,0,0,9356,0,0,0,0,9343
+Open / active,refreshing,168476,0,0,0,0,169347,0,0,0,0
+Open / active,AlertDialog,0,0,0,0,0,0,0,0,0,0
+Open / active,drawer,0,0,0,0,0,0,0,0,0,0
+Open / active,expanded-tile,140012,0,0,0,0,139946,0,0,0,0
+Open / active,selected-list-row,5462,0,0,0,0,5382,0,0,0,0
+Open / active,nested-submenu,0,0,0,0,54009,0,0,0,0,53630
+Open / active,autocomplete-options,0,0,39626,0,11623,0,0,39769,0,12527
+Open / active,secondary-tab,0,0,0,15195,0,0,0,0,15152,0
+Open / active,popup-menu,0,0,0,0,49921,0,0,0,0,50452
+Open / active,MaterialBanner,0,0,0,0,0,0,0,0,0,0
+Open / active,selected-filter,0,11275,0,0,0,0,2148,0,0,0
+Open / active,Dialog,0,0,0,0,0,0,0,0,0,0
+Open / active,separated-sections,90234,0,0,0,0,90113,0,0,0,0
+Open / active,bookmarked-icon,0,3356,0,0,0,0,3341,0,0,0
+Open / active,DropdownMenuFormField,0,0,19614,0,26092,0,0,19609,0,26069
+Open / active,AboutDialog,0,0,0,0,0,0,0,0,0,0
+Open / active,editing-toolbar,0,0,0,0,51979,0,0,0,0,51906
+Open / active,radio-row-on,92921,0,0,0,0,92937,0,0,0,0
+Open / active,table-next-page,207717,0,0,0,0,207757,0,0,0,0
+Open / active,search-empty,0,4021,28965,0,0,0,3987,29049,0,0
+Open / active,checkbox-row-off,46284,0,0,0,0,46271,0,0,0,0
+Open / active,switch-row-on,44316,0,0,0,0,44316,0,0,0,0
+Open / active,stepper-next,0,0,0,0,0,0,0,0,0,0
+Open / active,SimpleDialog,0,0,0,0,0,0,0,0,0,0
+Open / active,tooltip-open,0,0,0,0,0,0,0,0,0,0
+Open / active,segmented-selection,0,0,0,0,0,0,0,0,0,0
+Open / active,SnackBar,0,0,0,0,0,0,0,0,0,0
+Open / active,DropdownButton,0,0,0,0,0,0,0,0,0,0
+Open / active,DropdownMenu,0,0,19614,0,26092,0,0,19609,0,26069
+Open / active,sorted-table,114898,0,0,0,0,113612,0,0,0,0
+Open / active,range-drag,0,0,0,0,0,0,0,0,0,0
+Open / active,TimePickerDialog,0,0,0,0,0,0,0,0,0,0
+Open / active,search-results,45227,4021,30068,0,0,45203,3987,30169,0,0

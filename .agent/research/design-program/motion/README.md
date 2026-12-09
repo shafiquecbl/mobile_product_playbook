@@ -1,0 +1,58 @@
+# Motion and interaction on mobile
+
+Research and browser examples · 3 December 2026. Open the [Reading room motion lab](index.html) locally in a browser. It contains four interactive examples with touch and keyboard controls and a reduced-motion setting. The network replies and book excerpts are simulated.
+
+## Live galleries for the first owner review
+
+5 December 2026. Browse the [12 mobile interaction groups and direct demos](mobile-motion-gallery.md) before choosing a Flutter trial. The first three references are browser interactions. The fourth runs Flutter on the web.
+
+| Open | Try | What to compare |
+|---|---|---|
+| [Motion examples](https://motion.dev/examples) | Browse press, shared layout, reorder, scroll, text reveal and loading examples. Some examples are marked Motion+. | Which changes give immediate feedback and which preserve continuity between two views? |
+| [Vaul drawer snap points](https://docs.vaul.emilkowal.ski/snap-points) | Slowly drag and release, then flick. Compare the default with sequential snap points. | The same gesture can have different destinations depending on release speed and permitted stops. |
+| [Sonner](https://sonner.emilkowal.ski/) | Trigger several toasts, dismiss one, then try Promise. | Compare insertion, dismissal and a pending operation resolving in place. |
+| [Flutter Animations Gallery](https://flutter-animations-gallery.web.app/) | Select a staggered animation and vary its curve and duration. | Keep the widget fixed and compare how the timing feels. [Author’s example list](https://github.com/bizz84/flutter_animations_gallery) |
+
+For each later trial, identify the gesture or state that starts it, what happens if it reverses and what reduced motion preserves. Try it in two contexts before proposing a reusable API. The consuming screen supplies its widget, state or action. The reusable behavior can own timing and interruption where appropriate.
+
+## Combined interaction replay
+
+The [Soundings harbor log](advanced/index.html) combines a retargetable chart, asynchronous reports, a focused editor and an anchored reading list. The [fifteen-topic audit](motion-repertoire.md#fifteen-topic-evidence-audit) distinguishes the browser results from each remaining native check. [Phone capture](advanced/phone.png) · [Camera reversal clip](advanced/camera.gif) · [Repeatable checks](advanced/README.md)
+
+Reading notes also has a middle Summary stop and an independently scrollable passage. Open it, scroll the passage by touch, then reverse the handle while it settles between Open and Summary. Fieldcopy now interrupts a live copy on page departure and resumes retained bytes after browser history restoration. [Sheet evidence](advanced/README.md#reading-notes-and-fieldcopy) · [Transfer evidence](transfer/README.md#leaving-and-returning-during-copy)
+
+## Decisions to make in design review
+
+| Situation | Decision and failure to look for | Flutter or platform evidence |
+| --- | --- | --- |
+| A user grabs a moving control | Start a new drag at the current displayed position. On release, settle with position and recent velocity. A short flick can reach a different destination than the same distance held still. A canceled gesture returns to its prior settled destination. Check reversals while the spring is still moving. | [Apple’s demonstrations of responsive, redirectable gestures](https://developer.apple.com/videos/play/wwdc2018/803/) · [SpringSimulation with initial velocity and tolerances](https://api.flutter.dev/flutter/physics/SpringSimulation-class.html) |
+| A back gesture begins | Design how the previous destination becomes visible and how cancellation restores the current destination, its selection and scroll. Android needs the route’s eligibility before the gesture starts. Where a draft needs protection, define the blocked-state action separately. Test an actual edge swipe in each direction on the target OS. | [Flutter predictive-back migration and PopScope](https://docs.flutter.dev/release/breaking-changes/android-predictive-back) · [Android predictive back patterns](https://developer.android.com/design/ui/mobile/guides/patterns/predictive-back) |
+| An action can take time or fail | For a reversible save, show the intended state immediately. Show a pending cue if settling matters, reconcile the reply to the revision that produced it, and restore the last confirmed state on failure. Test retry and undo while the old reply is on its way. For an irreversible operation, design distinct pending and confirmed outcomes. | [Flutter optimistic state and rollback](https://docs.flutter.dev/app-architecture/design-patterns/optimistic-state) |
+| New data inserts, reorders or reflows content | Give records stable identity. Preserve the visible reference item and its offset when new content lands above the reader. Follow new messages only while a person is already following the end of the list. For text scaling or a disappearing anchor, choose the next meaningful visible item and keep a reachable route back. | [Flutter CustomScrollView upward growth, position and accessibility](https://api.flutter.dev/flutter/widgets/CustomScrollView-class.html) |
+| Text arrives in pieces | Render meaningful chunks at arrival, allow the reader to stop, and keep completed text available. A separate status region can announce completion once. Try reading an earlier passage while the next one arrives. Check focus and announcements with TalkBack and VoiceOver. | [W3C on status messages and uninterrupted focus](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) · [Flutter live region semantics](https://api.flutter.dev/flutter/semantics/SemanticsProperties/liveRegion.html) |
+| A screen is loading | Keep usable content visible through a refresh. Show determinate progress when work can be measured. Otherwise name the operation, expose cancellation or recovery when useful, and keep the result stable. Test immediate completion, delayed completion and failure. | [Apple on progress indicators](https://developer.apple.com/design/human-interface-guidelines/progress-indicators) |
+| A control or illustration expresses personality | Reserve larger effects for meaningful moments. Pair haptics with visible feedback and choose a pattern that matches the event. Try five consecutive uses, system haptics disabled, and a device that lacks the chosen effect. A haptic method call is insufficient evidence that someone could feel it. | [Apple haptic guidance](https://developer.apple.com/design/human-interface-guidelines/playing-haptics) · [Emil Kowalski’s frequency test](https://emilkowal.ski/ui/you-dont-need-animations) |
+| The user prefers less motion, or hardware is constrained | Preserve the communicated state under reduced motion. Keep drag directly controlled, settle programmatic travel immediately where appropriate and offer another input for the same action. On an intended slower phone, profile UI and raster frames at its refresh rate. Compare the same repeated gesture with blur, clip or shader enabled and disabled if jank appears. | [Flutter reduced motion setting](https://api.flutter.dev/flutter/widgets/MediaQuery/disableAnimationsOf.html) · [Flutter DevTools frames and profiling](https://docs.flutter.dev/tools/devtools/performance) |
+
+These are design decisions inferred from the cited sources. The source examples do not prescribe the lab’s spring tuning, reply delay or screen style. Keeping a hidden progress animation running, replaying a success animation after restoration and announcing every incoming text fragment are useful adversarial cases for future native examples.
+
+## Replay the four examples
+
+1. Open **Reading notes**, then choose **Close notes** while the sheet is moving. Drag slowly, flick over the same distance, or interrupt with a new drag. With reduced motion turned on, opening and closing resolve immediately. The buttons and keyboard handle provide alternate controls.
+2. Select **Save title**, then **Undo** before the acknowledgement arrives. Wait past the simulated reply. Next enable **Fail next request**, save again and retry. Check that the label, selected state and status agree. This example tests presentation of delayed outcomes. Persistence, idempotent backend writes and undo after app restart require integration tests.
+3. Scroll **Your reading position** until part of a title remains visible at the top. Add an earlier title, then swap adjacent titles. Observe which row remains at the reading edge. Near a scroll boundary the viewport can move only within the available extent.
+4. Load an excerpt, stop after the first paragraph, then load the complete excerpt. The status and control update without announcing every fragment as a separate live update. Moving focus away from Stop before completion should preserve the reader's focus choice.
+
+## Evidence and next trial
+
+The original two-stop Reading notes version ran in desktop Chrome 158.0.8127.89 at a 390 × 844 CSS pixel viewport. The three-stop replay is linked above. The sheet exposed an intermediate frame, reversed from its current position, recovered from a canceled pointer and opened with Space. Save → Undo survived a late acknowledgement, and a forced failure rolled back before a successful retry. “The quiet estuary” stayed exactly 37 CSS pixels above the scroll edge after both prepend and reorder. Stopping the excerpt held one paragraph, reloading produced three. An equal-distance 38-pixel drag settled closed after a brief hold and opened after a flick. Excerpt completion preserved keyboard focus when the reader moved it elsewhere. The status region and body had separate semantics. Switching the browser preference to reduced motion made programmatic opening and closing immediate. The page had no horizontal overflow or uncaught browser errors in this run. A profile build on physical hardware is still required for predictive back, tactile feel, screen reader speech, and frame pacing. For a native trial, choose one reversible action and one reading flow in a second product brief. Test with default and reduced motion, large text, back cancellation and the lowest supported device. Record the visible result or measured frame trace next to each interaction.
+
+Research routes included gesture physics and back navigation, state reconciliation and accessible progress, screen-reader status messages, and practitioner advice on frequency. Each source supports a particular decision above. The lab supplies demonstration code for discussion and does not change any product or shared Flutter package.
+
+## Applying the motion research
+
+The [Fieldcopy transfer study](transfer/index.html) compares two treatments of the same local copy operation. It includes progress, retained data on interruption, cancel, restart and reduced motion. [Reference observations and verification](transfer/README.md)
+
+## Ambient motion with an informational purpose
+
+[Wind at the pier](wind/index.html) uses a windsock to give two fixture forecasts distinct silhouettes. On retarget, the inlet pivots around the fixed mast while the tail retains its prior velocity. Particles coast, slow through calm and then reverse. A light westerly droops to the right. An easterly gust extends to the left and its streaks travel faster. The wind direction and speed are available as text, including when motion is paused. The animation stops offscreen, in a hidden tab and with reduced motion. A 390 CSS-pixel browser replay compared canvas frames during playback, after Pause and with reduced motion, then changed forecasts in the stationary version. See the [retarget and interruption replay](wind/README.md). Native frame and energy costs remain unmeasured.

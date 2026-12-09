@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reserve a pickup · Maple Street Library</title>
+<style>
+@font-face{font-family:Poppins;src:url('../../../../../packages/material_theme/assets/fonts/400.ttf') format('truetype');font-weight:400}
+@font-face{font-family:Poppins;src:url('../../../../../packages/material_theme/assets/fonts/500.ttf') format('truetype');font-weight:500}
+@font-face{font-family:Poppins;src:url('../../../../../packages/material_theme/assets/fonts/600.ttf') format('truetype');font-weight:600}
+:root{color-scheme:light;--page:#F6F6F7;--card:#FFFFFF;--text:#141816;--secondary:#555D57;--primary:#CEF391;--ink:#142011;--picked:#EAF8D6;--picked-ink:#273622;--radio-idle:#85868C;--radio-fill:#E6FBD6;--error:#9D3228}
+:root[data-theme=dark]{color-scheme:dark;--page:#151917;--card:#222724;--text:#FFFFFF;--secondary:#B7BEB8;--picked:#2D3826;--picked-ink:#E4F5D4;--radio-idle:#DCDEE0;--radio-fill:#D3F6B5;--error:#FFB4AB}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:400 1rem/1.45 Poppins,sans-serif;overflow-wrap:anywhere}
+main{max-width:36rem;margin:0 auto;padding:4px 16px 32px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:1.375rem;font-weight:500;line-height:1.24}
+button{font:inherit;color:inherit;cursor:pointer}
+.icon-button{width:48px;height:48px;flex:none;border:0;border-radius:50%;background:var(--card);display:grid;place-items:center}
+svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+h1{font-size:2rem;line-height:1.14;font-weight:400;margin:30px 0 12px;letter-spacing:-.025em}
+p{margin:0}
+.intro{color:var(--secondary);margin-bottom:24px}
+fieldset,.summary{border:0;min-inline-size:0;background:var(--card);border-radius:16px;margin:0;padding:16px}
+h2{font-size:1rem;line-height:1.45;font-weight:500;margin:0 0 12px}
+.row{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;border-radius:12px;padding:12px;font-weight:500;cursor:pointer}
+.row+.row{margin-top:4px}
+.row input{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.row:has(input:checked){background:var(--picked);color:var(--picked-ink)}
+.dot{display:grid;place-items:center;width:26px;height:26px;flex:none;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--radio-idle)}
+.row input:checked~.dot{background:var(--radio-fill);box-shadow:inset 0 0 0 1.5px #128511}
+.row input:checked~.dot:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.row input:disabled~.dot{background:transparent;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--text) 32%,transparent)}
+.row input:checked:disabled~.dot:before{background:color-mix(in srgb,var(--text) 38%,transparent)}
+@media(forced-colors:active){.dot,.row input:checked~.dot{border:2px solid ButtonText}.row input:checked~.dot:before{background:Highlight;forced-color-adjust:none}}
+button:focus-visible,.row:has(input:focus-visible),h1:focus-visible{outline:3px solid var(--text);outline-offset:2px}
+.primary{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--primary);color:var(--ink);border:0;border-radius:999px;min-height:52px;width:100%;margin-top:16px;padding:12px 20px;font-weight:500;line-height:1.35}
+.error{display:flex;align-items:flex-start;gap:8px;margin:16px 0 0;color:var(--error);font-size:.875rem}
+.error svg{width:20px;height:20px}
+.summary p{color:var(--secondary);margin-top:4px}
+.summary strong{font-weight:500}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:20em){.primary{flex-wrap:wrap}.brand{flex:1}}
+</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="3"/><path d="M7.5 3v4m9-4v4m-13 3h17m-12 5 2.5 2.5 4.5-4.5"/></symbol>
+<symbol id="alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6m0 3v.25"/></symbol>
+</defs></svg>
+<main>
+<header><span class="brand">Maple Street Library</span><button type="button" id="theme" class="icon-button" aria-label="Switch to dark mode"><svg aria-hidden="true"><use href="#moon"/></svg></button></header>
+<section id="choose">
+<h1>Reserve a pickup</h1>
+<p class="intro">Your books are ready. Choose when to collect them at the holds desk today.</p>
+<form id="reservation">
+<fieldset aria-labelledby="times"><h2 id="times">Today's pickup windows</h2>
+<label class="row"><input type="radio" name="time" value="10:00–11:00 AM" checked><span>10:00–11:00 AM</span><span class="dot" aria-hidden="true"></span></label>
+<label class="row"><input type="radio" name="time" value="1:00–2:00 PM"><span>1:00–2:00 PM</span><span class="dot" aria-hidden="true"></span></label>
+<label class="row"><input type="radio" name="time" value="4:00–5:00 PM"><span>4:00–5:00 PM</span><span class="dot" aria-hidden="true"></span></label>
+</fieldset>
+<p class="error" id="error" hidden><svg aria-hidden="true"><use href="#alert"/></svg><span>We couldn't reserve your time. Your choice is still selected. Try again.</span></p>
+<button class="primary" type="submit" id="commit"><svg aria-hidden="true"><use href="#calendar"/></svg><span>Reserve pickup</span></button>
+</form></section>
+<section id="complete" hidden><h1 tabindex="-1">Pickup reserved</h1><p class="intro">Your books will be waiting at the holds desk.</p><div class="summary"><h2>Your pickup</h2><strong id="confirmed"></strong><p>Maple Street Library · Holds desk</p></div></section>
+<p class="sr" id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const themeButton=$('theme');
+function setTheme(theme){
+  document.documentElement.dataset.theme=theme;
+  const dark=theme==='dark';
+  themeButton.setAttribute('aria-label','Switch to '+(dark?'light':'dark')+' mode');
+  themeButton.querySelector('use').setAttribute('href',dark?'#sun':'#moon');
+}
+setTheme(new URLSearchParams(location.search).get('theme')==='dark'?'dark':'light');
+themeButton.onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+const form=$('reservation'), commit=$('commit'), buttonLabel=commit.querySelector('span');
+let attempts=0, saving=false;
+form.addEventListener('submit',event=>{
+  event.preventDefault();
+  if(saving) return;
+  const time=form.elements.time.value;
+  saving=true;
+  attempts++;
+  form.querySelector('fieldset').disabled=true;
+  commit.setAttribute('aria-disabled','true');
+  $('error').hidden=true;
+  commit.removeAttribute('aria-describedby');
+  buttonLabel.textContent='Reserving…';
+  $('status').textContent='Reserving your pickup time.';
+  window.setTimeout(()=>{
+    saving=false;
+    form.querySelector('fieldset').disabled=false;
+    commit.removeAttribute('aria-disabled');
+    if(attempts===1){
+      $('error').hidden=false;
+      commit.setAttribute('aria-describedby','error');
+      buttonLabel.textContent='Try again';
+      $('status').textContent=$('error').textContent;
+      return;
+    }
+    $('confirmed').textContent='Today, '+time;
+    $('choose').hidden=true;
+    $('complete').hidden=false;
+    $('status').textContent='';
+    $('complete').querySelector('h1').focus();
+  },650);
+});
+</script>
+</body></html>

@@ -1,0 +1,39 @@
+# Whole-screen visual treatments
+
+**3 December · Second task.** The four matched finishes now transfer from managing a connection to reserving a time. Compare the same photograph, radio rows, review dialog, interrupted reservation and retry in day, dark and opaque appearances. [Open timed entry](admission/index.html) · [Four finishes](admission/comparison.png) · [Verification and limits](admission/README.md)
+
+For a question about visual finish, start with the [four matched surfaces](index.html?set=surfaces) or the [comparison image](matched-surfaces.png). The content, type scale and positions of the title, panel, main action, icon, field and rows are held constant. Browser checks at 390 and 1040 CSS pixels verified the same geometry within each comparison. In the glass variant a warm backdrop supplies visible detail behind the control. A practical mixture is white filled cards for content and a translucent navigation overlay. [Apple material roles](https://developer.apple.com/design/human-interface-guidelines/materials) · [NN/g on flat interfaces](https://www.nngroup.com/articles/flat-design/)
+
+Open the [interactive comparison](index.html) or [six-screen image](comparison.png). Every direction uses the same fictional VPN, typeable search, two locations, current location, simulated connection and history. The canvas, card, field, icon button and primary action form the unit of comparison. The selector opens the original six, four further treatments, or all ten. The names describe these specimens. Products frequently combine several treatments.
+
+| Specimen | Canvas and grouping | Icon, field and primary action | Where to inspect it |
+|---|---|---|---|
+| Filled surfaces | Slightly grey canvas, separate white surfaces, quiet edges | White circular icon, capsule field and dark capsule action | Dense areas can acquire too many containers. Check whether neighboring rows still read as a group. |
+| Outlined surfaces | White canvas and white cards with fine colored strokes | Circular outline icon, compact rounded field and filled rectangular action | Inspect edge weight at phone size. Compare repeated borders to simple dividers. |
+| Flat, ruled rows | One paper-colored background. Space and rules separate content | Unboxed icon, underlined search and a compact filled action | Check that interactive rows and search are recognizable with light and enlarged text. |
+| Tonal layers | Related low-chroma fills give the featured card, field and rows different depth | Small rounded icon, medium-corner field and darker related action | Similar tones can make groups merge. Compare adjacent edges and text contrast. |
+| Raised surfaces | Separate white objects on a cool canvas with directed shadows | Icon and rows lift from the surface, field sits in a well, main action uses a solid fill | Frequent rows can appear to float if their shadows suggest an overlay. |
+| Soft relief | Similar surface and canvas colors. Opposing light and dark edges model raised and inset forms | Raised icon, inset field and an opaque primary action | Inspect the control on a low-contrast display. Critical states need a label or another independent cue. |
+
+Use the shape control to compare round and small-radius choices across all six. Match the accent and text colors to reduce one confounding variable. Try connecting, switching location and typing a search. The examples carry no network traffic. The board's initial styles intentionally vary multiple properties to convey full directions. Recheck a single factor before drawing a conclusion about why a direction was preferred.
+
+## Source decisions
+
+- Carbon documents layering through distinct surface roles. We used that idea to compare a quiet grouped canvas with a chromatic tonal hierarchy. [Carbon color and layering](https://carbondesignsystem.com/elements/color/usage/)
+- Atlassian specifies radius by role and uses surface colors, borders and elevation for different boundaries. We independently varied icon, field, button and card geometry. Fluent's elevation guidance informed a separate raised example. [Atlassian radius](https://atlassian.design/foundations/radius/) · [Atlassian elevation](https://atlassian.design/foundations/elevation/) · [Fluent elevation](https://fluent2.microsoft.design/elevation)
+- The Math Solver preference and the white-and-teal VPN reference informed the first two comparisons. Each has an original composition and controls. Translucent navigation is another option within a direction. Strong shadows, neon, texture and neumorphism are optional effects at the component level. [Case preference](../../../cases/first-app/design-retrospective.md) · [Apple materials](https://developer.apple.com/design/human-interface-guidelines/materials)
+- The browser replay exercised connect, filtering, location choice on all six, the two comparison controls, and a 390 CSS-pixel viewport. This board establishes visual differences and functional preview behavior. Product fit and stakeholder preference require an actual brief and selection.
+
+
+## Four further treatments
+
+Open the additional group in the [live board](index.html?set=new), or choose “Four further treatments” in the selector. The [four-screen comparison](additional.png) shows all four together. These are original applications to Relay, with the same locations, connection state, history and search across every surface.
+
+| Direction | Research and application | What changes the decision |
+|---|---|---|
+| Inset grouped | UIKit's inset grouped list collects rows into a rounded, inset section. Here the location rows share one container with an internal separator. The connection action sits inside its own section, and search gets a separate tinted field. [Apple inset grouped table style](https://developer.apple.com/documentation/uikit/uitableview/style-swift.enum/insetgrouped) | Check if grouping makes related locations easier to scan, especially when a search leaves one result. |
+| Translucent control layer | Apple's material demonstration places controls on a distinct layer above content. Here the map remains content, the primary action floats over its warm texture, and a history overlay uses the same translucent treatment. An opaque fallback honors reduced transparency where supported. This is a browser approximation. [Apple material demonstration](https://developer.apple.com/videos/play/wwdc2025/219/) | Inspect the action over both the bright and dark map regions. Native material quality and scrolling need a device specimen. |
+| Fluid field grid | Carbon's fluid controls reach an edge of a containing structure. Here Connect extends to the edges of its status panel, the field and server rows align to a common edge, and latency values align in one column. Carbon also supplies other expressions. [Carbon fluid styles](https://www.carbondesignsystem.com/building-blocks/core/patterns/fluid-styles) | Consider a dense tool that benefits from common structure. Check if the field, action and passive information retain distinct meanings. |
+| Hard-edge offset | Ekmas's neobrutalism components provide a practitioner example of pronounced outlines, flat offset shadows and a physically displaced pressed state. Here only prominent actions carry a solid shadow. Location rows become outlined tiles with no shadow. [Original component library](https://github.com/ekmas/neobrutalism-components) · [Live button examples](https://www.neobrutalism.dev/docs/button) | Repeated heavy boundaries can dominate labels. Test recognition of a busy state and a narrow, dense list before extending this treatment. |
+
+The new set was exercised at 390 CSS pixels wide in Chrome. The replay opened history after a simulated connection, selected a filtered location and reached empty search on each of the four treatments. The set selector also restored the six original specimens and displayed all ten together.
