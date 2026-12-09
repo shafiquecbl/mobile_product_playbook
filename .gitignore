@@ -5,3 +5,8 @@
 /.agent/research/design-program/skill-bundle-trials/relay/workspace-reference.jpg
 /.agent/research/design-program/skill-bundle-trials/encore/*.png
 /.agent/research/design-program/skill-bundle-trials/encore/*.jpg
+
+# Keep these project tools, examples and campaign assets in the local workspace.
+/.serena/
+/examples/
+/outputs/soft-ui-linkedin/
